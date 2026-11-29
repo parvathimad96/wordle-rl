@@ -162,9 +162,119 @@ if os.path.exists(f"{OUT}/sft_config.json"):
     return nb
 
 
+INSTALL_GRPO_STACK = r'''%%capture
+# Unsloth's tested Qwen3 GRPO recipe for Kaggle T4 (vLLM 0.11.2, transformers 4.57.6, TRL 0.22.2)
+import os
+os.environ["UNSLOTH_VLLM_STANDBY"] = "1"
+!pip install --upgrade -qqq uv
+try: import numpy, PIL; _numpy = f'numpy=={numpy.__version__}'; _pil = f'pillow=={PIL.__version__}'
+except: _numpy = "numpy"; _pil = "pillow"
+try: import subprocess; is_t4 = "Tesla T4" in str(subprocess.check_output(["nvidia-smi"]))
+except: is_t4 = False
+_vllm, _triton = ('vllm==0.11.2', 'triton') if is_t4 else ('vllm==0.15.1', 'triton')
+!uv pip install -qqq --upgrade {_vllm} {_numpy} {_pil} torchvision bitsandbytes xformers unsloth
+!uv pip install -qqq {_triton} "huggingface_hub>=0.34.0" "datasets==4.3.0"
+try:
+    import importlib.metadata as _md; _torch_v = tuple(int(_p) for _p in _md.version("torch").split("+")[0].split(".")[:2])
+except Exception:
+    _torch_v = ()
+_torchao = "torchao>=0.16.0" if _torch_v >= (2, 10) else "torchao>=0.16.0,<0.18.0"
+!uv pip install -qqq --no-deps --upgrade "{_torchao}"
+!uv pip install transformers==4.57.6
+!uv pip install --no-deps trl==0.22.2
+'''
+
+
+def grpo_notebook():
+    cells = [
+        md("""# 03 - GRPO (GPU 0) + full 500-game benchmark of the SFT model (GPU 1)
+
+- **GPU 0 - GRPO:** starts from the SFT adapter, practises on 3,581 game positions (4 attempts each,
+  scored by our 5 reward functions), 300 steps, checkpoints every 50 steps, then plays all **500** test games.
+- **GPU 1 - SFT benchmark:** the SFT model plays the same 500 test games, so SFT and GRPO are compared
+  on identical words.
+
+**Before running:**
+1. Right panel -> **Add Input** -> *Your Work* -> *Notebooks* -> pick the overnight SFT notebook
+   (`notebook5691b054cf`). Its output (including `sft_lora/`) appears under `/kaggle/input/`.
+2. Accelerator **GPU T4 x2**, Internet **on**.
+3. **Save Version -> Save & Run All (Commit) -> Save**, then stop the editor session (power icon).
+
+Expect ~10 min install + ~2.5-3.5 h. Progress prints every 2 minutes."""),
+        code(INSTALL_GRPO_STACK),
+        code(CLONE),
+        md("### Find the SFT adapter in the attached input"),
+        code('''import sys, os, glob
+sys.path.insert(0, "/kaggle/working/wordle-rl")
+from wordle_rl.grpo_utils import find_sft_adapter
+SFT = find_sft_adapter()
+print("SFT adapter:", SFT, os.listdir(SFT))
+prev = sorted(glob.glob("/kaggle/input/**/results/*.json", recursive=True))
+print("results from the overnight run:", [os.path.basename(p) for p in prev])'''),
+        md("### Start both jobs"),
+        code('''import subprocess, time
+R, OUT = "/kaggle/working/wordle-rl", "/kaggle/working/results"
+os.makedirs(OUT, exist_ok=True)
+jobs = {
+    "GRPO (GPU 0)": ("0", f"python {R}/scripts/run_grpo.py --sft-adapter {SFT} --steps 300 --eval-games 500 --out {OUT}",
+                     f"{OUT}/log_grpo.txt"),
+    "SFT x500 (GPU 1)": ("1", f"python {R}/scripts/run_eval_adapter.py --adapter {SFT} --name 'after SFT' "
+                              f"--file-tag sft500 --games 500 --out {OUT}", f"{OUT}/log_sft500.txt"),
+}
+procs = {}
+for name, (gpu, cmd, log) in jobs.items():
+    procs[name] = subprocess.Popen(cmd, shell=True, stdout=open(log, "w"), stderr=subprocess.STDOUT,
+                                   env={**os.environ, "CUDA_VISIBLE_DEVICES": gpu})
+    print("started", name)'''),
+        md("### Progress (every 2 minutes until both finish)"),
+        code('''def status(log):
+    try:
+        lines = open(log, errors="ignore").read().splitlines()
+    except FileNotFoundError:
+        return "starting"
+    keep = [l for l in lines if l.startswith("###") or l.startswith("  guess") or l.startswith("  done")]
+    return (keep[-1] if keep else (lines[-1] if lines else "starting"))[:170]
+
+t0 = time.time()
+while any(p.poll() is None for p in procs.values()):
+    time.sleep(120)
+    print(f"[{(time.time()-t0)/60:4.0f} min]")
+    for name, (_, _, log) in jobs.items():
+        print(f"   {name:17} {status(log)}")
+for name, p in procs.items():
+    print(name, "finished with exit code", p.returncode)
+    if p.returncode != 0:
+        print(f"---- last 40 lines of {jobs[name][2]} ----")
+        print("\\n".join(open(jobs[name][2], errors="ignore").read().splitlines()[-40:]))'''),
+        md("### Results so far (paste this into the chat)"),
+        code('''import json
+paths = prev + sorted(glob.glob(f"{OUT}/*.json"))
+rows = []
+for p in paths:
+    try:
+        d = json.load(open(p))
+    except Exception:
+        continue
+    if isinstance(d, dict) and "summary" in d:
+        rows.append(d["summary"])
+print("| Model | Games | Win rate | Avg guesses (wins) | Avg guesses (all, loss=7) | Rejected replies | Turns lost | Fits feedback |")
+print("|---|---|---|---|---|---|---|---|")
+for s in rows:
+    print(f"| {s['name']} | {s['games']} | {s['win_rate']:.0%} | {s['avg_guesses_wins']} | {s['avg_guesses_all']} | "
+          f"{s['invalid_rate']:.0%} | {s['turns_lost_rate']:.0%} | {s['consistent_rate']:.0%} |")
+for f in ["grpo_config.json"]:
+    if os.path.exists(f"{OUT}/{f}"):
+        print("\\n", f, json.load(open(f"{OUT}/{f}")))'''),
+    ]
+    nb = nbf.v4.new_notebook(cells=cells)
+    nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
+    return nb
+
+
 if __name__ == "__main__":
     out = ROOT / "notebooks"
     out.mkdir(exist_ok=True)
     nbf.write(baseline_notebook(), out / "01_baseline_tryout.ipynb")
     nbf.write(sft_notebook(), out / "02_sft.ipynb")
-    print("wrote notebooks 01, 02")
+    nbf.write(grpo_notebook(), out / "03_grpo.ipynb")
+    print("wrote notebooks 01, 02, 03")
