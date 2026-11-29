@@ -52,6 +52,28 @@ def benchmark_secrets(n: int | None = None) -> list[str]:
     return words if n is None else words[:n]
 
 
+def apply_reply(r: GameRecord, history: History, invalid: list[str], text: str,
+                keep_raw: bool = True) -> None:
+    """Score one reply and advance that game by one turn (the single source of the rules)."""
+    if keep_raw:
+        r.raw_outputs.append(text)
+    guess = parse_guess(text)
+    if guess is None or not is_valid_word(guess):
+        r.invalid_reasons.append("no_guess_tag" if guess is None else "not_a_word")
+        shown = guess or (text.strip().splitlines() or ["(empty)"])[-1][:20]
+        r.guesses.append(shown)
+        r.feedback.append("INVALID")
+        invalid.append(shown if guess else "(no guess given)")
+        return
+    r.consistent.append(is_consistent(guess, history))
+    fb = feedback(guess, r.secret)
+    history.append((guess, fb))
+    r.guesses.append(guess)
+    r.feedback.append(fb_to_str(fb))
+    if guess == r.secret:
+        r.won = True
+
+
 def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX_TURNS,
                keep_raw: bool = True, verbose: bool = True) -> list[GameRecord]:
     records = [GameRecord(secret=s) for s in secrets]
@@ -66,24 +88,7 @@ def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX
             print(f"  guess {_turn + 1}: {len(active)} games still playing, {won} won so far", flush=True)
         outputs = generate_fn([build_messages(histories[i], invalids[i]) for i in active])
         for i, text in zip(active, outputs):
-            r = records[i]
-            if keep_raw:
-                r.raw_outputs.append(text)
-            guess = parse_guess(text)
-            if guess is None or not is_valid_word(guess):
-                r.invalid_reasons.append("no_guess_tag" if guess is None else "not_a_word")
-                shown = guess or (text.strip().splitlines() or ["(empty)"])[-1][:20]
-                r.guesses.append(shown)
-                r.feedback.append("INVALID")
-                invalids[i].append(shown if guess else "(no guess given)")
-                continue
-            r.consistent.append(is_consistent(guess, histories[i]))
-            fb = feedback(guess, r.secret)
-            histories[i].append((guess, fb))
-            r.guesses.append(guess)
-            r.feedback.append(fb_to_str(fb))
-            if guess == r.secret:
-                r.won = True
+            apply_reply(records[i], histories[i], invalids[i], text, keep_raw)
     if verbose:
         print(f"  done: {sum(r.won for r in records)}/{len(records)} won", flush=True)
     return records

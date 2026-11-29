@@ -1,0 +1,432 @@
+{
+ "games": [
+  {
+   "record": {
+    "secret": "medal",
+    "guesses": [
+     "slate",
+     "panel",
+     "medal"
+    ],
+    "feedback": [
+     ".YY.Y",
+     ".Y.YG",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: L (not 2nd), A (not 3rd), E (not 5th). Not in word: S T.\nFits: PANEL, BAGEL, CAMEL, LAPEL, MEDAL, ANGEL, LAYER.\n</notes>\n<guess>PANEL</guess>",
+     "<notes>\nKnown: _ _ _ _ L. A must be 1st or 4th; E must be 1st, 2nd or 3rd. Not in word: S T P N.\nFits: MEDAL, REGAL, LEGAL, EQUAL, IDEAL.\n</notes>\n<guess>MEDAL</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     ".YY.Y"
+    ],
+    [
+     "panel",
+     ".Y.YG"
+    ],
+    [
+     "medal",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "grout",
+    "guesses": [
+     "slate",
+     "count",
+     "trout",
+     "grout"
+    ],
+    "feedback": [
+     "...Y.",
+     ".YY.G",
+     ".GGGG",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: T (not 4th). Not in word: S L A E.\nFits: COUNT, PRINT, TOUCH, TRICK, DOUBT, OPTIC.\n</notes>\n<guess>COUNT</guess>",
+     "<notes>\nKnown: _ _ _ _ T. O (not 2nd), U (not 3rd). Not in word: S L A E C N.\nFits: TROUT, GROUT, OUGHT. TROUT separates all three.\n</notes>\n<guess>TROUT</guess>",
+     "<notes>\nKnown: _ R O U T, and T is not 1st. Not in word: S L A E C N.\nFits: GROUT.\n</notes>\n<guess>GROUT</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "...Y."
+    ],
+    [
+     "count",
+     ".YY.G"
+    ],
+    [
+     "trout",
+     ".GGGG"
+    ],
+    [
+     "grout",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "waver",
+    "guesses": [
+     "slate",
+     "raven",
+     "waver"
+    ],
+    "feedback": [
+     "..Y.Y",
+     "YGGG.",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: A (not 3rd), E (not 5th). Not in word: S L T.\nFits: RAVEN, BAKER, PAPER, ARMED, HAVEN, OCEAN.\n</notes>\n<guess>RAVEN</guess>",
+     "<notes>\nKnown: _ A V E _, R is in the word but not 1st, so R is 5th: _ A V E R. Not in word: S L T N.\nFits: WAVER, PAVER, CAVER.\n</notes>\n<guess>WAVER</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "..Y.Y"
+    ],
+    [
+     "raven",
+     "YGGG."
+    ],
+    [
+     "waver",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "woman",
+    "guesses": [
+     "slate",
+     "radio",
+     "woman"
+    ],
+    "feedback": [
+     "..Y..",
+     ".Y..Y",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: A (not 3rd). Not in word: S L T E.\nFits: RADIO, CANDY, BACON, MANIC, HUMAN, MAJOR.\n</notes>\n<guess>RADIO</guess>",
+     "<notes>\nA (not 2nd or 3rd), O (not 5th). Not in word: S L T E R D I.\nFits: WOMAN, MOCHA, COMMA, AGONY. WOMAN separates them.\n</notes>\n<guess>WOMAN</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "..Y.."
+    ],
+    [
+     "radio",
+     ".Y..Y"
+    ],
+    [
+     "woman",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "viral",
+    "guesses": [
+     "slate",
+     "coral",
+     "mural",
+     "viral"
+    ],
+    "feedback": [
+     ".YY..",
+     "..GGG",
+     "..GGG",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: L (not 2nd), A (not 3rd). Not in word: S T E.\nFits: CORAL, VOCAL, VIRAL, MURAL, LUNAR, LABOR.\n</notes>\n<guess>CORAL</guess>",
+     "<notes>\nKnown: _ _ R A L. Not in word: S T E C O.\nFits: MURAL, RURAL, AURAL.\n</notes>\n<guess>MURAL</guess>",
+     "<notes>\nKnown: _ _ R A L. Not in word: S T E C O M U.\nFits: VIRAL.\n</notes>\n<guess>VIRAL</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     ".YY.."
+    ],
+    [
+     "coral",
+     "..GGG"
+    ],
+    [
+     "mural",
+     "..GGG"
+    ],
+    [
+     "viral",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "badly",
+    "guesses": [
+     "slate",
+     "coral",
+     "daily",
+     "badly"
+    ],
+    "feedback": [
+     ".YY..",
+     "...YY",
+     "YG.GG",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: L (not 2nd), A (not 3rd). Not in word: S T E.\nFits: CORAL, VOCAL, VIRAL, MURAL, LUNAR, LABOR.\n</notes>\n<guess>CORAL</guess>",
+     "<notes>\nL (not 2nd or 5th), A (not 3rd or 4th). Not in word: S T E C O R.\nFits: DAILY, MADLY, BADLY, GAILY, MANLY, LAUGH, LANKY, BALMY, VALID.\n</notes>\n<guess>DAILY</guess>",
+     "<notes>\nKnown: _ A _ L Y, D in the word but not 1st, so D is 3rd: _ A D L Y.\nFits: BADLY, MADLY.\n</notes>\n<guess>BADLY</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     ".YY.."
+    ],
+    [
+     "coral",
+     "...YY"
+    ],
+    [
+     "daily",
+     "YG.GG"
+    ],
+    [
+     "badly",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "crate",
+    "guesses": [
+     "slate",
+     "crate"
+    ],
+    "feedback": [
+     "..GGG",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nKnown: _ _ A T E. Not in word: S L.\nFits: CRATE, GRATE, IRATE, AGATE, ABATE.\n</notes>\n<guess>CRATE</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "..GGG"
+    ],
+    [
+     "crate",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "slosh",
+    "guesses": [
+     "slate",
+     "slung",
+     "slimy",
+     "slosh"
+    ],
+    "feedback": [
+     "GG...",
+     "GG...",
+     "GG...",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nKnown: S L _ _ _. Not in word: A T E.\nFits: SLUNG, SLUMP, SLURP, SLICK, SLING, SLIMY.\n</notes>\n<guess>SLUNG</guess>",
+     "<notes>\nKnown: S L _ _ _. Not in word: A T E U N G.\nFits: SLIMY, SLICK, SLOOP, SLOSH, SLYLY.\n</notes>\n<guess>SLIMY</guess>",
+     "<notes>\nKnown: S L _ _ _. Not in word: A T E U N G I M Y.\nFits: SLOSH, SLOOP.\n</notes>\n<guess>SLOSH</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "GG..."
+    ],
+    [
+     "slung",
+     "GG..."
+    ],
+    [
+     "slimy",
+     "GG..."
+    ],
+    [
+     "slosh",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "drain",
+    "guesses": [
+     "slate",
+     "drain"
+    ],
+    "feedback": [
+     "..G..",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nKnown: _ _ A _ _. Not in word: S L T E.\nFits: DRAIN, BRAIN, CHAIR, CRAMP, COACH.\n</notes>\n<guess>DRAIN</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "..G.."
+    ],
+    [
+     "drain",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  },
+  {
+   "record": {
+    "secret": "loser",
+    "guesses": [
+     "slate",
+     "loser"
+    ],
+    "feedback": [
+     "YY..Y",
+     "GGGGG"
+    ],
+    "consistent": [
+     true,
+     true
+    ],
+    "raw_outputs": [
+     "<notes>\nNo feedback yet. Open with common letters in common positions.\n</notes>\n<guess>SLATE</guess>",
+     "<notes>\nIn the word: S (not 1st), L (not 2nd), E (not 5th). Not in word: A T.\nFits: LOSER, WELSH.\n</notes>\n<guess>LOSER</guess>"
+    ],
+    "invalid_reasons": [],
+    "won": true
+   },
+   "history": [
+    [
+     "slate",
+     "YY..Y"
+    ],
+    [
+     "loser",
+     "GGGGG"
+    ]
+   ],
+   "invalid": []
+  }
+ ]
+}
