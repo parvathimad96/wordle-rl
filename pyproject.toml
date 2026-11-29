@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordle-rl"
+version = "0.1.0"
+description = "Teach a small open-weight LLM to play Wordle with SFT + GRPO"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["wordle_rl"]
+
+[tool.setuptools.package-data]
+wordle_rl = ["data/*.txt"]

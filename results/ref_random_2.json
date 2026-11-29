@@ -1,0 +1,11780 @@
+{
+ "summary": {
+  "name": "random consistent word",
+  "games": 500,
+  "win_rate": 0.98,
+  "avg_guesses_wins": 4.135,
+  "avg_guesses_all": 4.192,
+  "invalid_rate": 0.0,
+  "consistent_rate": 1.0,
+  "distribution": {
+   "1": 1,
+   "2": 19,
+   "3": 108,
+   "4": 192,
+   "5": 125,
+   "6": 45,
+   "lost": 10
+  }
+ },
+ "games": [
+  {
+   "secret": "abhor",
+   "guesses": [
+    "digit",
+    "wooer",
+    "mayor",
+    "abhor"
+   ],
+   "feedback": [
+    ".....",
+    ".Y..G",
+    ".Y.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "abide",
+   "guesses": [
+    "braid",
+    "abide"
+   ],
+   "feedback": [
+    "Y.YYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "abled",
+   "guesses": [
+    "issue",
+    "knead",
+    "heard",
+    "abled"
+   ],
+   "feedback": [
+    "....Y",
+    "..YYG",
+    ".YY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "abuse",
+   "guesses": [
+    "crisp",
+    "flush",
+    "amuse",
+    "abuse"
+   ],
+   "feedback": [
+    "...G.",
+    "..GG.",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "abyss",
+   "guesses": [
+    "terse",
+    "gloss",
+    "abyss"
+   ],
+   "feedback": [
+    "...G.",
+    "...GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "actor",
+   "guesses": [
+    "sower",
+    "manor",
+    "actor"
+   ],
+   "feedback": [
+    ".Y..G",
+    ".Y.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "acute",
+   "guesses": [
+    "stool",
+    "eater",
+    "agent",
+    "abate",
+    "acute"
+   ],
+   "feedback": [
+    ".Y...",
+    "YYY..",
+    "G.Y.Y",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "adage",
+   "guesses": [
+    "rebut",
+    "panel",
+    "chase",
+    "image",
+    "adage"
+   ],
+   "feedback": [
+    ".Y...",
+    ".Y.Y.",
+    "..G.G",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "admit",
+   "guesses": [
+    "gland",
+    "today",
+    "datum",
+    "admit"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "Y.YY.",
+    "YYY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "adore",
+   "guesses": [
+    "chump",
+    "dingo",
+    "blood",
+    "erode",
+    "adore"
+   ],
+   "feedback": [
+    ".....",
+    "Y...Y",
+    "..G.Y",
+    ".YGYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "adorn",
+   "guesses": [
+    "taffy",
+    "ardor",
+    "adore",
+    "adorn"
+   ],
+   "feedback": [
+    ".Y...",
+    "GYYY.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "after",
+   "guesses": [
+    "assay",
+    "ankle",
+    "after"
+   ],
+   "feedback": [
+    "G....",
+    "G...Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "agate",
+   "guesses": [
+    "rival",
+    "patty",
+    "quota",
+    "heath",
+    "skate",
+    "agate"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y.G.",
+    "...GY",
+    ".YGG.",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ahead",
+   "guesses": [
+    "slash",
+    "haunt",
+    "rehab",
+    "ahead"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "YY...",
+    ".YYG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "align",
+   "guesses": [
+    "abode",
+    "aunty",
+    "aping",
+    "align"
+   ],
+   "feedback": [
+    "G....",
+    "G.Y..",
+    "G.GYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "altar",
+   "guesses": [
+    "snout",
+    "eater",
+    "altar"
+   ],
+   "feedback": [
+    "....Y",
+    ".YG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "amend",
+   "guesses": [
+    "ladle",
+    "dread",
+    "amend"
+   ],
+   "feedback": [
+    ".YY.Y",
+    "..GYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "angle",
+   "guesses": [
+    "gully",
+    "angle"
+   ],
+   "feedback": [
+    "Y..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "annul",
+   "guesses": [
+    "clout",
+    "awful",
+    "annul"
+   ],
+   "feedback": [
+    ".Y.G.",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "anvil",
+   "guesses": [
+    "ninja",
+    "brain",
+    "antic",
+    "anvil"
+   ],
+   "feedback": [
+    "YY..Y",
+    "..YGY",
+    "GG.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "apply",
+   "guesses": [
+    "avail",
+    "amply",
+    "apply"
+   ],
+   "feedback": [
+    "G...Y",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "arena",
+   "guesses": [
+    "aorta",
+    "arena"
+   ],
+   "feedback": [
+    "G.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "aroma",
+   "guesses": [
+    "arise",
+    "ardor",
+    "aroma"
+   ],
+   "feedback": [
+    "GG...",
+    "GG.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "assay",
+   "guesses": [
+    "vying",
+    "paddy",
+    "alley",
+    "array",
+    "assay"
+   ],
+   "feedback": [
+    ".Y...",
+    ".Y..G",
+    "G...G",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "asset",
+   "guesses": [
+    "agile",
+    "apnea",
+    "asset"
+   ],
+   "feedback": [
+    "G...Y",
+    "G..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "avoid",
+   "guesses": [
+    "regal",
+    "swash",
+    "taint",
+    "audio",
+    "avoid"
+   ],
+   "feedback": [
+    "...Y.",
+    "..Y..",
+    ".YY..",
+    "G.YGY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "awash",
+   "guesses": [
+    "gouge",
+    "alpha",
+    "awash"
+   ],
+   "feedback": [
+    ".....",
+    "G..YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "axial",
+   "guesses": [
+    "shock",
+    "altar",
+    "axial"
+   ],
+   "feedback": [
+    ".....",
+    "GY.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "badly",
+   "guesses": [
+    "atoll",
+    "scalp",
+    "early",
+    "gaily",
+    "madly",
+    "badly"
+   ],
+   "feedback": [
+    "Y..G.",
+    "..YG.",
+    ".G.GG",
+    ".G.GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "baggy",
+   "guesses": [
+    "until",
+    "radar",
+    "savvy",
+    "jazzy",
+    "baggy"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    ".G..G",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "balmy",
+   "guesses": [
+    "grief",
+    "downy",
+    "catty",
+    "mammy",
+    "balmy"
+   ],
+   "feedback": [
+    ".....",
+    "....G",
+    ".G..G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "banal",
+   "guesses": [
+    "slush",
+    "latte",
+    "valid",
+    "papal",
+    "cabal",
+    "banal"
+   ],
+   "feedback": [
+    ".Y...",
+    "YG...",
+    ".GY..",
+    ".G.GG",
+    ".GYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "baron",
+   "guesses": [
+    "testy",
+    "china",
+    "naval",
+    "manor",
+    "baron"
+   ],
+   "feedback": [
+    ".....",
+    "...YY",
+    "YG...",
+    ".GYGY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "basis",
+   "guesses": [
+    "wimpy",
+    "edict",
+    "affix",
+    "slain",
+    "basis"
+   ],
+   "feedback": [
+    ".Y...",
+    "..Y..",
+    "Y..G.",
+    "Y.YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "baste",
+   "guesses": [
+    "haste",
+    "paste",
+    "taste",
+    "caste",
+    "baste"
+   ],
+   "feedback": [
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "batch",
+   "guesses": [
+    "pique",
+    "brash",
+    "batch"
+   ],
+   "feedback": [
+    ".....",
+    "G.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bawdy",
+   "guesses": [
+    "hairy",
+    "patsy",
+    "manly",
+    "gawky",
+    "bawdy"
+   ],
+   "feedback": [
+    ".G..G",
+    ".G..G",
+    ".G..G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "beady",
+   "guesses": [
+    "grape",
+    "enact",
+    "mealy",
+    "heavy",
+    "beady"
+   ],
+   "feedback": [
+    "..G.Y",
+    "Y.G..",
+    ".GG.G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "beast",
+   "guesses": [
+    "spree",
+    "fetus",
+    "least",
+    "beast"
+   ],
+   "feedback": [
+    "Y..Y.",
+    ".GY.Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "began",
+   "guesses": [
+    "mamma",
+    "crane",
+    "ashen",
+    "glean",
+    "began"
+   ],
+   "feedback": [
+    ".Y...",
+    "..YYY",
+    "Y..YG",
+    "Y.YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "belch",
+   "guesses": [
+    "anode",
+    "sheet",
+    "helix",
+    "welch",
+    "belch"
+   ],
+   "feedback": [
+    "....Y",
+    ".YY..",
+    "YGG..",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "belie",
+   "guesses": [
+    "shank",
+    "golem",
+    "tulle",
+    "delve",
+    "belie"
+   ],
+   "feedback": [
+    ".....",
+    "..GY.",
+    "..G.G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "below",
+   "guesses": [
+    "wordy",
+    "swoop",
+    "allow",
+    "below"
+   ],
+   "feedback": [
+    "YY...",
+    ".Y.G.",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bible",
+   "guesses": [
+    "climb",
+    "broil",
+    "bilge",
+    "bible"
+   ],
+   "feedback": [
+    ".YY.Y",
+    "G..YY",
+    "GGY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "blade",
+   "guesses": [
+    "flint",
+    "older",
+    "plead",
+    "glade",
+    "blade"
+   ],
+   "feedback": [
+    ".G...",
+    ".GYY.",
+    ".GYYY",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "blast",
+   "guesses": [
+    "medic",
+    "total",
+    "slant",
+    "blast"
+   ],
+   "feedback": [
+    ".....",
+    "Y..YY",
+    "YGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bleed",
+   "guesses": [
+    "crump",
+    "ebony",
+    "blaze",
+    "bleed"
+   ],
+   "feedback": [
+    ".....",
+    "YY...",
+    "GG..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "blood",
+   "guesses": [
+    "paler",
+    "lucid",
+    "blond",
+    "blood"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y...G",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "blown",
+   "guesses": [
+    "thrum",
+    "ozone",
+    "snowy",
+    "clown",
+    "flown",
+    "blown"
+   ],
+   "feedback": [
+    ".....",
+    "..GY.",
+    ".YGG.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bluer",
+   "guesses": [
+    "shock",
+    "pearl",
+    "liver",
+    "ruler",
+    "bluer"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.YY",
+    "Y..GG",
+    ".YYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "blurt",
+   "guesses": [
+    "torus",
+    "quart",
+    "blurt"
+   ],
+   "feedback": [
+    "Y.YY.",
+    ".Y.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "booth",
+   "guesses": [
+    "flunk",
+    "catch",
+    "width",
+    "berth",
+    "booth"
+   ],
+   "feedback": [
+    ".....",
+    "..Y.G",
+    "...GG",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "boozy",
+   "guesses": [
+    "modem",
+    "toast",
+    "forgo",
+    "woozy",
+    "boozy"
+   ],
+   "feedback": [
+    ".G...",
+    ".G...",
+    ".G..Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bosom",
+   "guesses": [
+    "lumpy",
+    "frame",
+    "month",
+    "bosom"
+   ],
+   "feedback": [
+    "..Y..",
+    "...Y.",
+    "YG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "boule",
+   "guesses": [
+    "thorn",
+    "obese",
+    "boule"
+   ],
+   "feedback": [
+    "..Y..",
+    "YY..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bowel",
+   "guesses": [
+    "toddy",
+    "zonal",
+    "bowel"
+   ],
+   "feedback": [
+    ".G...",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bravo",
+   "guesses": [
+    "rough",
+    "front",
+    "primo",
+    "bravo"
+   ],
+   "feedback": [
+    "YY...",
+    ".GY..",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "break",
+   "guesses": [
+    "badge",
+    "beast",
+    "break"
+   ],
+   "feedback": [
+    "GY..Y",
+    "GYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bring",
+   "guesses": [
+    "sushi",
+    "flirt",
+    "wring",
+    "bring"
+   ],
+   "feedback": [
+    "....Y",
+    "..GY.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "brink",
+   "guesses": [
+    "house",
+    "bylaw",
+    "bring",
+    "brink"
+   ],
+   "feedback": [
+    ".....",
+    "G....",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "broad",
+   "guesses": [
+    "scamp",
+    "adult",
+    "bread",
+    "broad"
+   ],
+   "feedback": [
+    "..Y..",
+    "YY...",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "broom",
+   "guesses": [
+    "shaft",
+    "cruel",
+    "groin",
+    "proxy",
+    "brook",
+    "brood"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    ".GG..",
+    ".GG..",
+    "GGGG.",
+    "GGGG."
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "brown",
+   "guesses": [
+    "feast",
+    "wooly",
+    "grown",
+    "crown",
+    "drown",
+    "brown"
+   ],
+   "feedback": [
+    ".....",
+    "Y.G..",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "brunt",
+   "guesses": [
+    "qualm",
+    "bound",
+    "brunt"
+   ],
+   "feedback": [
+    ".Y...",
+    "G.GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "brute",
+   "guesses": [
+    "whiff",
+    "vaunt",
+    "brute"
+   ],
+   "feedback": [
+    ".....",
+    "..G.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "buddy",
+   "guesses": [
+    "ramen",
+    "picky",
+    "goofy",
+    "bushy",
+    "buddy"
+   ],
+   "feedback": [
+    ".....",
+    "....G",
+    "....G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bugle",
+   "guesses": [
+    "chant",
+    "rider",
+    "louse",
+    "bugle"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "Y.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bulky",
+   "guesses": [
+    "smart",
+    "wheel",
+    "billy",
+    "bulky"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "G.G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "burly",
+   "guesses": [
+    "touch",
+    "furry",
+    "burly"
+   ],
+   "feedback": [
+    "..Y..",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "burnt",
+   "guesses": [
+    "couch",
+    "burnt"
+   ],
+   "feedback": [
+    "..Y..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "bused",
+   "guesses": [
+    "error",
+    "melee",
+    "widen",
+    "duvet",
+    "bused"
+   ],
+   "feedback": [
+    "Y....",
+    "...G.",
+    "..YG.",
+    "YG.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "butte",
+   "guesses": [
+    "tweak",
+    "inter",
+    "fetus",
+    "butte"
+   ],
+   "feedback": [
+    "Y.Y..",
+    "..GY.",
+    ".YGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "caddy",
+   "guesses": [
+    "rouge",
+    "thick",
+    "scalp",
+    "canny",
+    "cabby",
+    "caddy"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    ".YY..",
+    "GG..G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cadet",
+   "guesses": [
+    "quilt",
+    "exact",
+    "facet",
+    "cadet"
+   ],
+   "feedback": [
+    "....G",
+    "Y.YYG",
+    ".GYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "candy",
+   "guesses": [
+    "tango",
+    "manly",
+    "candy"
+   ],
+   "feedback": [
+    ".GG..",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "caper",
+   "guesses": [
+    "audio",
+    "plane",
+    "speak",
+    "caper"
+   ],
+   "feedback": [
+    "Y....",
+    "Y.Y.Y",
+    ".YYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "carat",
+   "guesses": [
+    "stilt",
+    "gamut",
+    "cadet",
+    "carat"
+   ],
+   "feedback": [
+    "....G",
+    ".G..G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cargo",
+   "guesses": [
+    "belie",
+    "sauna",
+    "mammy",
+    "cargo"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    ".G...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "carry",
+   "guesses": [
+    "mouse",
+    "aback",
+    "iliac",
+    "catty",
+    "candy",
+    "carry"
+   ],
+   "feedback": [
+    ".....",
+    "Y..Y.",
+    "...YY",
+    "GG..G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "catty",
+   "guesses": [
+    "round",
+    "bicep",
+    "watch",
+    "catty"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".GGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chasm",
+   "guesses": [
+    "fairy",
+    "gonad",
+    "stalk",
+    "phase",
+    "chasm"
+   ],
+   "feedback": [
+    ".Y...",
+    "...Y.",
+    "Y.G..",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cheat",
+   "guesses": [
+    "extol",
+    "trade",
+    "wheat",
+    "cheat"
+   ],
+   "feedback": [
+    "Y.Y..",
+    "Y.Y.Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "check",
+   "guesses": [
+    "tidal",
+    "myrrh",
+    "house",
+    "check"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "Y...Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chide",
+   "guesses": [
+    "guess",
+    "elbow",
+    "rhyme",
+    "chide"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y....",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chief",
+   "guesses": [
+    "alien",
+    "pried",
+    "quiet",
+    "chief"
+   ],
+   "feedback": [
+    "..GG.",
+    "..GG.",
+    "..GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chili",
+   "guesses": [
+    "froze",
+    "limit",
+    "iliac",
+    "chili"
+   ],
+   "feedback": [
+    ".....",
+    "YY.Y.",
+    "YYG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chime",
+   "guesses": [
+    "vogue",
+    "paste",
+    "melee",
+    "rhyme",
+    "chime"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "Y...G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "choir",
+   "guesses": [
+    "where",
+    "thrum",
+    "rhino",
+    "choir"
+   ],
+   "feedback": [
+    ".G.Y.",
+    ".GY..",
+    "YGY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "chuck",
+   "guesses": [
+    "harem",
+    "width",
+    "shuck",
+    "chuck"
+   ],
+   "feedback": [
+    "Y....",
+    "....Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cinch",
+   "guesses": [
+    "scant",
+    "uncle",
+    "crown",
+    "cynic",
+    "cinch"
+   ],
+   "feedback": [
+    ".Y.Y.",
+    ".YY..",
+    "G...Y",
+    "G.GYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "civic",
+   "guesses": [
+    "trice",
+    "chain",
+    "cubic",
+    "civic"
+   ],
+   "feedback": [
+    "..YY.",
+    "G..G.",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "clank",
+   "guesses": [
+    "piggy",
+    "rural",
+    "lance",
+    "clank"
+   ],
+   "feedback": [
+    ".....",
+    "...YY",
+    "YYYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cleft",
+   "guesses": [
+    "polyp",
+    "level",
+    "bless",
+    "fleck",
+    "cleft"
+   ],
+   "feedback": [
+    "..Y..",
+    "YY...",
+    ".GG..",
+    "YGGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "climb",
+   "guesses": [
+    "spout",
+    "learn",
+    "milky",
+    "climb"
+   ],
+   "feedback": [
+    ".....",
+    "Y....",
+    "YYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cling",
+   "guesses": [
+    "latte",
+    "floor",
+    "plumb",
+    "slyly",
+    "click",
+    "cling"
+   ],
+   "feedback": [
+    "Y....",
+    ".G...",
+    ".G...",
+    ".G...",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "clone",
+   "guesses": [
+    "whelp",
+    "abled",
+    "slice",
+    "clone"
+   ],
+   "feedback": [
+    "..YY.",
+    "..YY.",
+    ".G.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cobra",
+   "guesses": [
+    "adobe",
+    "bayou",
+    "cobra"
+   ],
+   "feedback": [
+    "Y.YY.",
+    "YY.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "color",
+   "guesses": [
+    "repel",
+    "lurid",
+    "valor",
+    "color"
+   ],
+   "feedback": [
+    "Y...Y",
+    "Y.Y..",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "comet",
+   "guesses": [
+    "treat",
+    "quiet",
+    "beset",
+    "comet"
+   ],
+   "feedback": [
+    "..Y.G",
+    "...GG",
+    "...GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "coven",
+   "guesses": [
+    "decoy",
+    "score",
+    "coven"
+   ],
+   "feedback": [
+    ".YYY.",
+    ".YY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cramp",
+   "guesses": [
+    "tubal",
+    "spade",
+    "prawn",
+    "cramp"
+   ],
+   "feedback": [
+    "...Y.",
+    ".YG..",
+    "YGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crane",
+   "guesses": [
+    "wryly",
+    "cream",
+    "crane"
+   ],
+   "feedback": [
+    ".G...",
+    "GGYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crank",
+   "guesses": [
+    "gayer",
+    "rural",
+    "drama",
+    "prawn",
+    "frank",
+    "crank"
+   ],
+   "feedback": [
+    ".Y..Y",
+    "Y..Y.",
+    ".GG..",
+    ".GG.Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crate",
+   "guesses": [
+    "shyly",
+    "taken",
+    "irate",
+    "grate",
+    "crate"
+   ],
+   "feedback": [
+    ".....",
+    "YY.Y.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "creak",
+   "guesses": [
+    "bluer",
+    "there",
+    "wreak",
+    "creak"
+   ],
+   "feedback": [
+    "...YY",
+    "..GY.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "creed",
+   "guesses": [
+    "swarm",
+    "refer",
+    "puree",
+    "green",
+    "breed",
+    "creed"
+   ],
+   "feedback": [
+    "...Y.",
+    "YY.G.",
+    "..YGY",
+    ".GGG.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cried",
+   "guesses": [
+    "puree",
+    "waver",
+    "brief",
+    "tried",
+    "dried",
+    "cried"
+   ],
+   "feedback": [
+    "..YG.",
+    "...GY",
+    ".GGG.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crime",
+   "guesses": [
+    "witch",
+    "curio",
+    "crier",
+    "crime"
+   ],
+   "feedback": [
+    ".Y.Y.",
+    "G.YY.",
+    "GGGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crimp",
+   "guesses": [
+    "fruit",
+    "crick",
+    "crimp"
+   ],
+   "feedback": [
+    ".G.Y.",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "crude",
+   "guesses": [
+    "toast",
+    "hunch",
+    "recur",
+    "cruel",
+    "crude"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.Y.",
+    "YYYY.",
+    "GGGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "curry",
+   "guesses": [
+    "sewer",
+    "myrrh",
+    "furry",
+    "curry"
+   ],
+   "feedback": [
+    "....Y",
+    ".YGG.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "cutie",
+   "guesses": [
+    "swoop",
+    "metal",
+    "butte",
+    "cutie"
+   ],
+   "feedback": [
+    ".....",
+    ".YG..",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "daddy",
+   "guesses": [
+    "press",
+    "hunky",
+    "bobby",
+    "jazzy",
+    "fatty",
+    "gayly"
+   ],
+   "feedback": [
+    ".....",
+    "....G",
+    "....G",
+    ".G..G",
+    ".G..G",
+    ".G..G"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "daisy",
+   "guesses": [
+    "shaft",
+    "basic",
+    "daisy"
+   ],
+   "feedback": [
+    "Y.Y..",
+    ".GYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dandy",
+   "guesses": [
+    "pithy",
+    "goofy",
+    "abbey",
+    "wacky",
+    "dandy"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "Y...G",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "datum",
+   "guesses": [
+    "abide",
+    "hoard",
+    "madam",
+    "datum"
+   ],
+   "feedback": [
+    "Y..Y.",
+    "..Y.Y",
+    ".GY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dealt",
+   "guesses": [
+    "vital",
+    "adult",
+    "dealt"
+   ],
+   "feedback": [
+    "..YYY",
+    "YY.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "debit",
+   "guesses": [
+    "voila",
+    "pitch",
+    "stein",
+    "befit",
+    "debit"
+   ],
+   "feedback": [
+    "..Y..",
+    ".YY..",
+    ".YYG.",
+    "YG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "debug",
+   "guesses": [
+    "owner",
+    "saute",
+    "quell",
+    "debug"
+   ],
+   "feedback": [
+    "...Y.",
+    "..Y.Y",
+    ".YY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "decry",
+   "guesses": [
+    "spool",
+    "maker",
+    "query",
+    "berry",
+    "decry"
+   ],
+   "feedback": [
+    ".....",
+    "...YY",
+    "..YGG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "deign",
+   "guesses": [
+    "aside",
+    "edict",
+    "pried",
+    "deign"
+   ],
+   "feedback": [
+    "..GYY",
+    "YYG..",
+    "..GYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "delay",
+   "guesses": [
+    "guppy",
+    "wryly",
+    "milky",
+    "alloy",
+    "salty",
+    "delay"
+   ],
+   "feedback": [
+    "....G",
+    "...YG",
+    "..G.G",
+    "Y.G.G",
+    ".YG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "demur",
+   "guesses": [
+    "ficus",
+    "queue",
+    "rerun",
+    "lemur",
+    "demur"
+   ],
+   "feedback": [
+    "...G.",
+    "..YG.",
+    "YG.G.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "depot",
+   "guesses": [
+    "whoop",
+    "prior",
+    "depot"
+   ],
+   "feedback": [
+    "...GY",
+    "Y..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dingy",
+   "guesses": [
+    "first",
+    "cinch",
+    "lingo",
+    "dingy"
+   ],
+   "feedback": [
+    ".G...",
+    ".GG..",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ditto",
+   "guesses": [
+    "china",
+    "vivid",
+    "tilde",
+    "midst",
+    "ditty",
+    "ditto"
+   ],
+   "feedback": [
+    "..Y..",
+    ".G..Y",
+    "YG.Y.",
+    ".GY.Y",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ditty",
+   "guesses": [
+    "widen",
+    "livid",
+    "dizzy",
+    "diary",
+    "ditty"
+   ],
+   "feedback": [
+    ".GY..",
+    ".G..Y",
+    "GG..G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dopey",
+   "guesses": [
+    "itchy",
+    "funky",
+    "berry",
+    "essay",
+    "gooey",
+    "dopey"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    ".Y..G",
+    "Y...G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dowry",
+   "guesses": [
+    "aware",
+    "worry",
+    "dowry"
+   ],
+   "feedback": [
+    ".Y.G.",
+    "YG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dozen",
+   "guesses": [
+    "brown",
+    "token",
+    "dozen"
+   ],
+   "feedback": [
+    "..Y.G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "draft",
+   "guesses": [
+    "cater",
+    "stark",
+    "grant",
+    "draft"
+   ],
+   "feedback": [
+    ".YY.Y",
+    ".YGY.",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drain",
+   "guesses": [
+    "amaze",
+    "boast",
+    "grail",
+    "drain"
+   ],
+   "feedback": [
+    "..G..",
+    "..G..",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drake",
+   "guesses": [
+    "spend",
+    "elder",
+    "crude",
+    "drove",
+    "drake"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "Y.Y.Y",
+    ".G.YG",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drape",
+   "guesses": [
+    "aloft",
+    "essay",
+    "baker",
+    "reach",
+    "grape",
+    "drape"
+   ],
+   "feedback": [
+    "Y....",
+    "Y..Y.",
+    ".Y.YY",
+    "YYG..",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drill",
+   "guesses": [
+    "loose",
+    "guilt",
+    "chill",
+    "frill",
+    "krill",
+    "drill"
+   ],
+   "feedback": [
+    "Y....",
+    "..GG.",
+    "..GGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drink",
+   "guesses": [
+    "image",
+    "hitch",
+    "lurid",
+    "drink"
+   ],
+   "feedback": [
+    "Y....",
+    ".Y...",
+    "..YYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drool",
+   "guesses": [
+    "later",
+    "droll",
+    "drool"
+   ],
+   "feedback": [
+    "Y...Y",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "drunk",
+   "guesses": [
+    "coven",
+    "burnt",
+    "drunk"
+   ],
+   "feedback": [
+    "....Y",
+    ".YYG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "dusky",
+   "guesses": [
+    "fleet",
+    "amass",
+    "spurn",
+    "husky",
+    "dusky"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "Y.Y..",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "earth",
+   "guesses": [
+    "pinch",
+    "marsh",
+    "earth"
+   ],
+   "feedback": [
+    "....G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "edict",
+   "guesses": [
+    "mange",
+    "joker",
+    "fetus",
+    "edict"
+   ],
+   "feedback": [
+    "....Y",
+    "...Y.",
+    ".YY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "elfin",
+   "guesses": [
+    "brood",
+    "unlit",
+    "plain",
+    "elfin"
+   ],
+   "feedback": [
+    ".....",
+    ".YYG.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "elope",
+   "guesses": [
+    "excel",
+    "elide",
+    "elope"
+   ],
+   "feedback": [
+    "G..YY",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "embed",
+   "guesses": [
+    "enact",
+    "expel",
+    "ember",
+    "embed"
+   ],
+   "feedback": [
+    "G....",
+    "G..G.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "enjoy",
+   "guesses": [
+    "itchy",
+    "gooey",
+    "envoy",
+    "enjoy"
+   ],
+   "feedback": [
+    "....G",
+    ".Y.YG",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ennui",
+   "guesses": [
+    "untie",
+    "ennui"
+   ],
+   "feedback": [
+    "YG.YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "epoch",
+   "guesses": [
+    "exist",
+    "enemy",
+    "error",
+    "epoch"
+   ],
+   "feedback": [
+    "G....",
+    "G....",
+    "G..Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "error",
+   "guesses": [
+    "leery",
+    "grace",
+    "fried",
+    "erupt",
+    "error"
+   ],
+   "feedback": [
+    ".Y.Y.",
+    ".G..Y",
+    ".G.Y.",
+    "GG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "erupt",
+   "guesses": [
+    "maybe",
+    "tenth",
+    "steed",
+    "extol",
+    "evict",
+    "erupt"
+   ],
+   "feedback": [
+    "....Y",
+    "YY...",
+    ".YY..",
+    "G.Y..",
+    "G...G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "essay",
+   "guesses": [
+    "spike",
+    "dress",
+    "asset",
+    "essay"
+   ],
+   "feedback": [
+    "Y...Y",
+    "..YYY",
+    "YGGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "etude",
+   "guesses": [
+    "oaken",
+    "merry",
+    "spice",
+    "elude",
+    "etude"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y...",
+    "....G",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "evade",
+   "guesses": [
+    "their",
+    "knave",
+    "evade"
+   ],
+   "feedback": [
+    "..Y..",
+    "..GYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "every",
+   "guesses": [
+    "stout",
+    "array",
+    "reply",
+    "fiery",
+    "every"
+   ],
+   "feedback": [
+    ".....",
+    ".Y..G",
+    "YY..G",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "evict",
+   "guesses": [
+    "cream",
+    "epoch",
+    "evict"
+   ],
+   "feedback": [
+    "Y.Y..",
+    "G..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "evoke",
+   "guesses": [
+    "apple",
+    "tense",
+    "creme",
+    "evoke"
+   ],
+   "feedback": [
+    "....G",
+    ".Y..G",
+    "..Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "exist",
+   "guesses": [
+    "music",
+    "islet",
+    "exist"
+   ],
+   "feedback": [
+    "..YY.",
+    "YY.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fable",
+   "guesses": [
+    "rhyme",
+    "tilde",
+    "bugle",
+    "noble",
+    "cable",
+    "fable"
+   ],
+   "feedback": [
+    "....G",
+    "..Y.G",
+    "Y..GG",
+    "..GGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fancy",
+   "guesses": [
+    "piece",
+    "quack",
+    "hatch",
+    "fancy"
+   ],
+   "feedback": [
+    "...G.",
+    "..YG.",
+    ".G.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fatty",
+   "guesses": [
+    "shire",
+    "plank",
+    "caddy",
+    "tabby",
+    "fatty"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".G..G",
+    "YG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "favor",
+   "guesses": [
+    "flout",
+    "foamy",
+    "favor"
+   ],
+   "feedback": [
+    "G.Y..",
+    "GYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fecal",
+   "guesses": [
+    "joust",
+    "harem",
+    "adage",
+    "fecal"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.Y.",
+    "Y...Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "femur",
+   "guesses": [
+    "count",
+    "build",
+    "femur"
+   ],
+   "feedback": [
+    "..Y..",
+    ".Y...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "feral",
+   "guesses": [
+    "inter",
+    "ready",
+    "zebra",
+    "feral"
+   ],
+   "feedback": [
+    "...YY",
+    "YGY..",
+    ".G.YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fiend",
+   "guesses": [
+    "track",
+    "melon",
+    "fiend"
+   ],
+   "feedback": [
+    ".....",
+    ".Y..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "filer",
+   "guesses": [
+    "given",
+    "aider",
+    "timer",
+    "fixer",
+    "filer"
+   ],
+   "feedback": [
+    ".G.G.",
+    ".G.GG",
+    ".G.GG",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "filet",
+   "guesses": [
+    "slack",
+    "filth",
+    "filet"
+   ],
+   "feedback": [
+    ".Y...",
+    "GGGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "finch",
+   "guesses": [
+    "annex",
+    "pinto",
+    "vinyl",
+    "minim",
+    "finch"
+   ],
+   "feedback": [
+    "..G..",
+    ".GG..",
+    ".GG..",
+    ".GG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "first",
+   "guesses": [
+    "grown",
+    "flare",
+    "first"
+   ],
+   "feedback": [
+    ".Y...",
+    "G..Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fishy",
+   "guesses": [
+    "amity",
+    "piney",
+    "biddy",
+    "hilly",
+    "fishy"
+   ],
+   "feedback": [
+    "..Y.G",
+    ".G..G",
+    ".G..G",
+    "YG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fixer",
+   "guesses": [
+    "rusty",
+    "brief",
+    "filer",
+    "fixer"
+   ],
+   "feedback": [
+    "Y....",
+    ".YYGY",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flame",
+   "guesses": [
+    "drone",
+    "shake",
+    "elate",
+    "glaze",
+    "place",
+    "flame"
+   ],
+   "feedback": [
+    "....G",
+    "..G.G",
+    ".GG.G",
+    ".GG.G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flank",
+   "guesses": [
+    "baggy",
+    "space",
+    "award",
+    "khaki",
+    "flank"
+   ],
+   "feedback": [
+    ".Y...",
+    "..G..",
+    "..G..",
+    "Y.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fleck",
+   "guesses": [
+    "enemy",
+    "ideal",
+    "whelp",
+    "fleck"
+   ],
+   "feedback": [
+    "..G..",
+    "..G.Y",
+    "..GY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flesh",
+   "guesses": [
+    "snowy",
+    "lupus",
+    "blast",
+    "flesh"
+   ],
+   "feedback": [
+    "Y....",
+    "Y...Y",
+    ".G.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flick",
+   "guesses": [
+    "tonic",
+    "crier",
+    "slick",
+    "flick"
+   ],
+   "feedback": [
+    "...YY",
+    "Y.G..",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flock",
+   "guesses": [
+    "sieve",
+    "dwarf",
+    "folly",
+    "flock"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "GYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flour",
+   "guesses": [
+    "weary",
+    "froth",
+    "flour"
+   ],
+   "feedback": [
+    "...Y.",
+    "GYG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "flung",
+   "guesses": [
+    "graze",
+    "fight",
+    "flung"
+   ],
+   "feedback": [
+    "Y....",
+    "G.Y..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "focal",
+   "guesses": [
+    "truck",
+    "clang",
+    "vocal",
+    "local",
+    "focal"
+   ],
+   "feedback": [
+    "...Y.",
+    "YYY..",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "focus",
+   "guesses": [
+    "spark",
+    "guess",
+    "bonus",
+    "focus"
+   ],
+   "feedback": [
+    "Y....",
+    ".Y..G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "foist",
+   "guesses": [
+    "groan",
+    "cello",
+    "south",
+    "joist",
+    "moist",
+    "foist"
+   ],
+   "feedback": [
+    "..Y..",
+    "....Y",
+    "YG.Y.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "force",
+   "guesses": [
+    "umbra",
+    "drier",
+    "verve",
+    "force"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y.Y.",
+    "..G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "forte",
+   "guesses": [
+    "avail",
+    "swung",
+    "photo",
+    "forte"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    "..YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "frame",
+   "guesses": [
+    "rower",
+    "price",
+    "graze",
+    "frame"
+   ],
+   "feedback": [
+    "Y..Y.",
+    ".G..G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "freed",
+   "guesses": [
+    "nutty",
+    "oxide",
+    "speed",
+    "freed"
+   ],
+   "feedback": [
+    ".....",
+    "...YY",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "friar",
+   "guesses": [
+    "siege",
+    "pupil",
+    "briny",
+    "trick",
+    "friar"
+   ],
+   "feedback": [
+    ".Y...",
+    "...Y.",
+    ".GG..",
+    ".GG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fried",
+   "guesses": [
+    "bonus",
+    "weigh",
+    "drive",
+    "fried"
+   ],
+   "feedback": [
+    ".....",
+    ".YG..",
+    "YGG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fungi",
+   "guesses": [
+    "metro",
+    "basil",
+    "vying",
+    "fungi"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "..YYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "fuzzy",
+   "guesses": [
+    "daisy",
+    "ebony",
+    "guppy",
+    "mucky",
+    "furry",
+    "fully"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    ".G..G",
+    ".G..G",
+    "GG..G",
+    "GG..G"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "gamer",
+   "guesses": [
+    "globe",
+    "given",
+    "gayer",
+    "gazer",
+    "gamer"
+   ],
+   "feedback": [
+    "G...Y",
+    "G..G.",
+    "GG.GG",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gaudy",
+   "guesses": [
+    "bilge",
+    "organ",
+    "gaudy"
+   ],
+   "feedback": [
+    "...Y.",
+    "..YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gaunt",
+   "guesses": [
+    "mossy",
+    "value",
+    "taunt",
+    "jaunt",
+    "gaunt"
+   ],
+   "feedback": [
+    ".....",
+    ".G.Y.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gazer",
+   "guesses": [
+    "brunt",
+    "pearl",
+    "aider",
+    "gazer"
+   ],
+   "feedback": [
+    ".Y...",
+    ".YYY.",
+    "Y..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "geeky",
+   "guesses": [
+    "cabal",
+    "prone",
+    "thief",
+    "geeky"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "...Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "genre",
+   "guesses": [
+    "mulch",
+    "tarot",
+    "fried",
+    "every",
+    "genre"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".Y.Y.",
+    "Y.YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "giddy",
+   "guesses": [
+    "merry",
+    "fully",
+    "toddy",
+    "caddy",
+    "biddy",
+    "giddy"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "..GGG",
+    "..GGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "given",
+   "guesses": [
+    "email",
+    "noise",
+    "piney",
+    "widen",
+    "vixen",
+    "given"
+   ],
+   "feedback": [
+    "Y..Y.",
+    "Y.Y.Y",
+    ".GYG.",
+    ".G.GG",
+    "YG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "glare",
+   "guesses": [
+    "shank",
+    "leave",
+    "blame",
+    "flare",
+    "glare"
+   ],
+   "feedback": [
+    "..G..",
+    "Y.G.G",
+    ".GG.G",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gloat",
+   "guesses": [
+    "ingot",
+    "gloat"
+   ],
+   "feedback": [
+    "..YYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "glyph",
+   "guesses": [
+    "delay",
+    "lying",
+    "glyph"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "YY..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "goody",
+   "guesses": [
+    "agape",
+    "login",
+    "cough",
+    "goody"
+   ],
+   "feedback": [
+    ".Y...",
+    ".GY..",
+    ".G.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grace",
+   "guesses": [
+    "wrong",
+    "grass",
+    "grave",
+    "grate",
+    "grape",
+    "grace"
+   ],
+   "feedback": [
+    ".G..Y",
+    "GGG..",
+    "GGG.G",
+    "GGG.G",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grade",
+   "guesses": [
+    "basin",
+    "ultra",
+    "foray",
+    "grace",
+    "grade"
+   ],
+   "feedback": [
+    ".Y...",
+    "...YY",
+    "..YY.",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "graft",
+   "guesses": [
+    "graft"
+   ],
+   "feedback": [
+    "GGGGG"
+   ],
+   "consistent": [
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grain",
+   "guesses": [
+    "squad",
+    "paper",
+    "tract",
+    "grail",
+    "grain"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y..Y",
+    ".GG..",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grape",
+   "guesses": [
+    "farce",
+    "drape",
+    "grape"
+   ],
+   "feedback": [
+    ".YY.G",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grass",
+   "guesses": [
+    "towel",
+    "funny",
+    "prick",
+    "brass",
+    "grass"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    ".G...",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "green",
+   "guesses": [
+    "basic",
+    "grown",
+    "green"
+   ],
+   "feedback": [
+    ".....",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grind",
+   "guesses": [
+    "ready",
+    "lurid",
+    "third",
+    "grind"
+   ],
+   "feedback": [
+    "Y..Y.",
+    "..YYG",
+    "..GYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gross",
+   "guesses": [
+    "fugue",
+    "glass",
+    "gross"
+   ],
+   "feedback": [
+    "..Y..",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grout",
+   "guesses": [
+    "pizza",
+    "trove",
+    "front",
+    "grout"
+   ],
+   "feedback": [
+    ".....",
+    "YGG..",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "grown",
+   "guesses": [
+    "cleft",
+    "arbor",
+    "irony",
+    "drown",
+    "grown"
+   ],
+   "feedback": [
+    ".....",
+    ".G.Y.",
+    ".GGY.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gruff",
+   "guesses": [
+    "gayly",
+    "gross",
+    "grief",
+    "gruff"
+   ],
+   "feedback": [
+    "G....",
+    "GG...",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "guard",
+   "guesses": [
+    "slate",
+    "diary",
+    "board",
+    "award",
+    "guard"
+   ],
+   "feedback": [
+    "..G..",
+    "Y.GG.",
+    "..GGG",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "guava",
+   "guesses": [
+    "forum",
+    "sauna",
+    "guava"
+   ],
+   "feedback": [
+    "...Y.",
+    ".YY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "guide",
+   "guesses": [
+    "teach",
+    "liken",
+    "poise",
+    "drive",
+    "guide"
+   ],
+   "feedback": [
+    ".Y...",
+    ".Y.Y.",
+    "..G.G",
+    "Y.G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "guild",
+   "guesses": [
+    "cobra",
+    "liege",
+    "sling",
+    "guild"
+   ],
+   "feedback": [
+    ".....",
+    "YY.Y.",
+    ".YG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "gummy",
+   "guesses": [
+    "river",
+    "ghost",
+    "gland",
+    "guppy",
+    "gummy"
+   ],
+   "feedback": [
+    ".....",
+    "G....",
+    "G....",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hairy",
+   "guesses": [
+    "medal",
+    "apart",
+    "fairy",
+    "hairy"
+   ],
+   "feedback": [
+    "...Y.",
+    "Y..G.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "halve",
+   "guesses": [
+    "titan",
+    "swash",
+    "hazel",
+    "halve"
+   ],
+   "feedback": [
+    "...Y.",
+    "..Y.Y",
+    "GG.YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "harry",
+   "guesses": [
+    "three",
+    "myrrh",
+    "harry"
+   ],
+   "feedback": [
+    ".YG..",
+    ".YGGY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hater",
+   "guesses": [
+    "amble",
+    "freak",
+    "water",
+    "cater",
+    "eater",
+    "hater"
+   ],
+   "feedback": [
+    "Y...Y",
+    ".YYY.",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "haven",
+   "guesses": [
+    "ombre",
+    "sepia",
+    "taken",
+    "laden",
+    "haven"
+   ],
+   "feedback": [
+    "....Y",
+    ".Y..Y",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hazel",
+   "guesses": [
+    "saute",
+    "payer",
+    "oaken",
+    "camel",
+    "bagel",
+    "hazel"
+   ],
+   "feedback": [
+    ".G..Y",
+    ".G.G.",
+    ".G.G.",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "heave",
+   "guesses": [
+    "lorry",
+    "seven",
+    "weave",
+    "heave"
+   ],
+   "feedback": [
+    ".....",
+    ".GYY.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "heavy",
+   "guesses": [
+    "among",
+    "vault",
+    "weave",
+    "heavy"
+   ],
+   "feedback": [
+    "Y....",
+    "YY...",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hedge",
+   "guesses": [
+    "elegy",
+    "merge",
+    "wedge",
+    "hedge"
+   ],
+   "feedback": [
+    "Y.YG.",
+    ".G.GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hello",
+   "guesses": [
+    "fungi",
+    "smart",
+    "booby",
+    "cello",
+    "hello"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    ".Y...",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hippo",
+   "guesses": [
+    "organ",
+    "hobby",
+    "hello",
+    "hippo"
+   ],
+   "feedback": [
+    "Y....",
+    "GY...",
+    "G...G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hoard",
+   "guesses": [
+    "zesty",
+    "groan",
+    "vapor",
+    "cobra",
+    "hoard"
+   ],
+   "feedback": [
+    ".....",
+    ".YYY.",
+    ".Y.YY",
+    ".G.GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "homer",
+   "guesses": [
+    "diner",
+    "sewer",
+    "taper",
+    "roger",
+    "cover",
+    "boxer"
+   ],
+   "feedback": [
+    "...GG",
+    "...GG",
+    "...GG",
+    ".G.GG",
+    ".G.GG",
+    ".G.GG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "honor",
+   "guesses": [
+    "pedal",
+    "forum",
+    "rotor",
+    "honor"
+   ],
+   "feedback": [
+    ".....",
+    ".GY..",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "horse",
+   "guesses": [
+    "sixty",
+    "bused",
+    "fresh",
+    "horse"
+   ],
+   "feedback": [
+    "Y....",
+    "..YY.",
+    ".YYGY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hound",
+   "guesses": [
+    "glove",
+    "coast",
+    "wordy",
+    "pound",
+    "found",
+    "bound"
+   ],
+   "feedback": [
+    "..Y..",
+    ".G...",
+    ".G.Y.",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "hovel",
+   "guesses": [
+    "lager",
+    "sleet",
+    "model",
+    "bowel",
+    "novel",
+    "hovel"
+   ],
+   "feedback": [
+    "Y..G.",
+    ".Y.G.",
+    ".G.GG",
+    ".G.GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "howdy",
+   "guesses": [
+    "clack",
+    "outdo",
+    "diode",
+    "wordy",
+    "howdy"
+   ],
+   "feedback": [
+    ".....",
+    "Y..G.",
+    "..YG.",
+    "YG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "human",
+   "guesses": [
+    "rebus",
+    "guilt",
+    "puppy",
+    "munch",
+    "human"
+   ],
+   "feedback": [
+    "...Y.",
+    ".G...",
+    ".G...",
+    "YGY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hunky",
+   "guesses": [
+    "wheel",
+    "punch",
+    "hunky"
+   ],
+   "feedback": [
+    ".Y...",
+    ".GG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "husky",
+   "guesses": [
+    "piggy",
+    "jazzy",
+    "envoy",
+    "ruddy",
+    "lucky",
+    "husky"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "....G",
+    ".G..G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hutch",
+   "guesses": [
+    "verge",
+    "habit",
+    "hotly",
+    "hutch"
+   ],
+   "feedback": [
+    ".....",
+    "G...Y",
+    "G.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "hydro",
+   "guesses": [
+    "swish",
+    "cheat",
+    "horny",
+    "hydro"
+   ],
+   "feedback": [
+    "....Y",
+    ".Y...",
+    "GYY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "idiom",
+   "guesses": [
+    "vapid",
+    "widen",
+    "idyll",
+    "idiom"
+   ],
+   "feedback": [
+    "...YY",
+    ".YY..",
+    "GG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "idler",
+   "guesses": [
+    "havoc",
+    "imbue",
+    "infer",
+    "idler"
+   ],
+   "feedback": [
+    ".....",
+    "G...Y",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "igloo",
+   "guesses": [
+    "brawn",
+    "skimp",
+    "fifty",
+    "helix",
+    "igloo"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".Y...",
+    "..GY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "image",
+   "guesses": [
+    "beady",
+    "shape",
+    "knave",
+    "craze",
+    "elate",
+    "image"
+   ],
+   "feedback": [
+    ".YG..",
+    "..G.G",
+    "..G.G",
+    "..G.G",
+    "..G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "imply",
+   "guesses": [
+    "cedar",
+    "piggy",
+    "imply"
+   ],
+   "feedback": [
+    ".....",
+    "YY..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "inbox",
+   "guesses": [
+    "deter",
+    "bacon",
+    "inbox"
+   ],
+   "feedback": [
+    ".....",
+    "Y..GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "infer",
+   "guesses": [
+    "facet",
+    "brief",
+    "infer"
+   ],
+   "feedback": [
+    "Y..G.",
+    ".YYGY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "inlay",
+   "guesses": [
+    "evoke",
+    "gaily",
+    "inlay"
+   ],
+   "feedback": [
+    ".....",
+    ".YYYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "inlet",
+   "guesses": [
+    "vista",
+    "motif",
+    "itchy",
+    "inept",
+    "inlet"
+   ],
+   "feedback": [
+    ".Y.Y.",
+    "..YY.",
+    "GY...",
+    "GGY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "input",
+   "guesses": [
+    "glove",
+    "hippy",
+    "input"
+   ],
+   "feedback": [
+    ".....",
+    ".YG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "inter",
+   "guesses": [
+    "larva",
+    "shirt",
+    "tiger",
+    "inter"
+   ],
+   "feedback": [
+    "..Y..",
+    "..YYY",
+    "YY.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ivory",
+   "guesses": [
+    "pagan",
+    "cliff",
+    "sieve",
+    "ovoid",
+    "ivory"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".Y.Y.",
+    ".GGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "jazzy",
+   "guesses": [
+    "tonga",
+    "chasm",
+    "wafer",
+    "vapid",
+    "kayak",
+    "jazzy"
+   ],
+   "feedback": [
+    "....Y",
+    "..Y..",
+    ".G...",
+    ".G...",
+    ".GY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "juicy",
+   "guesses": [
+    "itchy",
+    "juicy"
+   ],
+   "feedback": [
+    "Y.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "kiosk",
+   "guesses": [
+    "quasi",
+    "brisk",
+    "kiosk"
+   ],
+   "feedback": [
+    "...GY",
+    "..YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "knock",
+   "guesses": [
+    "pecan",
+    "winch",
+    "knock"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "..YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "knoll",
+   "guesses": [
+    "perch",
+    "sauna",
+    "minim",
+    "flown",
+    "knoll"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "..Y..",
+    ".YG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "label",
+   "guesses": [
+    "creak",
+    "abode",
+    "beast",
+    "label"
+   ],
+   "feedback": [
+    "..YY.",
+    "YY..Y",
+    "YYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "latte",
+   "guesses": [
+    "mania",
+    "gazer",
+    "halve",
+    "latte"
+   ],
+   "feedback": [
+    ".G...",
+    ".G.Y.",
+    ".GY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "leach",
+   "guesses": [
+    "heady",
+    "teach",
+    "reach",
+    "peach",
+    "leach"
+   ],
+   "feedback": [
+    "YGG..",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "leash",
+   "guesses": [
+    "tally",
+    "alibi",
+    "regal",
+    "leave",
+    "leash"
+   ],
+   "feedback": [
+    ".YY..",
+    "YY...",
+    ".G.YY",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "level",
+   "guesses": [
+    "dingo",
+    "smelt",
+    "hazel",
+    "cruel",
+    "bevel",
+    "level"
+   ],
+   "feedback": [
+    ".....",
+    "..YY.",
+    "...GG",
+    "...GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "liege",
+   "guesses": [
+    "widen",
+    "title",
+    "liege"
+   ],
+   "feedback": [
+    ".G.Y.",
+    ".G.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "light",
+   "guesses": [
+    "cobra",
+    "vixen",
+    "sissy",
+    "wight",
+    "light"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    ".G...",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "loser",
+   "guesses": [
+    "nudge",
+    "welsh",
+    "sleep",
+    "loser"
+   ],
+   "feedback": [
+    "....Y",
+    ".YYY.",
+    "YY.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "louse",
+   "guesses": [
+    "baton",
+    "moldy",
+    "lower",
+    "louse"
+   ],
+   "feedback": [
+    "...Y.",
+    ".GY..",
+    "GG.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "loyal",
+   "guesses": [
+    "scone",
+    "outdo",
+    "lorry",
+    "loyal"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y....",
+    "GG..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "lucky",
+   "guesses": [
+    "bulky",
+    "lucky"
+   ],
+   "feedback": [
+    ".GYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "lunar",
+   "guesses": [
+    "recut",
+    "druid",
+    "quark",
+    "sugar",
+    "lunar"
+   ],
+   "feedback": [
+    "Y..Y.",
+    ".YY..",
+    ".GYY.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "lupus",
+   "guesses": [
+    "drove",
+    "shawl",
+    "lupus"
+   ],
+   "feedback": [
+    ".....",
+    "Y...Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mafia",
+   "guesses": [
+    "daily",
+    "habit",
+    "magic",
+    "maxim",
+    "mafia"
+   ],
+   "feedback": [
+    ".GY..",
+    ".G.G.",
+    "GG.G.",
+    "GG.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mamma",
+   "guesses": [
+    "pesky",
+    "awful",
+    "groan",
+    "hatch",
+    "mamma"
+   ],
+   "feedback": [
+    ".....",
+    "Y....",
+    "...Y.",
+    ".G...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "manly",
+   "guesses": [
+    "creed",
+    "lying",
+    "manly"
+   ],
+   "feedback": [
+    ".....",
+    "YY.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "march",
+   "guesses": [
+    "ready",
+    "favor",
+    "march"
+   ],
+   "feedback": [
+    "Y.Y..",
+    ".G..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "match",
+   "guesses": [
+    "cabal",
+    "macro",
+    "magic",
+    "match"
+   ],
+   "feedback": [
+    "YG...",
+    "GGY..",
+    "GG..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "meaty",
+   "guesses": [
+    "white",
+    "testy",
+    "meaty"
+   ],
+   "feedback": [
+    "...GY",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mecca",
+   "guesses": [
+    "groom",
+    "manic",
+    "mecca"
+   ],
+   "feedback": [
+    "....Y",
+    "GY..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "medal",
+   "guesses": [
+    "cargo",
+    "inane",
+    "abled",
+    "medal"
+   ],
+   "feedback": [
+    ".Y...",
+    "..Y.Y",
+    "Y.YYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "merge",
+   "guesses": [
+    "lance",
+    "swore",
+    "rhyme",
+    "merge"
+   ],
+   "feedback": [
+    "....G",
+    "...YG",
+    "Y..YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "metal",
+   "guesses": [
+    "purer",
+    "decal",
+    "legal",
+    "metal"
+   ],
+   "feedback": [
+    "...Y.",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "metro",
+   "guesses": [
+    "meaty",
+    "merit",
+    "meter",
+    "metro"
+   ],
+   "feedback": [
+    "GG.Y.",
+    "GGY.Y",
+    "GGG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "miner",
+   "guesses": [
+    "verge",
+    "later",
+    "upper",
+    "inner",
+    "miner"
+   ],
+   "feedback": [
+    ".YY..",
+    "...GG",
+    "...GG",
+    "Y.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mirth",
+   "guesses": [
+    "credo",
+    "quart",
+    "girth",
+    "mirth"
+   ],
+   "feedback": [
+    ".Y...",
+    "...YY",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "missy",
+   "guesses": [
+    "spook",
+    "tease",
+    "fussy",
+    "missy"
+   ],
+   "feedback": [
+    "Y....",
+    "...G.",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mocha",
+   "guesses": [
+    "lingo",
+    "sooty",
+    "vouch",
+    "mocha"
+   ],
+   "feedback": [
+    "....Y",
+    ".G...",
+    ".G.YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mossy",
+   "guesses": [
+    "corny",
+    "golly",
+    "soapy",
+    "bossy",
+    "mossy"
+   ],
+   "feedback": [
+    ".G..G",
+    ".G..G",
+    "YG..G",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "motor",
+   "guesses": [
+    "betel",
+    "patsy",
+    "intro",
+    "rotor",
+    "motor"
+   ],
+   "feedback": [
+    "..G..",
+    "..G..",
+    "..GYY",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mouth",
+   "guesses": [
+    "mecca",
+    "mossy",
+    "month",
+    "mouth"
+   ],
+   "feedback": [
+    "G....",
+    "GG...",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "movie",
+   "guesses": [
+    "alien",
+    "pixie",
+    "cutie",
+    "movie"
+   ],
+   "feedback": [
+    "..YY.",
+    "...GG",
+    "...GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mucus",
+   "guesses": [
+    "aloft",
+    "rupee",
+    "sunny",
+    "mucus"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    "YG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "muddy",
+   "guesses": [
+    "china",
+    "robot",
+    "fuzzy",
+    "lumpy",
+    "muddy"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    ".G..G",
+    ".GY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "munch",
+   "guesses": [
+    "sewer",
+    "champ",
+    "munch"
+   ],
+   "feedback": [
+    ".....",
+    "YY.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "mushy",
+   "guesses": [
+    "creep",
+    "hotly",
+    "fishy",
+    "mushy"
+   ],
+   "feedback": [
+    ".....",
+    "Y...G",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "musty",
+   "guesses": [
+    "bayou",
+    "dummy",
+    "mucky",
+    "mushy",
+    "musty"
+   ],
+   "feedback": [
+    "..Y.Y",
+    ".GY.G",
+    "GG..G",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "myrrh",
+   "guesses": [
+    "flour",
+    "brash",
+    "retch",
+    "myrrh"
+   ],
+   "feedback": [
+    "....Y",
+    ".Y..G",
+    "Y...G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "naive",
+   "guesses": [
+    "hoard",
+    "acute",
+    "valve",
+    "naive"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y...G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "nerve",
+   "guesses": [
+    "shire",
+    "rogue",
+    "brake",
+    "nerve"
+   ],
+   "feedback": [
+    "...YG",
+    "Y...G",
+    ".Y..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "never",
+   "guesses": [
+    "epoch",
+    "abbey",
+    "steed",
+    "newer",
+    "never"
+   ],
+   "feedback": [
+    "Y....",
+    "...G.",
+    "..YG.",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ninja",
+   "guesses": [
+    "crepe",
+    "undid",
+    "giant",
+    "final",
+    "ninja"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.Y.",
+    ".GYY.",
+    ".GGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ninth",
+   "guesses": [
+    "spark",
+    "enjoy",
+    "tunic",
+    "ninth"
+   ],
+   "feedback": [
+    ".....",
+    ".Y...",
+    "Y.GY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "noise",
+   "guesses": [
+    "excel",
+    "press",
+    "beast",
+    "moose",
+    "house",
+    "noise"
+   ],
+   "feedback": [
+    "Y....",
+    "..YG.",
+    ".Y.G.",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "nomad",
+   "guesses": [
+    "horde",
+    "today",
+    "gonad",
+    "nomad"
+   ],
+   "feedback": [
+    ".G.Y.",
+    ".GYG.",
+    ".GYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "nosey",
+   "guesses": [
+    "emcee",
+    "libel",
+    "water",
+    "unfed",
+    "nosey"
+   ],
+   "feedback": [
+    "...G.",
+    "...G.",
+    "...G.",
+    ".Y.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "notch",
+   "guesses": [
+    "cluck",
+    "hence",
+    "notch"
+   ],
+   "feedback": [
+    "...G.",
+    "Y.YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "nutty",
+   "guesses": [
+    "slimy",
+    "proxy",
+    "hefty",
+    "tatty",
+    "nutty"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "...GG",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "occur",
+   "guesses": [
+    "realm",
+    "drink",
+    "sport",
+    "juror",
+    "occur"
+   ],
+   "feedback": [
+    "Y....",
+    ".Y...",
+    "..YY.",
+    ".Y.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "oddly",
+   "guesses": [
+    "waive",
+    "stuff",
+    "nobly",
+    "oddly"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    ".Y.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "olden",
+   "guesses": [
+    "mauve",
+    "eking",
+    "nosey",
+    "often",
+    "olden"
+   ],
+   "feedback": [
+    "....Y",
+    "Y..Y.",
+    "YY.G.",
+    "G..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "omega",
+   "guesses": [
+    "white",
+    "beefy",
+    "amend",
+    "omega"
+   ],
+   "feedback": [
+    "....Y",
+    "..G..",
+    "YGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "opera",
+   "guesses": [
+    "input",
+    "bleep",
+    "sperm",
+    "opera"
+   ],
+   "feedback": [
+    "..Y..",
+    "..G.Y",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "optic",
+   "guesses": [
+    "stunt",
+    "tacky",
+    "botch",
+    "optic"
+   ],
+   "feedback": [
+    ".Y...",
+    "Y.Y..",
+    ".YGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "order",
+   "guesses": [
+    "navel",
+    "creep",
+    "fried",
+    "order"
+   ],
+   "feedback": [
+    "...G.",
+    ".G.G.",
+    ".G.GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ovary",
+   "guesses": [
+    "cling",
+    "verse",
+    "ovary"
+   ],
+   "feedback": [
+    ".....",
+    "Y.Y..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pagan",
+   "guesses": [
+    "ghoul",
+    "anger",
+    "pagan"
+   ],
+   "feedback": [
+    "Y....",
+    "YYG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "paler",
+   "guesses": [
+    "ninja",
+    "raspy",
+    "caper",
+    "paler"
+   ],
+   "feedback": [
+    "....Y",
+    "YG.Y.",
+    ".GYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "parka",
+   "guesses": [
+    "bawdy",
+    "lasso",
+    "hater",
+    "cairn",
+    "parka"
+   ],
+   "feedback": [
+    ".G...",
+    ".G...",
+    ".G..Y",
+    ".G.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "parse",
+   "guesses": [
+    "artsy",
+    "marsh",
+    "parse"
+   ],
+   "feedback": [
+    "YY.G.",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "paste",
+   "guesses": [
+    "aider",
+    "clean",
+    "saute",
+    "waste",
+    "taste",
+    "paste"
+   ],
+   "feedback": [
+    "Y..Y.",
+    "..YY.",
+    "YG.GG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pause",
+   "guesses": [
+    "meaty",
+    "fable",
+    "dance",
+    "raise",
+    "pause"
+   ],
+   "feedback": [
+    ".YY..",
+    ".G..G",
+    ".G..G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pearl",
+   "guesses": [
+    "notch",
+    "lipid",
+    "pulpy",
+    "pearl"
+   ],
+   "feedback": [
+    ".....",
+    "Y.Y..",
+    "G.Y..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "photo",
+   "guesses": [
+    "space",
+    "blimp",
+    "puffy",
+    "prong",
+    "photo"
+   ],
+   "feedback": [
+    ".Y...",
+    "....Y",
+    "G....",
+    "G.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "piece",
+   "guesses": [
+    "robot",
+    "ashen",
+    "plume",
+    "pixie",
+    "piece"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "G...G",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "piety",
+   "guesses": [
+    "nanny",
+    "poppy",
+    "pithy",
+    "piety"
+   ],
+   "feedback": [
+    "....G",
+    "G...G",
+    "GGY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "piggy",
+   "guesses": [
+    "sally",
+    "covey",
+    "bitty",
+    "giddy",
+    "piggy"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    ".G..G",
+    "YG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pinky",
+   "guesses": [
+    "brace",
+    "swift",
+    "dingy",
+    "ninny",
+    "pinky"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".GG.G",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "piper",
+   "guesses": [
+    "brash",
+    "fever",
+    "poker",
+    "purer",
+    "plier",
+    "piper"
+   ],
+   "feedback": [
+    ".Y...",
+    "...GG",
+    "G..GG",
+    "G..GG",
+    "G.YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pixie",
+   "guesses": [
+    "night",
+    "billy",
+    "sieve",
+    "pixie"
+   ],
+   "feedback": [
+    ".G...",
+    ".G...",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "place",
+   "guesses": [
+    "spiny",
+    "leapt",
+    "place"
+   ],
+   "feedback": [
+    ".Y...",
+    "YYGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "plait",
+   "guesses": [
+    "cramp",
+    "phase",
+    "piano",
+    "plaid",
+    "plait"
+   ],
+   "feedback": [
+    "..G.Y",
+    "G.G..",
+    "GYG..",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "plank",
+   "guesses": [
+    "impel",
+    "polyp",
+    "plaza",
+    "plant",
+    "plank"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "G.Y..",
+    "GGG..",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "polar",
+   "guesses": [
+    "goner",
+    "color",
+    "molar",
+    "polar"
+   ],
+   "feedback": [
+    ".G..G",
+    ".GG.G",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "poppy",
+   "guesses": [
+    "waive",
+    "flock",
+    "robot",
+    "soggy",
+    "poppy"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".G...",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "posit",
+   "guesses": [
+    "stiff",
+    "islet",
+    "visit",
+    "posit"
+   ],
+   "feedback": [
+    "YYY..",
+    "YY..G",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pouch",
+   "guesses": [
+    "power",
+    "pound",
+    "pouch"
+   ],
+   "feedback": [
+    "GG...",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "prize",
+   "guesses": [
+    "juicy",
+    "weird",
+    "raise",
+    "grime",
+    "tripe",
+    "prize"
+   ],
+   "feedback": [
+    "..G..",
+    ".YGY.",
+    "Y.G.G",
+    ".GG.G",
+    ".GGYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "prong",
+   "guesses": [
+    "flame",
+    "crust",
+    "briny",
+    "prong"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    ".G.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "proof",
+   "guesses": [
+    "wacky",
+    "infer",
+    "forgo",
+    "proof"
+   ],
+   "feedback": [
+    ".....",
+    "..Y.Y",
+    "YYY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "puffy",
+   "guesses": [
+    "giant",
+    "slurp",
+    "dumpy",
+    "puffy"
+   ],
+   "feedback": [
+    ".....",
+    "..Y.Y",
+    ".G.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "punch",
+   "guesses": [
+    "motto",
+    "snake",
+    "icing",
+    "bunch",
+    "punch"
+   ],
+   "feedback": [
+    ".....",
+    ".Y...",
+    ".Y.Y.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "pupil",
+   "guesses": [
+    "froth",
+    "gayly",
+    "elide",
+    "civil",
+    "pupil"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    ".YY..",
+    "...GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "puppy",
+   "guesses": [
+    "hydro",
+    "savvy",
+    "fully",
+    "puppy"
+   ],
+   "feedback": [
+    ".Y...",
+    "....G",
+    ".G..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "puree",
+   "guesses": [
+    "proof",
+    "piper",
+    "puree"
+   ],
+   "feedback": [
+    "GY...",
+    "G..GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "purge",
+   "guesses": [
+    "carat",
+    "juror",
+    "surly",
+    "purge"
+   ],
+   "feedback": [
+    "..G..",
+    ".GG..",
+    ".GG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "purse",
+   "guesses": [
+    "loopy",
+    "spare",
+    "purse"
+   ],
+   "feedback": [
+    "...Y.",
+    "YY.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "quake",
+   "guesses": [
+    "chess",
+    "leant",
+    "grade",
+    "amaze",
+    "quake"
+   ],
+   "feedback": [
+    "..Y..",
+    ".YG..",
+    "..G.G",
+    "..G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "queen",
+   "guesses": [
+    "sonar",
+    "kneed",
+    "queen"
+   ],
+   "feedback": [
+    "..Y..",
+    ".YGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "query",
+   "guesses": [
+    "chief",
+    "taste",
+    "debug",
+    "query"
+   ],
+   "feedback": [
+    "...Y.",
+    "....Y",
+    ".Y.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "queue",
+   "guesses": [
+    "pedal",
+    "niece",
+    "queue"
+   ],
+   "feedback": [
+    ".Y...",
+    "..G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "quilt",
+   "guesses": [
+    "guide",
+    "juicy",
+    "quirk",
+    "quilt"
+   ],
+   "feedback": [
+    ".GG..",
+    ".GG..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "quirk",
+   "guesses": [
+    "roach",
+    "brute",
+    "murky",
+    "quirk"
+   ],
+   "feedback": [
+    "Y....",
+    ".YY..",
+    ".GYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "quoth",
+   "guesses": [
+    "motif",
+    "ovate",
+    "quoth"
+   ],
+   "feedback": [
+    ".YY..",
+    "Y..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rabid",
+   "guesses": [
+    "beech",
+    "rugby",
+    "robot",
+    "rabid"
+   ],
+   "feedback": [
+    "Y....",
+    "G..Y.",
+    "G.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "radio",
+   "guesses": [
+    "orbit",
+    "curio",
+    "radio"
+   ],
+   "feedback": [
+    "YY.G.",
+    "..YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ralph",
+   "guesses": [
+    "flood",
+    "willy",
+    "eclat",
+    "salsa",
+    "ralph"
+   ],
+   "feedback": [
+    ".Y...",
+    "..G..",
+    "..GY.",
+    ".GG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ramen",
+   "guesses": [
+    "niche",
+    "began",
+    "taken",
+    "waxen",
+    "laden",
+    "ramen"
+   ],
+   "feedback": [
+    "Y...Y",
+    ".Y.YG",
+    ".G.GG",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "ranch",
+   "guesses": [
+    "modal",
+    "patch",
+    "ranch"
+   ],
+   "feedback": [
+    "...Y.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rapid",
+   "guesses": [
+    "husky",
+    "newer",
+    "frail",
+    "acrid",
+    "rapid"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    ".YYG.",
+    "Y.YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "raven",
+   "guesses": [
+    "parer",
+    "raven"
+   ],
+   "feedback": [
+    ".GYG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "reach",
+   "guesses": [
+    "clock",
+    "witch",
+    "beach",
+    "reach"
+   ],
+   "feedback": [
+    "...G.",
+    "...GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rebar",
+   "guesses": [
+    "waver",
+    "clear",
+    "rebar"
+   ],
+   "feedback": [
+    ".Y.YG",
+    "..YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rebel",
+   "guesses": [
+    "chock",
+    "swing",
+    "burly",
+    "rebel"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    "Y.YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "relax",
+   "guesses": [
+    "hunch",
+    "zesty",
+    "lever",
+    "realm",
+    "regal",
+    "relax"
+   ],
+   "feedback": [
+    ".....",
+    ".G...",
+    "YG..Y",
+    "GGYY.",
+    "GG.GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "retro",
+   "guesses": [
+    "grave",
+    "deter",
+    "retch",
+    "retry",
+    "retro"
+   ],
+   "feedback": [
+    ".Y..Y",
+    ".GG.Y",
+    "GGG..",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "roast",
+   "guesses": [
+    "anime",
+    "stark",
+    "trash",
+    "roast"
+   ],
+   "feedback": [
+    "Y....",
+    "YYGY.",
+    "YYGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rodeo",
+   "guesses": [
+    "human",
+    "octet",
+    "power",
+    "rodeo"
+   ],
+   "feedback": [
+    ".....",
+    "Y..G.",
+    ".G.GY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "roger",
+   "guesses": [
+    "saucy",
+    "totem",
+    "dowel",
+    "poker",
+    "boxer",
+    "hover"
+   ],
+   "feedback": [
+    ".....",
+    ".G.G.",
+    ".G.G.",
+    ".G.GG",
+    ".G.GG",
+    ".G.GG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "rogue",
+   "guesses": [
+    "build",
+    "crush",
+    "upper",
+    "rogue"
+   ],
+   "feedback": [
+    ".Y...",
+    ".YY..",
+    "Y..YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "roomy",
+   "guesses": [
+    "larva",
+    "grout",
+    "snore",
+    "roomy"
+   ],
+   "feedback": [
+    "..Y..",
+    ".YG..",
+    "..GY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rough",
+   "guesses": [
+    "widen",
+    "charm",
+    "rough"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "route",
+   "guesses": [
+    "brush",
+    "azure",
+    "route"
+   ],
+   "feedback": [
+    ".YG..",
+    "..GYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rowdy",
+   "guesses": [
+    "bushy",
+    "dirty",
+    "rowdy"
+   ],
+   "feedback": [
+    "....G",
+    "Y.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rugby",
+   "guesses": [
+    "anode",
+    "built",
+    "rugby"
+   ],
+   "feedback": [
+    ".....",
+    "YG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "rumba",
+   "guesses": [
+    "agony",
+    "exalt",
+    "madam",
+    "rumba"
+   ],
+   "feedback": [
+    "Y....",
+    "..Y..",
+    "YY...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "salad",
+   "guesses": [
+    "mangy",
+    "waltz",
+    "paler",
+    "salvo",
+    "salad"
+   ],
+   "feedback": [
+    ".G...",
+    ".GG..",
+    ".GG..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sally",
+   "guesses": [
+    "privy",
+    "madly",
+    "tally",
+    "sally"
+   ],
+   "feedback": [
+    "....G",
+    ".G.GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "salvo",
+   "guesses": [
+    "teeth",
+    "avoid",
+    "savoy",
+    "salvo"
+   ],
+   "feedback": [
+    ".....",
+    "YYY..",
+    "GGYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sauce",
+   "guesses": [
+    "stiff",
+    "sauna",
+    "sauce"
+   ],
+   "feedback": [
+    "G....",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scant",
+   "guesses": [
+    "edict",
+    "carat",
+    "ascot",
+    "scant"
+   ],
+   "feedback": [
+    "...YG",
+    "YY..G",
+    "YYY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scare",
+   "guesses": [
+    "clock",
+    "yacht",
+    "scamp",
+    "scare"
+   ],
+   "feedback": [
+    "Y....",
+    ".YY..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scary",
+   "guesses": [
+    "thump",
+    "liken",
+    "cargo",
+    "scarf",
+    "scary"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    "YYY..",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scene",
+   "guesses": [
+    "other",
+    "knead",
+    "niece",
+    "scene"
+   ],
+   "feedback": [
+    "...Y.",
+    ".YG..",
+    "Y.GYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scion",
+   "guesses": [
+    "cabin",
+    "scion"
+   ],
+   "feedback": [
+    "Y..YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scree",
+   "guesses": [
+    "tower",
+    "creed",
+    "scree"
+   ],
+   "feedback": [
+    "...GY",
+    "YYYG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "scrub",
+   "guesses": [
+    "fecal",
+    "cubic",
+    "scrub"
+   ],
+   "feedback": [
+    "..Y..",
+    "YYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sedan",
+   "guesses": [
+    "filmy",
+    "ashen",
+    "sedan"
+   ],
+   "feedback": [
+    ".....",
+    "YY.YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sever",
+   "guesses": [
+    "dumpy",
+    "bongo",
+    "thief",
+    "excel",
+    "sewer",
+    "sever"
+   ],
+   "feedback": [
+    ".....",
+    ".....",
+    "...G.",
+    "Y..G.",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "shack",
+   "guesses": [
+    "dozen",
+    "pubic",
+    "carry",
+    "slack",
+    "smack",
+    "stack"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "YY...",
+    "G.GGG",
+    "G.GGG",
+    "G.GGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "shaky",
+   "guesses": [
+    "north",
+    "cache",
+    "shady",
+    "shaky"
+   ],
+   "feedback": [
+    "....Y",
+    ".Y.Y.",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "shard",
+   "guesses": [
+    "moral",
+    "snare",
+    "sharp",
+    "shark",
+    "shard"
+   ],
+   "feedback": [
+    "..YY.",
+    "G.GG.",
+    "GGGG.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "shear",
+   "guesses": [
+    "conic",
+    "deter",
+    "spear",
+    "swear",
+    "shear"
+   ],
+   "feedback": [
+    ".....",
+    ".Y..G",
+    "G.GGG",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sheen",
+   "guesses": [
+    "tried",
+    "women",
+    "seven",
+    "sheen"
+   ],
+   "feedback": [
+    "...G.",
+    "...GG",
+    "GY.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "shrew",
+   "guesses": [
+    "match",
+    "showy",
+    "shrew"
+   ],
+   "feedback": [
+    "....Y",
+    "GG.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "shyly",
+   "guesses": [
+    "dandy",
+    "query",
+    "icily",
+    "lowly",
+    "shyly"
+   ],
+   "feedback": [
+    "....G",
+    "....G",
+    "...GG",
+    "...GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "silky",
+   "guesses": [
+    "geese",
+    "basin",
+    "still",
+    "silky"
+   ],
+   "feedback": [
+    "...Y.",
+    "..YY.",
+    "G.YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "singe",
+   "guesses": [
+    "draft",
+    "spoon",
+    "shiny",
+    "sinew",
+    "since",
+    "singe"
+   ],
+   "feedback": [
+    ".....",
+    "G...Y",
+    "G.YY.",
+    "GGGY.",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "skate",
+   "guesses": [
+    "weedy",
+    "ovine",
+    "taste",
+    "skate"
+   ],
+   "feedback": [
+    ".Y...",
+    "....G",
+    ".YYGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "skiff",
+   "guesses": [
+    "awake",
+    "shirk",
+    "skill",
+    "skimp",
+    "skiff"
+   ],
+   "feedback": [
+    "...Y.",
+    "G.G.Y",
+    "GGG..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "skunk",
+   "guesses": [
+    "newer",
+    "bland",
+    "funny",
+    "spunk",
+    "stunk",
+    "skunk"
+   ],
+   "feedback": [
+    "Y....",
+    "...G.",
+    ".Y.G.",
+    "G.GGG",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sleek",
+   "guesses": [
+    "wimpy",
+    "crude",
+    "valet",
+    "sleek"
+   ],
+   "feedback": [
+    ".....",
+    "....Y",
+    "..YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slime",
+   "guesses": [
+    "gayer",
+    "welch",
+    "quell",
+    "slime"
+   ],
+   "feedback": [
+    "...Y.",
+    ".YY..",
+    "..YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slink",
+   "guesses": [
+    "fifth",
+    "eerie",
+    "juicy",
+    "aging",
+    "blind",
+    "slink"
+   ],
+   "feedback": [
+    ".Y...",
+    "...Y.",
+    "..G..",
+    "..GG.",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slosh",
+   "guesses": [
+    "micro",
+    "atone",
+    "swoop",
+    "slosh"
+   ],
+   "feedback": [
+    "....Y",
+    "..G..",
+    "G.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slump",
+   "guesses": [
+    "slash",
+    "sling",
+    "slyly",
+    "slope",
+    "slump"
+   ],
+   "feedback": [
+    "GG...",
+    "GG...",
+    "GG...",
+    "GG.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slurp",
+   "guesses": [
+    "virus",
+    "brush",
+    "slurp"
+   ],
+   "feedback": [
+    "..YYY",
+    ".YGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "slyly",
+   "guesses": [
+    "elope",
+    "glass",
+    "slyly"
+   ],
+   "feedback": [
+    ".G...",
+    ".G.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "smell",
+   "guesses": [
+    "biome",
+    "demur",
+    "matey",
+    "smell"
+   ],
+   "feedback": [
+    "...YY",
+    ".YY..",
+    "Y..Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "smoke",
+   "guesses": [
+    "hyper",
+    "fetus",
+    "scone",
+    "smoke"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y..Y",
+    "G.G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "smote",
+   "guesses": [
+    "inlay",
+    "joust",
+    "storm",
+    "smote"
+   ],
+   "feedback": [
+    ".....",
+    ".Y.YY",
+    "GYG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "snaky",
+   "guesses": [
+    "brass",
+    "stamp",
+    "shade",
+    "snack",
+    "snaky"
+   ],
+   "feedback": [
+    "..GY.",
+    "G.G..",
+    "G.G..",
+    "GGG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "snuff",
+   "guesses": [
+    "sober",
+    "scamp",
+    "sixth",
+    "skunk",
+    "snuff"
+   ],
+   "feedback": [
+    "G....",
+    "G....",
+    "G....",
+    "G.GY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sorry",
+   "guesses": [
+    "skiff",
+    "sharp",
+    "scorn",
+    "sorry"
+   ],
+   "feedback": [
+    "G....",
+    "G..G.",
+    "G.YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spare",
+   "guesses": [
+    "whine",
+    "trope",
+    "rupee",
+    "spare"
+   ],
+   "feedback": [
+    "....G",
+    ".Y.YG",
+    "Y.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spicy",
+   "guesses": [
+    "impel",
+    "pubic",
+    "chirp",
+    "spicy"
+   ],
+   "feedback": [
+    "Y.Y..",
+    "Y..YY",
+    "Y.G.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spiky",
+   "guesses": [
+    "vying",
+    "spiky"
+   ],
+   "feedback": [
+    ".YG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spiny",
+   "guesses": [
+    "smear",
+    "shuck",
+    "spilt",
+    "spiny"
+   ],
+   "feedback": [
+    "G....",
+    "G....",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spree",
+   "guesses": [
+    "visor",
+    "sharp",
+    "spree"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "G..YY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "spurn",
+   "guesses": [
+    "spent",
+    "spawn",
+    "spurn"
+   ],
+   "feedback": [
+    "GG.Y.",
+    "GG..G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stair",
+   "guesses": [
+    "aisle",
+    "stair"
+   ],
+   "feedback": [
+    "YYY..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stall",
+   "guesses": [
+    "ruder",
+    "macaw",
+    "shank",
+    "staff",
+    "stall"
+   ],
+   "feedback": [
+    ".....",
+    ".Y...",
+    "G.G..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stand",
+   "guesses": [
+    "pecan",
+    "vaunt",
+    "thank",
+    "stand"
+   ],
+   "feedback": [
+    "...YY",
+    ".Y.GY",
+    "Y.GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "state",
+   "guesses": [
+    "farce",
+    "atone",
+    "stake",
+    "state"
+   ],
+   "feedback": [
+    ".Y..G",
+    "YG..G",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stick",
+   "guesses": [
+    "joker",
+    "quack",
+    "click",
+    "thick",
+    "stick"
+   ],
+   "feedback": [
+    "..Y..",
+    "...GG",
+    "..GGG",
+    "Y.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stink",
+   "guesses": [
+    "sworn",
+    "snail",
+    "sting",
+    "stink"
+   ],
+   "feedback": [
+    "G...Y",
+    "GY.Y.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stoic",
+   "guesses": [
+    "aptly",
+    "stoic"
+   ],
+   "feedback": [
+    "..Y..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "store",
+   "guesses": [
+    "shard",
+    "spurn",
+    "story",
+    "storm",
+    "store"
+   ],
+   "feedback": [
+    "G..G.",
+    "G..G.",
+    "GGGG.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "stout",
+   "guesses": [
+    "amuse",
+    "syrup",
+    "stout"
+   ],
+   "feedback": [
+    "..YY.",
+    "G..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "style",
+   "guesses": [
+    "bowel",
+    "cleft",
+    "lathe",
+    "style"
+   ],
+   "feedback": [
+    "...YY",
+    ".YY.Y",
+    "Y.Y.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "suing",
+   "guesses": [
+    "posse",
+    "scaly",
+    "stint",
+    "suing"
+   ],
+   "feedback": [
+    "..Y..",
+    "G....",
+    "G.GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "surge",
+   "guesses": [
+    "dodgy",
+    "reign",
+    "large",
+    "surge"
+   ],
+   "feedback": [
+    "...G.",
+    "YY.G.",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "swamp",
+   "guesses": [
+    "daily",
+    "sugar",
+    "shave",
+    "spawn",
+    "swamp"
+   ],
+   "feedback": [
+    ".Y...",
+    "G..Y.",
+    "G.G..",
+    "GYGY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "swear",
+   "guesses": [
+    "dogma",
+    "nasal",
+    "spray",
+    "swear"
+   ],
+   "feedback": [
+    "....Y",
+    "..YG.",
+    "G.YG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "sweet",
+   "guesses": [
+    "juicy",
+    "sharp",
+    "swoon",
+    "sweet"
+   ],
+   "feedback": [
+    ".....",
+    "G....",
+    "GG...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "swoon",
+   "guesses": [
+    "liner",
+    "wagon",
+    "swoon"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y..GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tabby",
+   "guesses": [
+    "safer",
+    "maxim",
+    "badly",
+    "cabby",
+    "tabby"
+   ],
+   "feedback": [
+    ".G...",
+    ".G...",
+    "YG..G",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tacit",
+   "guesses": [
+    "satin",
+    "habit",
+    "tacit"
+   ],
+   "feedback": [
+    ".GYG.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "taffy",
+   "guesses": [
+    "fault",
+    "taffy"
+   ],
+   "feedback": [
+    "YG..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "taint",
+   "guesses": [
+    "cheer",
+    "foamy",
+    "ninja",
+    "anvil",
+    "paint",
+    "taint"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    "YY..Y",
+    "YY.Y.",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "taken",
+   "guesses": [
+    "hatch",
+    "pasty",
+    "vault",
+    "taker",
+    "taken"
+   ],
+   "feedback": [
+    ".GY..",
+    ".G.Y.",
+    ".G..Y",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tangy",
+   "guesses": [
+    "swung",
+    "green",
+    "bongo",
+    "tangy"
+   ],
+   "feedback": [
+    "...YY",
+    "Y...Y",
+    "..GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tense",
+   "guesses": [
+    "afoot",
+    "tilde",
+    "thyme",
+    "tense"
+   ],
+   "feedback": [
+    "....Y",
+    "G...G",
+    "G...G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tepee",
+   "guesses": [
+    "fiend",
+    "purse",
+    "agape",
+    "tepee"
+   ],
+   "feedback": [
+    "..Y..",
+    "Y...G",
+    "...YG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "testy",
+   "guesses": [
+    "upset",
+    "haste",
+    "zesty",
+    "testy"
+   ],
+   "feedback": [
+    "..GYY",
+    "..GGY",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "theft",
+   "guesses": [
+    "night",
+    "cheat",
+    "theft"
+   ],
+   "feedback": [
+    "...YG",
+    ".GG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "third",
+   "guesses": [
+    "thrum",
+    "thorn",
+    "third"
+   ],
+   "feedback": [
+    "GGY..",
+    "GG.G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "those",
+   "guesses": [
+    "smack",
+    "horse",
+    "whose",
+    "those"
+   ],
+   "feedback": [
+    "Y....",
+    "YY.GG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tight",
+   "guesses": [
+    "gruel",
+    "bingo",
+    "sight",
+    "might",
+    "wight",
+    "fight"
+   ],
+   "feedback": [
+    "Y....",
+    ".G.Y.",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG",
+    ".GGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "titan",
+   "guesses": [
+    "hilly",
+    "titan"
+   ],
+   "feedback": [
+    ".G...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tonga",
+   "guesses": [
+    "nadir",
+    "among",
+    "tonga"
+   ],
+   "feedback": [
+    "YY...",
+    "Y.YYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "torch",
+   "guesses": [
+    "tepid",
+    "tacky",
+    "touch",
+    "torch"
+   ],
+   "feedback": [
+    "G....",
+    "G.Y..",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "touch",
+   "guesses": [
+    "sumac",
+    "incur",
+    "chuck",
+    "pouch",
+    "vouch",
+    "touch"
+   ],
+   "feedback": [
+    ".Y..Y",
+    "..YY.",
+    ".YGG.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "trade",
+   "guesses": [
+    "grove",
+    "pride",
+    "crude",
+    "trade"
+   ],
+   "feedback": [
+    ".G..G",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tread",
+   "guesses": [
+    "serum",
+    "hyper",
+    "erode",
+    "trend",
+    "tread"
+   ],
+   "feedback": [
+    ".YY..",
+    "...YY",
+    "YG.Y.",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "treat",
+   "guesses": [
+    "patty",
+    "tract",
+    "treat"
+   ],
+   "feedback": [
+    ".YYY.",
+    "GGY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tried",
+   "guesses": [
+    "write",
+    "tried"
+   ],
+   "feedback": [
+    ".GGYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "trite",
+   "guesses": [
+    "liege",
+    "noise",
+    "waive",
+    "bribe",
+    "crime",
+    "prize"
+   ],
+   "feedback": [
+    ".Y..G",
+    "..G.G",
+    "..G.G",
+    ".GG.G",
+    ".GG.G",
+    ".GG.G"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "trope",
+   "guesses": [
+    "grasp",
+    "pried",
+    "crepe",
+    "trope"
+   ],
+   "feedback": [
+    ".G..Y",
+    "YG.Y.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "truck",
+   "guesses": [
+    "bingo",
+    "parse",
+    "dryly",
+    "truck"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    ".G...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "trump",
+   "guesses": [
+    "budge",
+    "truth",
+    "truck",
+    "truss",
+    "truly",
+    "trump"
+   ],
+   "feedback": [
+    ".Y...",
+    "GGG..",
+    "GGG..",
+    "GGG..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "truss",
+   "guesses": [
+    "tramp",
+    "truth",
+    "trunk",
+    "truce",
+    "truly",
+    "truss"
+   ],
+   "feedback": [
+    "GG...",
+    "GGG..",
+    "GGG..",
+    "GGG..",
+    "GGG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tryst",
+   "guesses": [
+    "quell",
+    "spoon",
+    "brash",
+    "wrist",
+    "tryst"
+   ],
+   "feedback": [
+    ".....",
+    "Y....",
+    ".G.G.",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tubal",
+   "guesses": [
+    "enact",
+    "altar",
+    "tubal"
+   ],
+   "feedback": [
+    "..Y.Y",
+    ".YYG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tunic",
+   "guesses": [
+    "tramp",
+    "twine",
+    "tunic"
+   ],
+   "feedback": [
+    "G....",
+    "G.YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "tweed",
+   "guesses": [
+    "gassy",
+    "cower",
+    "wheel",
+    "tweet",
+    "tweed"
+   ],
+   "feedback": [
+    ".....",
+    "..YG.",
+    "Y.GG.",
+    "GGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "twixt",
+   "guesses": [
+    "music",
+    "deity",
+    "trial",
+    "think",
+    "twixt"
+   ],
+   "feedback": [
+    "...Y.",
+    "..GY.",
+    "G.G..",
+    "G.G..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "udder",
+   "guesses": [
+    "metro",
+    "gruel",
+    "under",
+    "udder"
+   ],
+   "feedback": [
+    ".Y.Y.",
+    ".YYG.",
+    "G.GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "unity",
+   "guesses": [
+    "might",
+    "tunic",
+    "unity"
+   ],
+   "feedback": [
+    ".Y..Y",
+    "YYYY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "valor",
+   "guesses": [
+    "wight",
+    "froze",
+    "solar",
+    "valor"
+   ],
+   "feedback": [
+    ".....",
+    ".YY..",
+    ".YGYG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "vegan",
+   "guesses": [
+    "quoth",
+    "giver",
+    "vegan"
+   ],
+   "feedback": [
+    ".....",
+    "Y.YY.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "verse",
+   "guesses": [
+    "ethos",
+    "snide",
+    "geese",
+    "cease",
+    "verse"
+   ],
+   "feedback": [
+    "Y...Y",
+    "Y...G",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "viola",
+   "guesses": [
+    "stare",
+    "align",
+    "cavil",
+    "viola"
+   ],
+   "feedback": [
+    "..Y..",
+    "YYY..",
+    ".YYYY",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "viral",
+   "guesses": [
+    "chafe",
+    "mango",
+    "straw",
+    "rural",
+    "viral"
+   ],
+   "feedback": [
+    "..Y..",
+    ".Y...",
+    "..GG.",
+    "..GGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "vomit",
+   "guesses": [
+    "curse",
+    "igloo",
+    "joint",
+    "vomit"
+   ],
+   "feedback": [
+    ".....",
+    "Y..Y.",
+    ".GY.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "vouch",
+   "guesses": [
+    "trick",
+    "pouch",
+    "couch",
+    "vouch"
+   ],
+   "feedback": [
+    "...G.",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wacky",
+   "guesses": [
+    "razor",
+    "nasal",
+    "watch",
+    "wacky"
+   ],
+   "feedback": [
+    ".G...",
+    ".G...",
+    "GG.Y.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "water",
+   "guesses": [
+    "fever",
+    "outer",
+    "alter",
+    "hater",
+    "cater",
+    "water"
+   ],
+   "feedback": [
+    "...GG",
+    "..GGG",
+    "Y.GGG",
+    ".GGGG",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "waver",
+   "guesses": [
+    "elate",
+    "rarer",
+    "wager",
+    "wafer",
+    "waver"
+   ],
+   "feedback": [
+    "Y.Y..",
+    ".G.GG",
+    "GG.GG",
+    "GG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "waxen",
+   "guesses": [
+    "inane",
+    "began",
+    "ramen",
+    "taken",
+    "haven",
+    "laden"
+   ],
+   "feedback": [
+    ".YY.Y",
+    ".Y.YG",
+    ".G.GG",
+    ".G.GG",
+    ".G.GG",
+    ".G.GG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": false
+  },
+  {
+   "secret": "weave",
+   "guesses": [
+    "sieve",
+    "verve",
+    "weave"
+   ],
+   "feedback": [
+    "..YGG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wedge",
+   "guesses": [
+    "graft",
+    "bough",
+    "liege",
+    "wedge"
+   ],
+   "feedback": [
+    "Y....",
+    "...G.",
+    "..YGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "welch",
+   "guesses": [
+    "bleed",
+    "fella",
+    "relic",
+    "welch"
+   ],
+   "feedback": [
+    ".YY..",
+    ".GG..",
+    ".GG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "welsh",
+   "guesses": [
+    "tepid",
+    "belle",
+    "welsh"
+   ],
+   "feedback": [
+    ".G...",
+    ".GG..",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "whale",
+   "guesses": [
+    "round",
+    "might",
+    "welsh",
+    "whale"
+   ],
+   "feedback": [
+    ".....",
+    "...Y.",
+    "GYY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "which",
+   "guesses": [
+    "plait",
+    "siege",
+    "brink",
+    "juicy",
+    "which"
+   ],
+   "feedback": [
+    "...Y.",
+    ".Y...",
+    "..G..",
+    "..GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "whine",
+   "guesses": [
+    "reply",
+    "quiet",
+    "snide",
+    "naive",
+    "whine"
+   ],
+   "feedback": [
+    ".Y...",
+    "..GY.",
+    ".YG.G",
+    "Y.G.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "whole",
+   "guesses": [
+    "troll",
+    "whole"
+   ],
+   "feedback": [
+    "..GG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "whose",
+   "guesses": [
+    "ethic",
+    "whole",
+    "whose"
+   ],
+   "feedback": [
+    "Y.Y..",
+    "GGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "widen",
+   "guesses": [
+    "waver",
+    "widen"
+   ],
+   "feedback": [
+    "G..G.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wider",
+   "guesses": [
+    "beard",
+    "ridge",
+    "wider"
+   ],
+   "feedback": [
+    ".Y.YY",
+    "YGG.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "windy",
+   "guesses": [
+    "uncut",
+    "ninny",
+    "piney",
+    "dingy",
+    "windy"
+   ],
+   "feedback": [
+    ".Y...",
+    ".GG.G",
+    ".GG.G",
+    "YGG.G",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "woman",
+   "guesses": [
+    "chief",
+    "storm",
+    "mambo",
+    "nomad",
+    "woman"
+   ],
+   "feedback": [
+    ".....",
+    "..Y.Y",
+    ".YG.Y",
+    "YGGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "worse",
+   "guesses": [
+    "itchy",
+    "nasal",
+    "sober",
+    "rouse",
+    "worse"
+   ],
+   "feedback": [
+    ".....",
+    "..Y..",
+    "YG.YY",
+    "YG.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wrack",
+   "guesses": [
+    "clock",
+    "speck",
+    "trick",
+    "wrack"
+   ],
+   "feedback": [
+    "...GG",
+    "...GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wrath",
+   "guesses": [
+    "lapse",
+    "wrath"
+   ],
+   "feedback": [
+    ".Y...",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wreck",
+   "guesses": [
+    "caulk",
+    "trick",
+    "frock",
+    "wreck"
+   ],
+   "feedback": [
+    "Y...G",
+    ".G.GG",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wrest",
+   "guesses": [
+    "dolly",
+    "piper",
+    "trace",
+    "wrest"
+   ],
+   "feedback": [
+    ".....",
+    "...YY",
+    "YG..Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "wrist",
+   "guesses": [
+    "carol",
+    "rigid",
+    "briny",
+    "frisk",
+    "wrist"
+   ],
+   "feedback": [
+    "..Y..",
+    "YY...",
+    ".GG..",
+    ".GGG.",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "write",
+   "guesses": [
+    "snore",
+    "drake",
+    "brute",
+    "write"
+   ],
+   "feedback": [
+    "...YG",
+    ".G..G",
+    ".G.GG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "yearn",
+   "guesses": [
+    "honor",
+    "nerdy",
+    "yearn"
+   ],
+   "feedback": [
+    "..Y.Y",
+    "YGY.Y",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  },
+  {
+   "secret": "yield",
+   "guesses": [
+    "relic",
+    "olive",
+    "ideal",
+    "wield",
+    "yield"
+   ],
+   "feedback": [
+    ".YYY.",
+    ".YY.Y",
+    "YYG.Y",
+    ".GGGG",
+    "GGGGG"
+   ],
+   "consistent": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "raw_outputs": [],
+   "won": true
+  }
+ ]
+}

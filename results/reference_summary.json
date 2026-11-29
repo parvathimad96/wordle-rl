@@ -1,0 +1,56 @@
+[
+ {
+  "name": "entropy (consistent words only)",
+  "games": 500,
+  "win_rate": 0.996,
+  "avg_guesses_wins": 3.604,
+  "avg_guesses_all": 3.618,
+  "invalid_rate": 0.0,
+  "consistent_rate": 1.0,
+  "distribution": {
+   "1": 0,
+   "2": 27,
+   "3": 221,
+   "4": 185,
+   "5": 52,
+   "6": 13,
+   "lost": 2
+  }
+ },
+ {
+  "name": "random consistent word",
+  "games": 500,
+  "win_rate": 0.982,
+  "avg_guesses_wins": 4.029,
+  "avg_guesses_all": 4.082,
+  "invalid_rate": 0.0,
+  "consistent_rate": 1.0,
+  "distribution": {
+   "1": 0,
+   "2": 31,
+   "3": 112,
+   "4": 203,
+   "5": 102,
+   "6": 43,
+   "lost": 9
+  }
+ },
+ {
+  "name": "random consistent word",
+  "games": 500,
+  "win_rate": 0.98,
+  "avg_guesses_wins": 4.135,
+  "avg_guesses_all": 4.192,
+  "invalid_rate": 0.0,
+  "consistent_rate": 1.0,
+  "distribution": {
+   "1": 1,
+   "2": 19,
+   "3": 108,
+   "4": 192,
+   "5": 125,
+   "6": 45,
+   "lost": 10
+  }
+ }
+]
