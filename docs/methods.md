@@ -169,3 +169,4 @@ at the end (win and speed). More faithful to the real task, and more expensive (
 | 2026-11-29 | SFT v2: notes without candidate lists, fix repeated-letter bug, retry examples, all data x2 epochs | SFT v1 didn't improve wins (12% vs 13%); it invented words from its own candidate lists |
 | 2026-11-29 | Keep benchmark rules and prompt unchanged (no "repeat guess = rejected" rule) | Keeps the untrained 13% comparable without re-running it (~4 GPU h) |
 | 2026-11-29 | Ran SFT v2 on Modal (L40S) instead of Kaggle | Kaggle T4 x2 queue stuck >1.5 h; Modal $30/month credit covers it |
+| 2026-11-29 | GRPO on Modal L40S from SFT v2 (2 epochs): 400 steps, 8 attempts per position (plan was 300 x 4 on a T4) | Faster GPU makes it affordable; 8 attempts give a clearer signal of which guesses beat the others |

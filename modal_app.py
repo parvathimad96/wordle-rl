@@ -8,6 +8,10 @@ SFT v2 (same as Kaggle notebook 04): two jobs in parallel, each on its own GPU.
     modal run --detach modal_app.py::sft_v2
 
 --detach keeps the jobs running in Modal's cloud if this terminal or laptop closes.
+GRPO (from the SFT v2 adapter) + SFT v2 on the 500-game benchmark, in parallel:
+    modal run modal_app.py::grpo_smoke          # ~10 min check
+    modal run --detach modal_app.py::grpo
+
 Logs: modal.com -> Apps -> wordle-rl. Results are saved to the Modal volume "wordle-rl-results":
     modal volume ls wordle-rl-results
     modal volume get wordle-rl-results sft_v2 ./modal_results/sft_v2
@@ -50,7 +54,7 @@ def _clone(commit: str = "main") -> str:
 def _print_summary(out_dir: str) -> None:
     import glob
     import json
-    for path in sorted(glob.glob(f"{out_dir}/sft_*.json")):
+    for path in sorted(glob.glob(f"{out_dir}/*.json")):
         d = json.load(open(path))
         if "summary" not in d:
             continue
@@ -106,3 +110,117 @@ def sft_v2():
 def smoke():
     """Quick check that the image builds and training starts: 5 steps, 4 benchmark games (~$0.20)."""
     print(run_sft.remote("smoke", 1.0, "smoke test", n_train=200, eval_games=4, max_steps=5))
+
+
+# ---------------------------------------------------------------------------------------------
+# GRPO: Unsloth's tested GRPO stack (vLLM for fast sampling, transformers 4.57.6, TRL 0.22.2),
+# following the non-T4 branch of their Kaggle recipe.
+# ---------------------------------------------------------------------------------------------
+def _install_torchao():
+    """torchao version depends on the torch that vLLM pulled in (same rule as Unsloth's recipe)."""
+    import subprocess
+
+    import torch
+    major, minor = (int(x) for x in torch.__version__.split("+")[0].split(".")[:2])
+    spec = "torchao>=0.16.0" if (major, minor) >= (2, 10) else "torchao>=0.16.0,<0.18.0"
+    subprocess.check_call(["uv", "pip", "install", "--system", "--no-deps", "--upgrade", spec])
+
+
+grpo_image = (
+    modal.Image.debian_slim(python_version="3.11")
+    .apt_install("git", "build-essential")
+    .pip_install("uv")
+    .run_commands(
+        "uv pip install --system --upgrade vllm==0.15.1 numpy pillow torchvision bitsandbytes xformers unsloth",
+        'uv pip install --system triton "huggingface_hub>=0.34.0" "datasets==4.3.0"',
+    )
+    .run_function(_install_torchao)
+    .run_commands(
+        "uv pip install --system transformers==4.57.6",
+        "uv pip install --system --no-deps trl==0.22.2",
+        "uv pip install --system matplotlib",
+    )
+    .env({"HF_HOME": "/cache/hf", "TOKENIZERS_PARALLELISM": "false", "UNSLOTH_VLLM_STANDBY": "1"})
+)
+SFT_ADAPTER = "/results/sft_v2/sft_lora"
+
+
+def _run_with_periodic_commit(cmd: list[str], every_s: int = 600) -> int:
+    """Run cmd; commit the results volume every few minutes so checkpoints survive a crash."""
+    import subprocess
+    import threading
+    stop = threading.Event()
+
+    def loop():
+        while not stop.wait(every_s):
+            try:
+                results.commit()
+            except Exception as e:
+                print("periodic commit skipped:", repr(e)[:120], flush=True)
+
+    threading.Thread(target=loop, daemon=True).start()
+    print("### running:", " ".join(cmd), flush=True)
+    rc = subprocess.run(cmd).returncode
+    stop.set()
+    results.commit()
+    try:
+        hf_cache.commit()
+    except Exception as e:
+        print("hf cache commit skipped:", repr(e)[:200], flush=True)
+    return rc
+
+
+@app.function(image=grpo_image, gpu=GPU, timeout=8 * 3600,
+              volumes={"/results": results, "/cache": hf_cache})
+def run_grpo(run_name: str = "grpo", steps: int = 400, num_generations: int = 8, lr: float = 5e-6,
+             check_games: int = 30, eval_games: int = 500, save_every: int = 50, commit: str = "main") -> str:
+    import sys
+    repo = _clone(commit)
+    out = f"/results/{run_name}/results"
+    cmd = [sys.executable, f"{repo}/scripts/run_grpo.py", "--sft-adapter", SFT_ADAPTER,
+           "--steps", str(steps), "--num-generations", str(num_generations), "--lr", str(lr),
+           "--check-games", str(check_games), "--eval-games", str(eval_games),
+           "--save-every", str(save_every), "--out", out]
+    rc = _run_with_periodic_commit(cmd)
+    _print_summary(out)
+    print(f"### {run_name} finished with exit code {rc}", flush=True)
+    if rc != 0:
+        raise RuntimeError(f"{run_name} failed with exit code {rc}")
+    return out
+
+
+@app.function(image=grpo_image, gpu=GPU, timeout=4 * 3600,
+              volumes={"/results": results, "/cache": hf_cache})
+def eval_adapter(adapter: str = SFT_ADAPTER, name: str = "after SFT v2", file_tag: str = "sft500",
+                 games: int = 500, run_name: str = "sft_v2_500", commit: str = "main") -> str:
+    import sys
+    repo = _clone(commit)
+    out = f"/results/{run_name}/results"
+    cmd = [sys.executable, f"{repo}/scripts/run_eval_adapter.py", "--adapter", adapter, "--name", name,
+           "--file-tag", file_tag, "--games", str(games), "--out", out]
+    rc = _run_with_periodic_commit(cmd)
+    _print_summary(out)
+    print(f"### {run_name} finished with exit code {rc}", flush=True)
+    if rc != 0:
+        raise RuntimeError(f"{run_name} failed with exit code {rc}")
+    return out
+
+
+@app.local_entrypoint()
+def grpo_smoke():
+    """Check the GRPO stack end to end: load SFT v2 adapter, 4-game start check, 4 GRPO steps, 4-game benchmark."""
+    print(run_grpo.remote(run_name="grpo_smoke", steps=4, num_generations=8, check_games=4,
+                          eval_games=4, save_every=2))
+
+
+@app.local_entrypoint()
+def grpo():
+    """GRPO from SFT v2 (GPU 1) + SFT v2 on the same 500 benchmark games (GPU 2), in parallel."""
+    g = run_grpo.spawn()
+    e = eval_adapter.spawn()
+    print("started GRPO and the SFT v2 500-game benchmark; logs at modal.com -> Apps -> wordle-rl")
+    for name, call in [("sft_v2_500", e), ("grpo", g)]:
+        try:
+            print(name, "->", call.get())
+        except Exception as ex:
+            print(name, "FAILED:", repr(ex)[:300])

@@ -81,4 +81,6 @@ pip install modal && modal setup                 # once
 modal run modal_app.py::smoke                    # ~5 min check that everything installs and trains
 modal run --detach modal_app.py::sft_v2          # SFT v2 + 1-epoch ablation, in parallel on two L40S GPUs
 modal volume get wordle-rl-results sft_v2 ./modal_results/sft_v2
+modal run modal_app.py::grpo_smoke              # ~10 min check of the GRPO stack
+modal run --detach modal_app.py::grpo            # GRPO from SFT v2 + SFT v2 on the 500-game benchmark
 ```
