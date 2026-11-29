@@ -126,12 +126,15 @@ bottleneck is vocabulary recall (naming a real word that fits), which is what GR
 One step:
 
 1. Take a game position (its secret is hidden from the model).
-2. Sample 4 answers from the current model at temperature 1.0.
+2. Sample 8 answers from the current model at temperature 1.0 (4 in the original T4 plan).
 3. Score each with five reward functions (table below).
 4. Advantage = how far each answer's total is above or below the group's average. Raise the
-   probability of above-average answers and lower the others, with a KL penalty that limits
-   drift from the starting model.
-5. Repeat for ~300-500 steps at learning rate 5e-6.
+   probability of above-average answers and lower the others.
+   No KL penalty (TRL's default, beta = 0). With LoRA, the "reference model" a KL penalty compares
+   against is the base model with the adapter switched off, i.e. the untrained model, so a KL term
+   would pull the policy back toward the untrained behaviour rather than toward SFT. Drift is limited
+   instead by the small learning rate and a short run, and checked with checkpoints every 50 steps.
+5. Repeat for 400 steps at learning rate 5e-6.
 
 | Reward | Value |
 |---|---|
