@@ -89,18 +89,21 @@ def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int
     return generate_fn
 
 
-def load_model(model_name: str, max_seq_length: int = 2048, load_in_4bit: bool = False):
-    """Load any supported model (Qwen3, Qwen3.5, Gemma 4) through Unsloth's generic loader."""
+def load_model(model_name: str, max_seq_length: int = 2048, load_in_4bit: bool = False,
+               for_inference: bool = True):
+    """Load any supported model (Qwen3, Qwen3.5, Gemma 4) through Unsloth's generic loader.
+    Pass for_inference=False when the model is about to be trained."""
     from unsloth import FastModel
 
     model, tokenizer = FastModel.from_pretrained(
         model_name=model_name, max_seq_length=max_seq_length,
         load_in_4bit=load_in_4bit, dtype=None, full_finetuning=False,
     )
-    try:
-        FastModel.for_inference(model)
-    except Exception:
-        pass
+    if for_inference:
+        try:
+            FastModel.for_inference(model)
+        except Exception:
+            pass
     return model, tokenizer
 
 

@@ -17,6 +17,7 @@ ap.add_argument("--games", type=int, default=50)
 ap.add_argument("--max-new-tokens", type=int, default=1024)
 ap.add_argument("--batch-size", type=int, default=24)
 ap.add_argument("--out", default="/kaggle/working/results")
+ap.add_argument("--tag", default=None, help="file name suffix; defaults to the model name")
 a = ap.parse_args()
 
 import unsloth  # noqa: E402,F401  (must come before transformers)
@@ -25,7 +26,7 @@ from wordle_rl.evaluate import benchmark_secrets, play_games, save_results  # no
 from wordle_rl.hf_eval import load_model, make_generate_fn  # noqa: E402
 
 os.makedirs(a.out, exist_ok=True)
-tag = a.model.split("/")[-1]
+tag = a.tag or a.model.split("/")[-1]
 print(f"### {tag}: loading", flush=True)
 t0 = time.time()
 model, tokenizer = load_model(a.model)

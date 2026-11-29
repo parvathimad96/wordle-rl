@@ -77,126 +77,85 @@ for path in sorted(glob.glob("/kaggle/working/results/baseline_*.json")):
 
 def sft_notebook():
     cells = [
-        md("""# 02 - Supervised fine-tuning (SFT) on solver demonstrations
+        md("""# 02 - Overnight run: SFT (GPU 0) + untrained baseline (GPU 1)
 
-The model imitates the entropy solver: for each game position it learns to write short, correct
-notes about what the feedback has ruled out, then the solver's guess. Only the answer part is
-trained on; the prompt is masked out of the loss.
+Two independent background jobs, one per T4, so a failure in one never stops the other:
 
-**Before running:** Accelerator **GPU T4 x2**, Internet **on**. Best run with
-**Save Version -> Save & Run All**: it runs in the background (you can close the laptop) and the
-log is readable while it runs. Expect ~30-50 min of training plus ~10 min of evaluation.
+- **GPU 0 - SFT:** Qwen3-4B-Instruct-2507 learns from 3,000 solver demonstrations (LoRA rank 32 on all
+  attention + MLP layers, 1 epoch), saves the adapter, then plays the benchmark (100 test games).
+- **GPU 1 - baseline:** the untrained Qwen3-4B-Instruct-2507 plays the same 100 games under the same rules.
 
-**Output:** the LoRA adapter in `/kaggle/working/sft_lora` (the GRPO notebook starts from it) and
-`/kaggle/working/results/sft_*.json`."""),
+**How to run it so it is not paused:** Accelerator **GPU T4 x2**, Internet **on**, then
+**Save Version -> Save & Run All (Commit) -> Save**. That runs on Kaggle's servers; you can close the
+laptop. Expect ~5 min install + ~90-120 min of work. A progress line prints every 2 minutes.
+
+**Outputs** (Output tab of the version): `sft_lora/` (the adapter, needed for GRPO), `results/`."""),
         code(INSTALL_NEW_STACK),
         code(CLONE),
-        code('''# ---- Settings -------------------------------------------------------------
-MODEL = "unsloth/Qwen3-4B-Instruct-2507"   # set from the baseline tryout
-N_TRAIN = 3000        # of 5,075 examples; ~190 optimizer steps at batch 16
-EPOCHS = 1
-LEARNING_RATE = 2e-4
-LORA_RANK = 32
-BATCH_SIZE, GRAD_ACCUM = 4, 4   # effective batch 16
-MAX_LEN = 1024
-EVAL_GAMES = 100      # same fixed sample as the baseline, so the numbers compare directly
-'''),
-        code('''import unsloth  # must be imported before transformers
-import json, torch
-from unsloth import FastModel
-from wordle_rl.hf_eval import load_model, make_generate_fn, clear_gpu, Timer
-from wordle_rl.train_utils import build_sft_features, load_jsonl, render_full
+        md("### Download the model once (so the two jobs don't download it at the same time)"),
+        code('''from huggingface_hub import snapshot_download
+MODEL = "unsloth/Qwen3-4B-Instruct-2507"
+print(snapshot_download(MODEL))'''),
+        md("### Start both jobs"),
+        code('''import subprocess, os, time
+R = "/kaggle/working/wordle-rl"
+OUT = "/kaggle/working/results"
+os.makedirs(OUT, exist_ok=True)
+jobs = {
+    "SFT (GPU 0)": ("0", f"python {R}/scripts/run_sft.py --model {MODEL} --n-train 3000 --eval-games 100 --out {OUT}",
+                    f"{OUT}/log_sft.txt"),
+    "baseline (GPU 1)": ("1", f"python {R}/scripts/run_baseline.py --model {MODEL} --games 100 --max-new-tokens 1024 "
+                              f"--tag untrained_{MODEL.split('/')[-1]} --out {OUT}", f"{OUT}/log_baseline.txt"),
+}
+procs = {}
+for name, (gpu, cmd, log) in jobs.items():
+    procs[name] = subprocess.Popen(cmd, shell=True, stdout=open(log, "w"), stderr=subprocess.STDOUT,
+                                   env={**os.environ, "CUDA_VISIBLE_DEVICES": gpu})
+    print("started", name)'''),
+        md("### Progress (prints every 2 minutes until both jobs finish)"),
+        code('''def status(log):
+    try:
+        lines = open(log, errors="ignore").read().splitlines()
+    except FileNotFoundError:
+        return "starting"
+    keep = [l for l in lines if l.startswith("###") or l.startswith("  guess") or l.startswith("  done")]
+    return (keep[-1] if keep else (lines[-1] if lines else "starting"))[:160]
 
-model, tokenizer = load_model(MODEL, max_seq_length=MAX_LEN)
-
-# Attach LoRA adapters to every attention and MLP layer (the base weights stay frozen)
-try:
-    model = FastModel.get_peft_model(
-        model, r=LORA_RANK, lora_alpha=LORA_RANK, lora_dropout=0, bias="none",
-        finetune_vision_layers=False, finetune_language_layers=True,
-        finetune_attention_modules=True, finetune_mlp_modules=True,
-        use_gradient_checkpointing="unsloth", random_state=3407)
-except TypeError:
-    model = FastModel.get_peft_model(
-        model, r=LORA_RANK, lora_alpha=LORA_RANK, lora_dropout=0, bias="none",
-        target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
-        use_gradient_checkpointing="unsloth", random_state=3407)
-model.print_trainable_parameters()
-'''),
-        md("""### Build the training set
-Each example becomes token ids plus labels. Prompt tokens get the label -100, which means
-"ignore" in the loss, so the model is graded only on its answer. The cell prints one example
-so you can see exactly where the mask starts."""),
-        code('''from datasets import Dataset
-rows = load_jsonl("/kaggle/working/wordle-rl/data/sft.jsonl", limit=N_TRAIN)
-feats = build_sft_features(tokenizer, rows, max_len=MAX_LEN)
-train_ds = Dataset.from_list(feats)
-lens = [len(f["input_ids"]) for f in feats]
-print(f"{len(feats)} examples, tokens per example: mean {sum(lens)/len(lens):.0f}, max {max(lens)}")
-
-p, a = render_full(tokenizer, rows[0]["messages"])
-print("---- ...end of prompt (NOT trained on) ----\\n", p[-250:])
-print("---- answer (trained on) ----\\n", a)
-'''),
-        code('''from transformers import Trainer, TrainingArguments, DataCollatorForSeq2Seq
-from wordle_rl.hf_eval import _text_tokenizer
-tok = _text_tokenizer(tokenizer)
-tok.padding_side = "right"
-if tok.pad_token is None:
-    tok.pad_token = tok.eos_token
-
-bf16 = torch.cuda.is_bf16_supported()
-args = TrainingArguments(
-    output_dir="/kaggle/working/sft_checkpoints",
-    per_device_train_batch_size=BATCH_SIZE, gradient_accumulation_steps=GRAD_ACCUM,
-    num_train_epochs=EPOCHS, learning_rate=LEARNING_RATE, warmup_steps=10,
-    lr_scheduler_type="linear", optim="adamw_8bit", weight_decay=0.0,
-    fp16=not bf16, bf16=bf16, logging_steps=10, save_strategy="no",
-    report_to="none", seed=3407,
-)
-trainer = Trainer(model=model, args=args, train_dataset=train_ds,
-                  data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100,
-                                                       pad_to_multiple_of=8))
-with Timer() as t_train:
-    stats = trainer.train()
-print(f"training took {t_train.seconds/60:.1f} min")
-'''),
-        md("### Training loss\nLoss should fall fast in the first ~50 steps (learning the format) and then flatten."),
-        code('''import matplotlib.pyplot as plt
-hist = [h for h in trainer.state.log_history if "loss" in h]
-plt.figure(figsize=(7, 3))
-plt.plot([h["step"] for h in hist], [h["loss"] for h in hist])
-plt.xlabel("step"); plt.ylabel("training loss"); plt.title("SFT loss"); plt.grid(alpha=.3)
-plt.savefig("/kaggle/working/results/sft_loss.png", dpi=150, bbox_inches="tight"); plt.show()
-'''),
-        code('''# Save the adapter first (the GRPO notebook starts from it)
-model.save_pretrained("/kaggle/working/sft_lora")
-tokenizer.save_pretrained("/kaggle/working/sft_lora")
-json.dump({"model": MODEL, "n_train": len(feats), "epochs": EPOCHS, "lr": LEARNING_RATE,
-           "lora_rank": LORA_RANK, "train_minutes": round(t_train.seconds/60, 1),
-           "final_loss": hist[-1]["loss"] if hist else None},
-          open("/kaggle/working/results/sft_config.json", "w"), indent=1)
-print("saved /kaggle/working/sft_lora")
-'''),
-        md("### Benchmark after SFT\nSame 100 games, same rules as the baseline tryout."),
-        code('''from wordle_rl.evaluate import benchmark_secrets, play_games, save_results
-FastModel.for_inference(model)
-gen = make_generate_fn(model, tokenizer, batch_size=24, max_new_tokens=1024)
-with Timer() as t_play:
-    records = play_games(gen, benchmark_secrets(EVAL_GAMES))
-s = save_results(f"/kaggle/working/results/sft_{MODEL.split('/')[-1]}.json", "after SFT", records,
-                 {"play_s": t_play.seconds})
-print(json.dumps(s, indent=1))
-print(f"\\n| after SFT | {s['win_rate']:.0%} | {s['avg_guesses_wins']} | {s['avg_guesses_all']} | "
-      f"{s['invalid_rate']:.0%} | {s['consistent_rate']:.0%} |")
-'''),
-        code('''# Two example games, for the write-up
-for g in records[:3]:
-    print(f"\\nSecret: {g.secret.upper()}  won={g.won}")
-    for guess, fb in zip(g.guesses, g.feedback):
-        print(f"  {guess.upper():<8} {fb}")
-print("\\nexample reply:\\n", records[0].raw_outputs[-1])
-'''),
+t0 = time.time()
+while any(p.poll() is None for p in procs.values()):
+    time.sleep(120)
+    print(f"[{(time.time()-t0)/60:4.0f} min]")
+    for name, (_, _, log) in jobs.items():
+        print(f"   {name:17} {status(log)}")
+for name, p in procs.items():
+    print(name, "finished with exit code", p.returncode)
+    if p.returncode != 0:
+        print(f"---- last 40 lines of {jobs[name][2]} ----")
+        print("\\n".join(open(jobs[name][2], errors="ignore").read().splitlines()[-40:]))'''),
+        md("### Results: untrained vs after SFT (paste this into the chat)"),
+        code('''import json, glob
+rows = []
+for path in [f"{OUT}/baseline_untrained_{MODEL.split('/')[-1]}.json", f"{OUT}/sft_{MODEL.split('/')[-1]}.json"]:
+    if os.path.exists(path):
+        rows.append(json.load(open(path))["summary"])
+    else:
+        print("missing:", path)
+print("| Model | Win rate | Avg guesses (wins) | Avg guesses (all, loss=7) | Rejected replies | Turns lost | Guesses that fit feedback | Minutes |")
+print("|---|---|---|---|---|---|---|---|")
+for s in rows:
+    print(f"| {s['name']} | {s['win_rate']:.0%} | {s['avg_guesses_wins']} | {s['avg_guesses_all']} | "
+          f"{s['invalid_rate']:.0%} | {s['turns_lost_rate']:.0%} | {s['consistent_rate']:.0%} | {s['play_s']/60:.0f} |")
+if os.path.exists(f"{OUT}/sft_config.json"):
+    print("\\nSFT config:", json.load(open(f"{OUT}/sft_config.json")))'''),
+        md("### A few games from each (write-up material)"),
+        code('''for path in sorted(glob.glob(f"{OUT}/*Qwen3-4B*.json")):
+    data = json.load(open(path))
+    print("=" * 80, "\\n", data["summary"]["name"])
+    for g in data["games"][:3]:
+        print(f"\\nSecret: {g['secret'].upper()}  won={g['won']}  replies={g.get('replies')}")
+        for guess, fb in zip(g["guesses"], g["feedback"]):
+            print(f"  {guess.upper():<22} {fb}")
+        print("  last reply:", (g["raw_outputs"] or [""])[-1][:500])'''),
     ]
     nb = nbf.v4.new_notebook(cells=cells)
     nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
