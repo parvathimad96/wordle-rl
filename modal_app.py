@@ -224,3 +224,63 @@ def grpo():
             print(name, "->", call.get())
         except Exception as ex:
             print(name, "FAILED:", repr(ex)[:300])
+
+
+# ---------------------------------------------------------------------------------------------
+# Report: read every result saved on the volume and print a compact comparison (CPU only, ~free).
+# ---------------------------------------------------------------------------------------------
+@app.function(image=modal.Image.debian_slim(python_version="3.11"), volumes={"/results": results}, timeout=600)
+def report_remote() -> str:
+    import glob
+    import json
+    lines = ["### REPORT: results on the volume"]
+    runs = {}
+    for path in sorted(glob.glob("/results/*/results/*.json")):
+        try:
+            d = json.load(open(path))
+        except Exception:
+            continue
+        if isinstance(d, dict) and "summary" in d:
+            s = d["summary"]
+            runs[path] = d
+            lines.append(f"### TABLE | {path.split('/')[2]} | {s['name']} | games {s['games']} | win {s['win_rate']:.1%} | "
+                         f"avg guesses (wins) {s['avg_guesses_wins']} | rejected {s['invalid_rate']:.0%} | "
+                         f"not-a-word {s.get('not_a_word_rate', 0):.0%} | turns lost {s['turns_lost_rate']:.0%} | "
+                         f"fits feedback {s['consistent_rate']:.0%}")
+    log_path = "/results/grpo/results/grpo_log.json"
+    try:
+        logs = json.load(open(log_path))
+        keys = ["reward"] + sorted(k for k in logs[0] if k.startswith("rewards/") and k.endswith("/mean"))
+        keys += [k for k in ("completions/mean_length", "reward_std", "kl") if k in logs[0]]
+        lines.append("### GRPO trend (averages per 50 steps): " + ", ".join(
+            k.replace("rewards/", "").replace("/mean", "").replace("_reward", "") for k in keys))
+        for i in range(0, len(logs), 50):
+            chunk = logs[i:i + 50]
+            vals = [sum(h.get(k, 0) for h in chunk) / len(chunk) for k in keys]
+            lines.append(f"### steps {chunk[0].get('step')}-{chunk[-1].get('step')}: " + "  ".join(f"{v:.2f}" for v in vals))
+    except Exception as e:
+        lines.append(f"### GRPO log not read: {e!r}")
+    # head-to-head on the same 500 secrets
+    by_name = {d["summary"]["name"]: d for d in runs.values() if d["summary"]["games"] == 500}
+    names = sorted(by_name)
+    if len(names) >= 2:
+        a, b = (by_name[n] for n in names[:2])
+        ga = {g["secret"]: g for g in a["games"]}
+        gb = {g["secret"]: g for g in b["games"]}
+        common = [s for s in ga if s in gb]
+        aw = sum(ga[s]["won"] and not gb[s]["won"] for s in common)
+        bw = sum(gb[s]["won"] and not ga[s]["won"] for s in common)
+        lines.append(f"### HEAD-TO-HEAD on {len(common)} saved games: only '{names[0]}' won {aw}; only '{names[1]}' won {bw}")
+        for s in common[:3]:
+            for n, g in ((names[0], ga[s]), (names[1], gb[s])):
+                lines.append(f"  {s.upper()} | {n} | won={g['won']} | " + " ".join(
+                    f"{x.upper()}:{f}" for x, f in zip(g["guesses"], g["feedback"])))
+    out = "\n".join(lines)
+    print(out, flush=True)
+    return out
+
+
+@app.local_entrypoint()
+def report():
+    """Print a comparison of every result saved on the volume (runs on CPU, costs ~nothing)."""
+    print(report_remote.remote())
