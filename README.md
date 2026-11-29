@@ -71,3 +71,14 @@ python scripts/build_datasets.py
 
 - Answer words (2,309): [3Blue1Brown's Wordle data](https://github.com/3b1b/videos/tree/master/_2022/wordle/data) (`possible_words.txt`)
 - Allowed guesses (14,855): [tabatkins/wordle-list](https://github.com/tabatkins/wordle-list)
+
+## Running on Modal (when Kaggle's GPU queue is full)
+
+`modal_app.py` runs the same scripts on Modal's serverless GPUs ($30/month free credits on the Starter plan):
+
+```bash
+pip install modal && modal setup                 # once
+modal run modal_app.py::smoke                    # ~5 min check that everything installs and trains
+modal run --detach modal_app.py::sft_v2          # SFT v2 + 1-epoch ablation, in parallel on two L40S GPUs
+modal volume get wordle-rl-results sft_v2 ./modal_results/sft_v2
+```
