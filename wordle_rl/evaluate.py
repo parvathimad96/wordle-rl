@@ -31,6 +31,7 @@ class GameRecord:
     feedback: list[str] = field(default_factory=list)      # 'G.Y..' or 'INVALID'
     consistent: list[bool] = field(default_factory=list)   # for valid guesses only
     raw_outputs: list[str] = field(default_factory=list)
+    invalid_reasons: list[str] = field(default_factory=list)  # 'no_guess_tag' or 'not_a_word'
     won: bool = False
 
     @property
@@ -70,6 +71,7 @@ def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX
                 r.raw_outputs.append(text)
             guess = parse_guess(text)
             if guess is None or not is_valid_word(guess):
+                r.invalid_reasons.append("no_guess_tag" if guess is None else "not_a_word")
                 shown = guess or (text.strip().splitlines() or ["(empty)"])[-1][:20]
                 r.guesses.append(shown)
                 r.feedback.append("INVALID")
@@ -100,6 +102,10 @@ def summarize(records: list[GameRecord]) -> dict:
         "avg_guesses_wins": round(statistics.mean(r.turns_used for r in wins), 3) if wins else None,
         "avg_guesses_all": round(statistics.mean(r.turns_used if r.won else 7 for r in records), 3),
         "invalid_rate": round(all_feedback.count("INVALID") / max(1, len(all_feedback)), 4),
+        "no_guess_tag_rate": round(sum(x == "no_guess_tag" for r in records for x in r.invalid_reasons)
+                                   / max(1, len(all_feedback)), 4),
+        "not_a_word_rate": round(sum(x == "not_a_word" for r in records for x in r.invalid_reasons)
+                                 / max(1, len(all_feedback)), 4),
         "consistent_rate": round(sum(valid_flags) / max(1, len(valid_flags)), 4),
         "distribution": dist,
     }

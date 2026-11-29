@@ -39,8 +39,12 @@ def render_prompt(tokenizer, messages: list[dict]) -> str:
         return tokenizer.apply_chat_template(merged, **kwargs)
 
 
-def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int = 384):
-    """Batched greedy generation. Halves the batch automatically on out-of-memory."""
+def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int = 1024,
+                     stop_at_guess: bool = True):
+    """Batched greedy generation. Halves the batch automatically on out-of-memory.
+
+    Each reply stops as soon as it writes </guess>, so a batch only waits for replies
+    that are genuinely long, not for text after the answer."""
     import torch
     from transformers.utils import logging as hf_logging
 
@@ -49,7 +53,7 @@ def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    state = {"bs": batch_size}
+    state = {"bs": batch_size, "stop": stop_at_guess}
 
     def generate_fn(batch_messages: list[list[dict]]) -> list[str]:
         prompts = [render_prompt(tokenizer, m) for m in batch_messages]
@@ -58,10 +62,18 @@ def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int
         while i < len(prompts):
             chunk = prompts[i:i + state["bs"]]
             enc = tok(chunk, return_tensors="pt", padding=True, add_special_tokens=False).to(model.device)
+            kw = dict(max_new_tokens=max_new_tokens, do_sample=False, pad_token_id=tok.pad_token_id)
+            if state["stop"]:
+                kw.update(stop_strings=["</guess>"], tokenizer=tok)
             try:
                 with torch.no_grad():
-                    gen = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False,
-                                         pad_token_id=tok.pad_token_id)
+                    gen = model.generate(**enc, **kw)
+            except (TypeError, ValueError) as e:
+                if state["stop"]:
+                    print(f"  stop_strings not supported here ({str(e)[:80]}); generating without it")
+                    state["stop"] = False
+                    continue
+                raise
             except torch.cuda.OutOfMemoryError:
                 torch.cuda.empty_cache()
                 if state["bs"] == 1:
