@@ -121,6 +121,32 @@ What did not: the model still invents words that fit the pattern (CAPCY for C A 
 greedy decoding it repeats the same rejected word on each retry, so the turn is lost. The remaining
 bottleneck is vocabulary recall (naming a real word that fits), which is what GRPO's valid-word reward targets.
 
+### GRPO v1 result (Modal L40S, 500 test games)
+
+| | SFT v2 (500 games) | SFT v2 + GRPO (500 games) |
+|---|---|---|
+| Win rate | 28.4% | 28.0% |
+| Avg guesses (wins) | 3.88 | 3.93 |
+| Rejected replies | 58% | 51% |
+| ...not a real word | 55% | 49% |
+| Turns lost | 31% | 26% |
+| Guesses that fit feedback | 69% | 65% |
+
+Head-to-head on the same 500 words: 28 games only SFT v2 won, 26 only GRPO won (noise).
+The 100-game SFT v2 figure (34%) was a lucky sample; 28% on 500 is the reliable number.
+
+Reward per 50 steps went 1.70 -> 2.08 -> 1.49 -> 1.44 -> 1.61 -> 1.67 -> 1.92 -> 1.73: no trend.
+valid_word 0.21 -> 0.28, win flat, completion length steady (~50 tokens), no reward hacking.
+
+Why it didn't move (diagnosis):
+- Too little signal: TRL/Unsloth ran 1 position per step, so 400 steps saw 400 of 3,581 positions once,
+  at learning rate 5e-6 on a LoRA. Total update was tiny and noisy.
+- Wrong positions: training positions came from scripted players' games, not from the places this model
+  fails (late game with a narrow pattern, and right after a rejection). At temperature 1.0 the model
+  usually samples a real word in training (valid_word mean ~0.25 implies ~83% valid), while at
+  benchmark time (greedy) it gets stuck on one invented word and repeats it on every retry.
+- No retry states in GRPO data, so the "Not accepted, try again" situation was never trained.
+
 ## 4. GRPO
 
 One step:
