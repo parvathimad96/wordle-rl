@@ -305,6 +305,10 @@ jobs = {
     "ablation 1ep (GPU 1)": ("1", f"{base} --epochs 1 --label 'after SFT v2 (1 epoch)' --out {W}/ablation_1ep/results",
                              f"{W}/ablation_1ep/log.txt"),
 }
+import torch
+if torch.cuda.device_count() < 2:  # single-GPU fallback (e.g. T4 x1 when T4 x2 is queued): main run only
+    jobs.pop("ablation 1ep (GPU 1)")
+    print("only one GPU visible: running the main 2-epoch job only")
 procs = {}
 for name, (gpu, cmd, log) in jobs.items():
     os.makedirs(os.path.dirname(log) + "/results", exist_ok=True)
