@@ -35,11 +35,22 @@ judge whatever the model writes.
 
 - Full games, at most 6 guesses, against a fixed shuffled order of the 500 test words.
 - Greedy decoding, non-thinking mode, at most 384 new tokens per guess, same prompt for all models.
-- **An unparseable answer or a non-word uses up the turn**, and is shown back to the model as not
-  accepted. Real Wordle rejects such guesses without cost; we are stricter so a model cannot loop
-  forever, and we report the invalid rate separately.
+- **Feedback spells out positions** ("1st S absent, 2nd L present, 3rd A correct...") so a model does
+  not have to count letters to know which position each label refers to.
+- **Real-Wordle rule for invalid replies:** an unparseable answer or a non-word is rejected without
+  using a turn; the model is told why and asked again. After 2 rejections in a row the turn is used
+  up (so a model cannot loop forever). We report rejected replies and lost turns separately.
 - Metrics: win rate; average guesses on wins; average guesses overall (a loss counts as 7);
-  invalid-guess rate; share of valid guesses that fit all feedback so far.
+  share of replies rejected (no guess tag / not a word); share of turns lost; share of valid guesses
+  that fit all feedback so far.
+
+### Frontier sanity check
+
+To test whether the prompt and rules are fair, Claude (Opus 5.5, with its own reasoning) played 10
+unseen test words through the identical prompt and the original, stricter rules, with no word lists
+or solver: **10/10 won, 3.1 guesses on average, 0 invalid, 100% of guesses consistent**
+(`scripts/play_interactive.py`). The setup is winnable; small models' low scores come from the
+models. Caveat: Claude reasons privately before answering, which the small models were not allowed to.
 
 ### Reference points
 
@@ -104,3 +115,5 @@ at the end (win and speed). More faithful to the real task, and more expensive (
 | 2026-11-28 | SFT before GRPO | RL needs some successes to learn from |
 | 2026-11-28 | Invalid guess uses a turn; teacher guesses only fitting words; reward weights as above | Defaults agreed |
 | 2026-11-28 | Try 4 models before choosing (Qwen3 4B, Qwen3 1.7B, Qwen3.5 4B, Gemma 4 E2B) | Pick a model with room to improve, not at 0% |
+| 2026-11-28 | Raise the reply cap from 384 to 1024 tokens; stop at `</guess>` | Untrained models write long notes and were cut off before guessing |
+| 2026-11-28 | Real-Wordle retry rule (2 retries per turn) and explicit positions in feedback | Strict rule + implicit positions gave an artificially low baseline; frontier check confirmed the setup is otherwise fair |

@@ -11,13 +11,13 @@ from .game import ABSENT, CORRECT, MAX_TURNS, PRESENT, History
 
 SYSTEM_PROMPT = """You are playing Wordle. Find the secret 5-letter English word in at most 6 guesses.
 
-After each guess you get feedback for every letter:
+After each guess you get feedback for every letter, by position (1st to 5th):
 - correct: the letter is in the secret word, in this position
 - present: the letter is in the secret word, but in a different position
 - absent: the letter is not in the secret word (if you used a letter twice and the word has it once, the extra copy is marked absent)
 
 Rules:
-- Every guess must be a real 5-letter English word.
+- Every guess must be a real 5-letter English word. If it is not, you will be asked to try again.
 - Use all the feedback so far: your guess should be a word that could still be the secret.
 
 Reply in exactly this format:
@@ -27,33 +27,47 @@ Brief notes: what you know so far and which words still fit.
 <guess>WORD</guess>"""
 
 _LABEL = {CORRECT: "correct", PRESENT: "present", ABSENT: "absent"}
+_ORD = ["1st", "2nd", "3rd", "4th", "5th"]
 GUESS_RE = re.compile(r"<guess>\s*([A-Za-z]+)\s*</guess>", re.IGNORECASE)
 
 
-def render_history(history: History, invalid: list[str] | None = None) -> str:
-    """User-turn text for the current state."""
-    turn = len(history) + len(invalid or []) + 1
+def _describe_rejection(w: str) -> str:
+    if w.startswith("("):
+        return "no answer in <guess>WORD</guess> format"
+    return f"{w.upper()} is not a valid 5-letter word"
+
+
+def render_history(history: History, lost: list[str] | None = None,
+                   rejected_now: list[str] | None = None) -> str:
+    """User-turn text for the current state.
+
+    history      - valid guesses with feedback, positions spelled out
+    lost         - turns used up after too many rejected replies in a row
+    rejected_now - replies rejected during the current turn (these did not use a turn)
+    """
+    lost, rejected_now = lost or [], rejected_now or []
+    turn = len(history) + len(lost) + 1
     lines = []
-    if not history and not invalid:
+    if not history and not lost:
         lines.append("No guesses yet.")
     else:
         lines.append("Your guesses so far:")
         for i, (g, fb) in enumerate(history, 1):
-            parts = ", ".join(f"{c.upper()} {_LABEL[v]}" for c, v in zip(g, fb))
+            parts = ", ".join(f"{o} {c.upper()} {_LABEL[v]}" for o, c, v in zip(_ORD, g, fb))
             lines.append(f"{i}. {g.upper()}: {parts}")
-        for w in invalid or []:
-            if w.startswith("("):
-                lines.append("- (no answer in <guess>WORD</guess> format): this used up a turn")
-            else:
-                lines.append(f"- {w.upper()}: not accepted (not a valid 5-letter word); this used up a turn")
+        for w in lost:
+            lines.append(f"- a turn was used up: replies kept being rejected ({_describe_rejection(w)})")
+    for w in rejected_now:
+        lines.append(f"\nNot accepted: {_describe_rejection(w)}. This did not use up a turn; try again.")
     lines.append(f"\nThis is guess {turn} of {MAX_TURNS}. Make your next guess.")
     return "\n".join(lines)
 
 
-def build_messages(history: History, invalid: list[str] | None = None) -> list[dict]:
+def build_messages(history: History, lost: list[str] | None = None,
+                   rejected_now: list[str] | None = None) -> list[dict]:
     return [
         {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": render_history(history, invalid)},
+        {"role": "user", "content": render_history(history, lost, rejected_now)},
     ]
 
 

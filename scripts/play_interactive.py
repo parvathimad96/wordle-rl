@@ -24,12 +24,12 @@ def load(path):
     for g in d["games"]:
         rec = GameRecord(**g["record"])
         hist = [(w, str_to_fb(f)) for w, f in g["history"]]
-        games.append((rec, hist, g["invalid"]))
+        games.append((rec, hist, None))
     return games
 
 
 def save(path, games):
-    json.dump({"games": [{"record": asdict(r), "history": [[w, fb_to_str(f)] for w, f in h], "invalid": inv}
+    json.dump({"games": [{"record": asdict(r), "history": [[w, fb_to_str(f)] for w, f in h]}
                          for r, h, inv in games]}, open(path, "w"), indent=1)
 
 
@@ -52,7 +52,7 @@ elif a.cmd == "show":
     games = load(a.state)
     for i in active(games):
         r, h, inv = games[i]
-        print(f"===== GAME {i} =====\n{render_history(h, inv)}\n")
+        print(f"===== GAME {i} =====\n{render_history(h, r.lost, r.rejected_now)}\n")
     print(f"[{len(active(games))} active, {sum(r.won for r, _, _ in games)} won]")
 elif a.cmd == "answer":
     games = load(a.state)
@@ -62,8 +62,11 @@ elif a.cmd == "answer":
     assert not missing, f"no reply for active games {missing}"
     for i in act:
         r, h, inv = games[i]
-        apply_reply(r, h, inv, replies[str(i)])
-        print(f"game {i}: {r.guesses[-1].upper()} -> {r.feedback[-1]}{'  WON' if r.won else ''}")
+        apply_reply(r, h, replies[str(i)])
+        if r.rejected_now:
+            print(f"game {i}: rejected ({r.rejected_now[-1]}), retry")
+        else:
+            print(f"game {i}: {r.guesses[-1].upper()} -> {r.feedback[-1]}{'  WON' if r.won else ''}")
     save(a.state, games)
 elif a.cmd == "summary":
     games = load(a.state)

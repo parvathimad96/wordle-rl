@@ -70,3 +70,29 @@ def test_rewards_rank_good_above_bad():
 def test_prompt_mentions_turn():
     msgs = build_messages([("raise", feedback("raise", "crane"))])
     assert "guess 2 of 6" in msgs[1]["content"]
+
+
+def test_retry_rule_rejections_do_not_use_turns():
+    from wordle_rl.evaluate import MAX_RETRIES
+    # two non-words then a real guess: still on guess 1 when the real guess lands
+    seq = iter(["<guess>qqqqq</guess>", "no tag here", "<guess>crane</guess>"])
+    recs = play_games(lambda b: [next(seq) for _ in b], ["crane"], verbose=False)
+    r = recs[0]
+    assert r.won and r.turns_used == 1 and r.replies == 3
+    assert r.invalid_reasons == ["not_a_word", "no_guess_tag"]
+    assert MAX_RETRIES == 2
+
+
+def test_retry_cap_uses_up_the_turn():
+    recs = play_games(lambda b: ["<guess>qqqqq</guess>"] * len(b), ["crane"], verbose=False)
+    r = recs[0]
+    s = summarize(recs)
+    assert not r.won and r.turns_used == 6 and r.replies == 18
+    assert s["invalid_rate"] == 1.0 and s["turns_lost_rate"] == 1.0
+
+
+def test_prompt_spells_out_positions():
+    msgs = build_messages([("slate", feedback("slate", "crane"))], rejected_now=["qqqqq"])
+    text = msgs[1]["content"]
+    assert "1st S absent" in text and "3rd A correct" in text and "5th E correct" in text
+    assert "did not use up a turn" in text and "guess 2 of 6" in text

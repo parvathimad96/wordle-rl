@@ -8,6 +8,7 @@
   "invalid_rate": 0.0,
   "no_guess_tag_rate": 0.0,
   "not_a_word_rate": 0.0,
+  "turns_lost_rate": 0.0,
   "consistent_rate": 1.0,
   "distribution": {
    "1": 0,
@@ -28,6 +29,7 @@
   "invalid_rate": 0.0,
   "no_guess_tag_rate": 0.0,
   "not_a_word_rate": 0.0,
+  "turns_lost_rate": 0.0,
   "consistent_rate": 1.0,
   "distribution": {
    "1": 0,
@@ -48,6 +50,7 @@
   "invalid_rate": 0.0,
   "no_guess_tag_rate": 0.0,
   "not_a_word_rate": 0.0,
+  "turns_lost_rate": 0.0,
   "consistent_rate": 1.0,
   "distribution": {
    "1": 1,

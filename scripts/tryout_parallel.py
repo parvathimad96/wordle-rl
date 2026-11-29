@@ -55,9 +55,9 @@ while any(p.poll() is None for p in procs.values()):
     print(f"[{mins:4.0f} min] GPU0: {last_status(0)}\n           GPU1: {last_status(1)}", flush=True)
 
 print("\nAll done in %.0f min. Full logs: %s/log_gpu*.txt\n" % ((time.time() - t0) / 60, OUT))
-print("| Model | Win rate | Avg guesses (wins) | Avg guesses (all, loss=7) | Invalid: no guess tag | "
-      "Invalid: not a word | Guesses that fit feedback | Minutes |")
-print("|---|---|---|---|---|---|---|---|")
+print("| Model | Win rate | Avg guesses (wins) | Avg guesses (all, loss=7) | Rejected replies: no guess tag | "
+      "Rejected replies: not a word | Turns lost | Guesses that fit feedback | Minutes |")
+print("|---|---|---|---|---|---|---|---|---|")
 rows = []
 for path in sorted(glob.glob(f"{OUT}/baseline_*.json")):
     if path.endswith(".bak") or "summary" in path:
@@ -65,7 +65,7 @@ for path in sorted(glob.glob(f"{OUT}/baseline_*.json")):
     s = json.load(open(path))["summary"]
     rows.append(s)
     print(f"| {s['name']} | {s['win_rate']:.0%} | {s['avg_guesses_wins']} | {s['avg_guesses_all']} | "
-          f"{s['no_guess_tag_rate']:.0%} | {s['not_a_word_rate']:.0%} | {s['consistent_rate']:.0%} | "
+          f"{s['no_guess_tag_rate']:.0%} | {s['not_a_word_rate']:.0%} | {s['turns_lost_rate']:.0%} | {s['consistent_rate']:.0%} | "
           f"{s['play_s'] / 60:.0f} |")
 json.dump(rows, open(f"{OUT}/baseline_summary.json", "w"), indent=1)
 missing = [m.split("/")[-1] for ms in QUEUES.values() for m in ms

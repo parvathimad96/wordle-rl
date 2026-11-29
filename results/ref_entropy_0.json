@@ -8,6 +8,7 @@
   "invalid_rate": 0.0,
   "no_guess_tag_rate": 0.0,
   "not_a_word_rate": 0.0,
+  "turns_lost_rate": 0.0,
   "consistent_rate": 1.0,
   "distribution": {
    "1": 0,
@@ -42,6 +43,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -63,6 +67,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -87,6 +94,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -108,6 +118,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -129,6 +142,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -153,6 +169,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -174,6 +193,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -195,6 +217,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -216,6 +241,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -237,6 +265,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -255,6 +286,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -276,6 +310,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -303,6 +340,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -324,6 +364,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -342,6 +385,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -363,6 +409,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -384,6 +433,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -408,6 +460,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -432,6 +487,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -453,6 +511,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -477,6 +538,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -498,6 +562,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -519,6 +586,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -540,6 +610,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -561,6 +634,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -585,6 +661,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -606,6 +685,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -627,6 +709,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -651,6 +736,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -672,6 +760,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -696,6 +787,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -717,6 +811,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -741,6 +838,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -768,6 +868,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -789,6 +892,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -813,6 +919,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -834,6 +943,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -855,6 +967,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -873,6 +988,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -894,6 +1012,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -915,6 +1036,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -936,6 +1060,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -963,6 +1090,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -984,6 +1114,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1002,6 +1135,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1023,6 +1159,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1044,6 +1183,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1068,6 +1210,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1089,6 +1234,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1116,6 +1264,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1137,6 +1288,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1158,6 +1312,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1188,6 +1345,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1209,6 +1369,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1233,6 +1396,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1254,6 +1420,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1278,6 +1447,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1302,6 +1474,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1323,6 +1498,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1347,6 +1525,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1368,6 +1549,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1395,6 +1579,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1419,6 +1606,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1440,6 +1630,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1461,6 +1654,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1485,6 +1681,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1506,6 +1705,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1530,6 +1732,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1551,6 +1756,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1572,6 +1780,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1593,6 +1804,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1614,6 +1828,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1638,6 +1855,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1659,6 +1879,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1680,6 +1903,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1701,6 +1927,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1722,6 +1951,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1746,6 +1978,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1767,6 +2002,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1791,6 +2029,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1812,6 +2053,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1833,6 +2077,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1857,6 +2104,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1881,6 +2131,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1902,6 +2155,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1926,6 +2182,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1953,6 +2212,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1974,6 +2236,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -1995,6 +2260,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2019,6 +2287,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2043,6 +2314,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2067,6 +2341,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2091,6 +2368,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2115,6 +2395,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2136,6 +2419,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2157,6 +2443,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2178,6 +2467,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2199,6 +2491,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2220,6 +2515,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2244,6 +2542,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2268,6 +2569,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2289,6 +2593,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2310,6 +2617,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2334,6 +2644,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2358,6 +2671,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2382,6 +2698,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2403,6 +2722,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2427,6 +2749,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2448,6 +2773,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2472,6 +2800,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2493,6 +2824,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2514,6 +2848,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2541,6 +2878,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2559,6 +2899,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2583,6 +2926,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2607,6 +2953,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2631,6 +2980,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2655,6 +3007,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2676,6 +3031,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2697,6 +3055,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2718,6 +3079,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2742,6 +3106,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2766,6 +3133,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2790,6 +3160,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2814,6 +3187,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2835,6 +3211,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2859,6 +3238,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2886,6 +3268,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2907,6 +3292,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2934,6 +3322,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2955,6 +3346,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -2979,6 +3373,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3000,6 +3397,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3024,6 +3424,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3048,6 +3451,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3072,6 +3478,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3096,6 +3505,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3117,6 +3529,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3138,6 +3553,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3159,6 +3577,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3177,6 +3598,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3198,6 +3622,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3222,6 +3649,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3243,6 +3673,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3264,6 +3697,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3285,6 +3721,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3309,6 +3748,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3330,6 +3772,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3354,6 +3799,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3375,6 +3823,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3399,6 +3850,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3420,6 +3874,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3441,6 +3898,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3462,6 +3922,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3486,6 +3949,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3504,6 +3970,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3525,6 +3994,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3549,6 +4021,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3576,6 +4051,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3600,6 +4078,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3624,6 +4105,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3645,6 +4129,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3666,6 +4153,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3687,6 +4177,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3714,6 +4207,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3735,6 +4231,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3762,6 +4261,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3780,6 +4282,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3801,6 +4306,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3831,6 +4339,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3858,6 +4369,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3882,6 +4396,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3903,6 +4420,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3924,6 +4444,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3945,6 +4468,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3972,6 +4498,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -3996,6 +4525,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4020,6 +4552,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4041,6 +4576,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4065,6 +4603,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4086,6 +4627,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4110,6 +4654,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4131,6 +4678,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4158,6 +4708,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4185,6 +4738,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4206,6 +4762,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4224,6 +4783,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4248,6 +4810,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4275,6 +4840,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4299,6 +4867,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4320,6 +4891,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4341,6 +4915,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4371,6 +4948,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4395,6 +4975,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4419,6 +5002,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4446,6 +5032,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4467,6 +5056,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4488,6 +5080,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4512,6 +5107,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4533,6 +5131,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4554,6 +5155,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4572,6 +5176,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4593,6 +5200,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4617,6 +5227,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4641,6 +5254,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4665,6 +5281,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4689,6 +5308,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4713,6 +5335,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4737,6 +5362,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4761,6 +5389,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4782,6 +5413,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4812,6 +5446,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4836,6 +5473,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4860,6 +5500,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4884,6 +5527,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4905,6 +5551,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4926,6 +5575,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4950,6 +5602,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4974,6 +5629,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -4995,6 +5653,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5019,6 +5680,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5046,6 +5710,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5067,6 +5734,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5094,6 +5764,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5115,6 +5788,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5139,6 +5815,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5160,6 +5839,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5184,6 +5866,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5205,6 +5890,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5229,6 +5917,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5256,6 +5947,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5280,6 +5974,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5301,6 +5998,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5322,6 +6022,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5346,6 +6049,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5370,6 +6076,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5391,6 +6100,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5412,6 +6124,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5436,6 +6151,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5463,6 +6181,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5487,6 +6208,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5511,6 +6235,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5532,6 +6259,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5553,6 +6283,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5571,6 +6304,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5592,6 +6328,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5613,6 +6352,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5634,6 +6376,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5655,6 +6400,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5676,6 +6424,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5697,6 +6448,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5721,6 +6475,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5742,6 +6499,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5769,6 +6529,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5793,6 +6556,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5814,6 +6580,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5835,6 +6604,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5859,6 +6631,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5880,6 +6655,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5904,6 +6682,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5925,6 +6706,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5946,6 +6730,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5970,6 +6757,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -5991,6 +6781,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6012,6 +6805,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6033,6 +6829,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6054,6 +6853,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6078,6 +6880,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6099,6 +6904,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6123,6 +6931,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6147,6 +6958,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6168,6 +6982,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6192,6 +7009,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6222,6 +7042,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6246,6 +7069,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6276,6 +7102,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": false
   },
   {
@@ -6300,6 +7129,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6324,6 +7156,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6348,6 +7183,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6372,6 +7210,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6396,6 +7237,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6417,6 +7261,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6444,6 +7291,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6471,6 +7321,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6489,6 +7342,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6513,6 +7369,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6537,6 +7396,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6561,6 +7423,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6582,6 +7447,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6606,6 +7474,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6630,6 +7501,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6651,6 +7525,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6672,6 +7549,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6696,6 +7576,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6726,6 +7609,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6747,6 +7633,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6765,6 +7654,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6786,6 +7678,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6813,6 +7708,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6834,6 +7732,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6861,6 +7762,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6879,6 +7783,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6903,6 +7810,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6927,6 +7837,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6948,6 +7861,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6975,6 +7891,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -6996,6 +7915,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7023,6 +7945,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7047,6 +7972,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7071,6 +7999,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7092,6 +8023,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7113,6 +8047,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7140,6 +8077,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7164,6 +8104,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7185,6 +8128,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7206,6 +8152,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7227,6 +8176,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7245,6 +8197,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7272,6 +8227,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7293,6 +8251,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7317,6 +8278,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7341,6 +8305,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7365,6 +8332,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7389,6 +8359,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7413,6 +8386,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7437,6 +8413,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7464,6 +8443,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7494,6 +8476,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7518,6 +8503,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7539,6 +8527,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7563,6 +8554,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7587,6 +8581,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7614,6 +8611,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7635,6 +8635,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7659,6 +8662,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7689,6 +8695,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7713,6 +8722,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7737,6 +8749,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7761,6 +8776,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7788,6 +8806,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7809,6 +8830,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7836,6 +8860,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7857,6 +8884,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7881,6 +8911,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7905,6 +8938,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7932,6 +8968,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7956,6 +8995,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -7980,6 +9022,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8004,6 +9049,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8028,6 +9076,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8049,6 +9100,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8070,6 +9124,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8088,6 +9145,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8112,6 +9172,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8136,6 +9199,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8157,6 +9223,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8178,6 +9247,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8199,6 +9271,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8223,6 +9298,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8244,6 +9322,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8265,6 +9346,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8286,6 +9370,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8307,6 +9394,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8328,6 +9418,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8346,6 +9439,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8370,6 +9466,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8391,6 +9490,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8409,6 +9511,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8433,6 +9538,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8454,6 +9562,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8475,6 +9586,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8496,6 +9610,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8517,6 +9634,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8538,6 +9658,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8562,6 +9685,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8583,6 +9709,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8604,6 +9733,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8625,6 +9757,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8646,6 +9781,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8664,6 +9802,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8688,6 +9829,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8709,6 +9853,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8730,6 +9877,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8748,6 +9898,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8769,6 +9922,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8790,6 +9946,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8811,6 +9970,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8835,6 +9997,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8856,6 +10021,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8880,6 +10048,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8898,6 +10069,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8922,6 +10096,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8943,6 +10120,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8967,6 +10147,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -8988,6 +10171,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9009,6 +10195,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9027,6 +10216,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9048,6 +10240,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9069,6 +10264,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9090,6 +10288,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9111,6 +10312,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9132,6 +10336,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9153,6 +10360,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9174,6 +10384,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9195,6 +10408,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9222,6 +10438,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9246,6 +10465,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9273,6 +10495,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9294,6 +10519,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9318,6 +10546,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9339,6 +10570,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9360,6 +10594,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9387,6 +10624,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9408,6 +10648,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9432,6 +10675,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9459,6 +10705,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9480,6 +10729,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9504,6 +10756,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9522,6 +10777,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9543,6 +10801,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9570,6 +10831,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9594,6 +10858,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9615,6 +10882,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9633,6 +10903,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9651,6 +10924,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9681,6 +10957,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9702,6 +10981,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9723,6 +11005,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9747,6 +11032,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9768,6 +11056,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9789,6 +11080,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9816,6 +11110,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9840,6 +11137,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9864,6 +11164,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9885,6 +11188,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9909,6 +11215,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9936,6 +11245,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9960,6 +11272,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9981,6 +11296,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -9999,6 +11317,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10026,6 +11347,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10050,6 +11374,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10071,6 +11398,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10095,6 +11425,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10116,6 +11449,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10140,6 +11476,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10170,6 +11509,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10191,6 +11533,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10212,6 +11557,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10233,6 +11581,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10260,6 +11611,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10284,6 +11638,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10305,6 +11662,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10329,6 +11689,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10359,6 +11722,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10386,6 +11752,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10404,6 +11773,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 2,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10425,6 +11797,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10449,6 +11824,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10470,6 +11848,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10494,6 +11875,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10515,6 +11899,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10539,6 +11926,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10560,6 +11950,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10584,6 +11977,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10608,6 +12004,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10629,6 +12028,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10650,6 +12052,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10674,6 +12079,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10701,6 +12109,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10725,6 +12136,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10746,6 +12160,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10767,6 +12184,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10797,6 +12217,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10821,6 +12244,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10851,6 +12277,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": false
   },
   {
@@ -10881,6 +12310,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 6,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10905,6 +12337,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10929,6 +12364,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10953,6 +12391,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10977,6 +12418,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -10998,6 +12442,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11022,6 +12469,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11046,6 +12496,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11070,6 +12523,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11097,6 +12553,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11124,6 +12583,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11148,6 +12610,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11172,6 +12637,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11193,6 +12661,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11217,6 +12688,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11241,6 +12715,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11268,6 +12745,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11292,6 +12772,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11316,6 +12799,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11340,6 +12826,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11364,6 +12853,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 4,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11385,6 +12877,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 3,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11412,6 +12907,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   },
   {
@@ -11439,6 +12937,9 @@
    ],
    "raw_outputs": [],
    "invalid_reasons": [],
+   "replies": 5,
+   "lost": [],
+   "rejected_now": [],
    "won": true
   }
  ]
