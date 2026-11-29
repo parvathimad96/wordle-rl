@@ -102,6 +102,25 @@ FENCE, "a second E" was missing), so some targets were missing information.
 - Prompt and benchmark rules unchanged, so the untrained and v1 rows stay comparable.
   (The system prompt still says notes may list "which words still fit"; training now overrides that.)
 
+### SFT v2 result (Modal L40S, 100 test games, same words and rules as before)
+
+| | Untrained | SFT v1 | SFT v2, 1 epoch | SFT v2, 2 epochs |
+|---|---|---|---|---|
+| Win rate | 13% | 12% | 15% | **34%** |
+| Avg guesses (wins) | 3.54 | 4.75 | 3.53 | 3.91 |
+| Rejected replies | 80% | 42% | 62% | 55% |
+| ...of which not a real word | | 40% | 54% | 53% |
+| Turns lost to rejections | 53% | 17% | 34% | 28% |
+| Guesses that fit feedback | 72% | 41% | 57% | 70% |
+
+Training: 18 min (2 epochs) / 13 min (1 epoch) incl. benchmark, about $1 of Modal credit in total.
+
+What changed: the notes are now accurate (e.g. CADDY: "Known positions: C A _ _ Y"), and guesses fit the
+clues far more often, so wins nearly tripled. The second epoch matters a lot (15% -> 34%).
+What did not: the model still invents words that fit the pattern (CAPCY for C A _ _ Y, GALLE), and under
+greedy decoding it repeats the same rejected word on each retry, so the turn is lost. The remaining
+bottleneck is vocabulary recall (naming a real word that fits), which is what GRPO's valid-word reward targets.
+
 ## 4. GRPO
 
 One step:
@@ -149,3 +168,4 @@ at the end (win and speed). More faithful to the real task, and more expensive (
 | 2026-11-28 | Real-Wordle retry rule (2 retries per turn) and explicit positions in feedback | Strict rule + implicit positions gave an artificially low baseline; frontier check confirmed the setup is otherwise fair |
 | 2026-11-29 | SFT v2: notes without candidate lists, fix repeated-letter bug, retry examples, all data x2 epochs | SFT v1 didn't improve wins (12% vs 13%); it invented words from its own candidate lists |
 | 2026-11-29 | Keep benchmark rules and prompt unchanged (no "repeat guess = rejected" rule) | Keeps the untrained 13% comparable without re-running it (~4 GPU h) |
+| 2026-11-29 | Ran SFT v2 on Modal (L40S) instead of Kaggle | Kaggle T4 x2 queue stuck >1.5 h; Modal $30/month credit covers it |
