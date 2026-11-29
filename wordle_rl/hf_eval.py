@@ -42,7 +42,9 @@ def render_prompt(tokenizer, messages: list[dict]) -> str:
 def make_generate_fn(model, tokenizer, batch_size: int = 24, max_new_tokens: int = 384):
     """Batched greedy generation. Halves the batch automatically on out-of-memory."""
     import torch
+    from transformers.utils import logging as hf_logging
 
+    hf_logging.set_verbosity_error()  # silences the harmless max_length/max_new_tokens warning
     tok = _text_tokenizer(tokenizer)
     tok.padding_side = "left"
     if tok.pad_token is None:

@@ -52,7 +52,7 @@ def benchmark_secrets(n: int | None = None) -> list[str]:
 
 
 def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX_TURNS,
-               keep_raw: bool = True) -> list[GameRecord]:
+               keep_raw: bool = True, verbose: bool = True) -> list[GameRecord]:
     records = [GameRecord(secret=s) for s in secrets]
     histories: list[History] = [[] for _ in secrets]
     invalids: list[list[str]] = [[] for _ in secrets]
@@ -60,6 +60,9 @@ def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX
         active = [i for i, r in enumerate(records) if not r.won and r.turns_used < max_turns]
         if not active:
             break
+        if verbose:
+            won = sum(r.won for r in records)
+            print(f"  guess {_turn + 1}: {len(active)} games still playing, {won} won so far", flush=True)
         outputs = generate_fn([build_messages(histories[i], invalids[i]) for i in active])
         for i, text in zip(active, outputs):
             r = records[i]
@@ -79,6 +82,8 @@ def play_games(generate_fn: GenerateFn, secrets: list[str], max_turns: int = MAX
             r.feedback.append(fb_to_str(fb))
             if guess == r.secret:
                 r.won = True
+    if verbose:
+        print(f"  done: {sum(r.won for r in records)}/{len(records)} won", flush=True)
     return records
 
 
