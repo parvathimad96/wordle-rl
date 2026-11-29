@@ -39,8 +39,23 @@ def _hist_json(hist: History) -> str:
     return json.dumps([[g, fb_to_str(fb)] for g, fb in hist])
 
 
-def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60) -> list[dict]:
+def _fake_word(word: str, allowed: set[str], rng: random.Random) -> str:
+    """A word-shaped non-word near `word` (like the ones SFT v1 invented: FEWEN, FEWLY)."""
+    letters = "abcdefghijklmnopqrstuvwxyz"
+    while True:
+        w = list(word)
+        for i in rng.sample(range(5), rng.choice([1, 2])):
+            w[i] = rng.choice(letters)
+        w = "".join(w)
+        if w not in allowed:
+            return w
+
+
+def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_frac: float = 0.1) -> list[dict]:
+    """retry_frac: share of examples shown right after 1-2 rejected non-words ("Not accepted: ...
+    try again"), so the model has seen that message before and answers it with a real word."""
     rng = random.Random(seed)
+    allowed = load_words()[2]
     players = [EntropySolver(), NoisySolver(0.5, seed), RandomConsistentSolver(seed)]
     rows, openers = [], 0
     for i, secret in enumerate(secrets):
@@ -51,10 +66,14 @@ def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60) -> list[
                     continue
                 openers += 1
             target = best_entropy_guess(cands, hist)  # teacher label, whatever the player did
-            msgs = build_messages(hist) + [
+            rejected = []
+            if rng.random() < retry_frac:
+                rejected = [_fake_word(target, allowed, rng) for _ in range(rng.choice([1, 1, 2]))]
+            msgs = build_messages(hist, rejected_now=rejected) + [
                 {"role": "assistant", "content": format_answer(teacher_notes(hist, cands, target), target)}
             ]
-            rows.append({"messages": msgs, "secret": secret, "turn": len(hist) + 1})
+            rows.append({"messages": msgs, "secret": secret, "turn": len(hist) + 1,
+                         "retry": len(rejected)})
     rng.shuffle(rows)
     return rows
 

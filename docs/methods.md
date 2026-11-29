@@ -72,6 +72,36 @@ numbers are context, not a like-for-like comparison.
 - Purpose: learn the answer format and explicit constraint tracking, so RL starts from non-zero rewards.
 - Limitation: it can only imitate the teacher; it never learns from its own mistakes.
 
+### SFT v1 result (notebook 02, 100 test games)
+
+| | Untrained | After SFT v1 |
+|---|---|---|
+| Win rate | 13% | 12% |
+| Avg guesses (wins) | 3.54 | 4.75 |
+| Rejected replies | 80% | 42% (40% not a real word) |
+| Turns lost to rejections | 53% | 17% |
+| Guesses that fit feedback | 72% | 41% |
+| Minutes for 100 games | 246 | 13 |
+
+SFT v1 learned the format (short replies, 19x faster, half the rejections) but not the game.
+Reading the games showed why: the target notes ended with "Words that still fit include: ...".
+The solver gets that list by searching the dictionary; the model cannot, so it learned to write
+word-shaped lists (FEWEN, FEWLY) and then guess from them. Almost all rejections were invented
+words. It also lost clues in its own notes (dropping a confirmed E) and repeated guesses.
+A bug made it worse: the notes dropped the second copy of a repeated letter (after EMCEE on
+FENCE, "a second E" was missing), so some targets were missing information.
+
+### SFT v2 (notebook 04)
+
+- Notes are only clue bookkeeping, every line derivable from the feedback on screen:
+  known positions, letters still to place (with ruled-out positions, including second copies),
+  letters ruled out, exact letter counts. No candidate lists.
+  A test checks that these notes rule out exactly the words the feedback rules out (300 random games).
+- 10% of examples come right after 1-2 rejected non-words ("Not accepted: ... try again").
+- All 5,075 examples, 2 epochs (v1: 3,000, 1 epoch). A 1-epoch run on the second GPU is an ablation.
+- Prompt and benchmark rules unchanged, so the untrained and v1 rows stay comparable.
+  (The system prompt still says notes may list "which words still fit"; training now overrides that.)
+
 ## 4. GRPO
 
 One step:
@@ -117,3 +147,5 @@ at the end (win and speed). More faithful to the real task, and more expensive (
 | 2026-11-28 | Try 4 models before choosing (Qwen3 4B, Qwen3 1.7B, Qwen3.5 4B, Gemma 4 E2B) | Pick a model with room to improve, not at 0% |
 | 2026-11-28 | Raise the reply cap from 384 to 1024 tokens; stop at `</guess>` | Untrained models write long notes and were cut off before guessing |
 | 2026-11-28 | Real-Wordle retry rule (2 retries per turn) and explicit positions in feedback | Strict rule + implicit positions gave an artificially low baseline; frontier check confirmed the setup is otherwise fair |
+| 2026-11-29 | SFT v2: notes without candidate lists, fix repeated-letter bug, retry examples, all data x2 epochs | SFT v1 didn't improve wins (12% vs 13%); it invented words from its own candidate lists |
+| 2026-11-29 | Keep benchmark rules and prompt unchanged (no "repeat guess = rejected" rule) | Keeps the untrained 13% comparable without re-running it (~4 GPU h) |

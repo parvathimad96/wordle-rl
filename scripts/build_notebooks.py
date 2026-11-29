@@ -271,10 +271,98 @@ for f in ["grpo_config.json"]:
     return nb
 
 
+def sft_v2_notebook():
+    cells = [
+        md("""# 04 - SFT v2: fixed teaching notes, all data, 2 epochs (+ a 1-epoch comparison)
+
+What changed from notebook 02 (see docs/methods.md, "SFT v2"):
+- The target notes no longer list "words that still fit" (SFT v1 learned to invent such lists: FEWEN, FEWLY).
+  Notes are only clue bookkeeping: known positions, letters still to place, letters ruled out, exact counts.
+- Fixed a bug where the notes dropped a second copy of a letter (EMCEE -> "a second E").
+- 10% of examples come right after a rejected non-word ("Not accepted ... try again").
+- All 5,075 examples, 2 epochs (v1: 3,000 examples, 1 epoch). Benchmark rules and prompt unchanged.
+
+Two independent jobs:
+- **GPU 0 - SFT v2 (main):** 2 epochs, then the same 100 benchmark games as before.
+- **GPU 1 - ablation:** identical but 1 epoch, to see whether the second pass matters.
+
+**How to run:** Accelerator **GPU T4 x2**, Internet **on**, then **Save Version -> Save & Run All (Commit)
+-> Save**, then stop the editor session (power icon). ~5 min install + ~2 h. Progress every 2 minutes."""),
+        code(INSTALL_NEW_STACK),
+        code(CLONE),
+        md("### Download the model once"),
+        code('''from huggingface_hub import snapshot_download
+MODEL = "unsloth/Qwen3-4B-Instruct-2507"
+print(snapshot_download(MODEL))'''),
+        md("### Start both jobs"),
+        code('''import subprocess, os, time
+R = "/kaggle/working/wordle-rl"
+W = "/kaggle/working"
+base = f"python {R}/scripts/run_sft.py --model {MODEL} --n-train -1 --eval-games 100"
+jobs = {
+    "SFT v2 2ep (GPU 0)": ("0", f"{base} --epochs 2 --label 'after SFT v2 (2 epochs)' --out {W}/sft_v2/results",
+                           f"{W}/sft_v2/log.txt"),
+    "ablation 1ep (GPU 1)": ("1", f"{base} --epochs 1 --label 'after SFT v2 (1 epoch)' --out {W}/ablation_1ep/results",
+                             f"{W}/ablation_1ep/log.txt"),
+}
+procs = {}
+for name, (gpu, cmd, log) in jobs.items():
+    os.makedirs(os.path.dirname(log) + "/results", exist_ok=True)
+    procs[name] = subprocess.Popen(cmd, shell=True, stdout=open(log, "w"), stderr=subprocess.STDOUT,
+                                   env={**os.environ, "CUDA_VISIBLE_DEVICES": gpu})
+    print("started", name)'''),
+        md("### Progress (every 2 minutes until both finish)"),
+        code('''def status(log):
+    try:
+        lines = open(log, errors="ignore").read().splitlines()
+    except FileNotFoundError:
+        return "starting"
+    keep = [l for l in lines if l.startswith("###") or l.startswith("  guess") or l.startswith("  done")]
+    return (keep[-1] if keep else (lines[-1] if lines else "starting"))[:160]
+
+t0 = time.time()
+while any(p.poll() is None for p in procs.values()):
+    time.sleep(120)
+    print(f"[{(time.time()-t0)/60:4.0f} min]")
+    for name, (_, _, log) in jobs.items():
+        print(f"   {name:20} {status(log)}")
+for name, p in procs.items():
+    print(name, "finished with exit code", p.returncode)
+    if p.returncode != 0:
+        print(f"---- last 40 lines of {jobs[name][2]} ----")
+        print("\\n".join(open(jobs[name][2], errors="ignore").read().splitlines()[-40:]))'''),
+        md("### Results (earlier rows copied from notebook 02 for comparison)"),
+        code('''import json, glob
+print("| Model | Win rate | Avg guesses (wins) | Avg guesses (all, loss=7) | Rejected replies | Not-a-word replies | Turns lost | Guesses that fit feedback | Minutes |")
+print("|---|---|---|---|---|---|---|---|---|")
+print("| untrained (notebook 02) | 13% | 3.538 | 6.55 | 80% | | 53% | 72% | 246 |")
+print("| after SFT v1 (notebook 02) | 12% | 4.75 | 6.73 | 42% | 40% | 17% | 41% | 13 |")
+for path in sorted(glob.glob(f"{W}/*/results/sft_*.json")):
+    s = json.load(open(path))["summary"]
+    print(f"| {s['name']} | {s['win_rate']:.0%} | {s['avg_guesses_wins']} | {s['avg_guesses_all']} | "
+          f"{s['invalid_rate']:.0%} | {s['not_a_word_rate']:.0%} | {s['turns_lost_rate']:.0%} | {s['consistent_rate']:.0%} | {s['play_s']/60:.0f} |")
+for path in sorted(glob.glob(f"{W}/*/results/sft_config.json")):
+    print("\\n", path.split("/")[3], json.load(open(path)))'''),
+        md("### A few games (write-up material)"),
+        code('''for path in sorted(glob.glob(f"{W}/*/results/sft_*.json")):
+    data = json.load(open(path))
+    print("=" * 80, "\\n", data["summary"]["name"])
+    for g in data["games"][:4]:
+        print(f"\\nSecret: {g['secret'].upper()}  won={g['won']}  replies={g.get('replies')}")
+        for guess, fb in zip(g["guesses"], g["feedback"]):
+            print(f"  {guess.upper():<22} {fb}")
+        print("  last reply:", (g["raw_outputs"] or [""])[-1][:500])'''),
+    ]
+    nb = nbf.v4.new_notebook(cells=cells)
+    nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
+    return nb
+
+
 if __name__ == "__main__":
     out = ROOT / "notebooks"
     out.mkdir(exist_ok=True)
     nbf.write(baseline_notebook(), out / "01_baseline_tryout.ipynb")
     nbf.write(sft_notebook(), out / "02_sft.ipynb")
     nbf.write(grpo_notebook(), out / "03_grpo.ipynb")
-    print("wrote notebooks 01, 02, 03")
+    nbf.write(sft_v2_notebook(), out / "04_sft_v2.ipynb")
+    print("wrote notebooks 01, 02, 03, 04")

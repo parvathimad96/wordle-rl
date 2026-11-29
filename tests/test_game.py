@@ -96,3 +96,45 @@ def test_prompt_spells_out_positions():
     text = msgs[1]["content"]
     assert "1st S absent" in text and "3rd A correct" in text and "5th E correct" in text
     assert "did not use up a turn" in text and "guess 2 of 6" in text
+
+
+def _satisfies(word, s):
+    """Does `word` agree with everything summarize_constraints says? (independent re-check)"""
+    if any(g != "_" and word[i] != g for i, g in enumerate(s["greens"])):
+        return False
+    for c, n in s["min_count"].items():
+        if word.count(c) < n:
+            return False
+    for c, n in s["exact"].items():
+        if word.count(c) != n:
+            return False
+    for c, pos in s["not_at"].items():
+        if any(word[p] == c for p in pos):
+            return False
+    return True
+
+
+def test_notes_capture_all_feedback():
+    """The teacher's notes summary rules out exactly the words the feedback rules out."""
+    import random
+    from wordle_rl.game import filter_candidates
+    from wordle_rl.prompts import summarize_constraints
+    answers = load_words()[0]
+    rng = random.Random(0)
+    for _ in range(300):
+        secret = rng.choice(answers)
+        hist = []
+        for _ in range(rng.randint(1, 4)):
+            g = rng.choice(answers)
+            hist.append((g, feedback(g, secret)))
+        s = summarize_constraints(hist)
+        assert {w for w in answers if _satisfies(w, s)} == set(filter_candidates(answers, hist)), hist
+
+
+def test_notes_keep_second_copy_and_no_word_lists():
+    from wordle_rl.prompts import teacher_notes
+    hist = [("cavil", feedback("cavil", "fence")), ("emcee", feedback("emcee", "fence"))]
+    notes = teacher_notes(hist, ["fence"], "fence")
+    assert "a second E (not 1st, 4th)" in notes, notes
+    assert "C (not 1st, 3rd)" in notes, notes
+    assert "fit" not in notes.lower()  # no candidate-word lists

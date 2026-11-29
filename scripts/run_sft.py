@@ -16,7 +16,7 @@ sys.path.insert(0, ROOT)
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", default="unsloth/Qwen3-4B-Instruct-2507")
-ap.add_argument("--n-train", type=int, default=3000)
+ap.add_argument("--n-train", type=int, default=3000, help="-1 = all examples")
 ap.add_argument("--epochs", type=float, default=1.0)
 ap.add_argument("--lr", type=float, default=2e-4)
 ap.add_argument("--rank", type=int, default=32)
@@ -26,6 +26,7 @@ ap.add_argument("--max-len", type=int, default=1024)
 ap.add_argument("--eval-games", type=int, default=100)
 ap.add_argument("--out", default="/kaggle/working/results")
 ap.add_argument("--max-steps", type=int, default=-1, help="for a quick smoke test")
+ap.add_argument("--label", default="after SFT", help="row name in the results table, e.g. 'after SFT v2'")
 a = ap.parse_args()
 os.makedirs(a.out, exist_ok=True)
 
@@ -67,7 +68,7 @@ except Exception:
     pass
 
 stage("building the training set")
-rows = load_jsonl(os.path.join(ROOT, "data", "sft.jsonl"), limit=a.n_train)
+rows = load_jsonl(os.path.join(ROOT, "data", "sft.jsonl"), limit=None if a.n_train < 0 else a.n_train)
 feats = build_sft_features(tokenizer, rows, max_len=a.max_len)
 lens = [len(f["input_ids"]) for f in feats]
 p, ans = render_full(tokenizer, rows[0]["messages"])
@@ -139,7 +140,7 @@ gen = make_generate_fn(model, tokenizer, batch_size=24, max_new_tokens=1024)
 t1 = time.time()
 records = play_games(gen, benchmark_secrets(a.eval_games))
 tag = a.model.split("/")[-1]
-s = save_results(os.path.join(a.out, f"sft_{tag}.json"), f"{tag} after SFT", records,
+s = save_results(os.path.join(a.out, f"sft_{tag}.json"), f"{tag} {a.label}", records,
                  {"play_s": round(time.time() - t1, 1), "max_new_tokens": 1024})
 print(f"### SFT: RESULT " + json.dumps(s), flush=True)
 stage(f"all done in {(time.time() - t0) / 60:.0f} min")

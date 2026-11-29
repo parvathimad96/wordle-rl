@@ -84,48 +84,76 @@ def parse_guess(text: str) -> str | None:
 # Teacher notes for SFT targets: a short, *true* summary of the constraints.
 # ---------------------------------------------------------------------------
 def summarize_constraints(history: History) -> dict:
+    """Everything the feedback so far proves about the secret, letter by letter.
+
+    greens     - letter fixed at each position ('_' if unknown)
+    min_count  - each letter is in the word at least this many times
+    exact      - letters whose exact count is known (a guess showed an extra copy as absent)
+    not_at     - positions where a letter is known NOT to be
+    misplaced  - letters still to place: {letter: (copies still to place, positions ruled out)}
+    absent     - letters not in the word at all
+    """
     greens = ["_"] * 5
-    present: dict[str, set[int]] = {}
-    absent: set[str] = set()
-    confirmed: set[str] = set()
+    min_count: dict[str, int] = {}
+    exact: dict[str, int] = {}
+    not_at: dict[str, set[int]] = {}
     for g, fb in history:
+        hits: dict[str, int] = {}
+        for c, v in zip(g, fb):
+            if v in (CORRECT, PRESENT):
+                hits[c] = hits.get(c, 0) + 1
         for i, (c, v) in enumerate(zip(g, fb)):
             if v == CORRECT:
                 greens[i] = c
-                confirmed.add(c)
-            elif v == PRESENT:
-                present.setdefault(c, set()).add(i)
-                confirmed.add(c)
-    for g, fb in history:
-        for c, v in zip(g, fb):
-            if v == ABSENT and c not in confirmed:
-                absent.add(c)
-    # a letter shown yellow that later turned green is no longer "misplaced"
-    misplaced = {c: pos for c, pos in present.items() if c not in greens}
-    return {"greens": greens, "misplaced": misplaced, "absent": sorted(absent)}
+            else:  # yellow and grey both mean "not in this position"
+                not_at.setdefault(c, set()).add(i)
+            min_count[c] = max(min_count.get(c, 0), hits.get(c, 0))
+            if v == ABSENT:  # this guess had more copies than the word: count is exact
+                exact[c] = hits.get(c, 0)
+    absent = sorted(c for c, n in exact.items() if n == 0)
+    misplaced = {}
+    for c, n in sorted(min_count.items()):
+        extra = n - greens.count(c)
+        if extra > 0:
+            misplaced[c] = (extra, sorted(p for p in not_at.get(c, ()) if greens[p] != c))
+    no_extra = sorted(c for c, n in exact.items() if n > 0)
+    return {"greens": greens, "min_count": min_count, "exact": exact, "not_at": not_at,
+            "misplaced": misplaced, "absent": absent, "no_extra": no_extra}
 
 
-def teacher_notes(history: History, candidates: list[str], guess: str, max_examples: int = 5) -> str:
+def _misplaced_phrase(c: str, extra: int, n_green: int, ruled_out: list[int]) -> str:
+    ordinal = ["1st", "2nd", "3rd", "4th", "5th"]
+    copy = ["a second", "a third", "a fourth"]
+    if n_green == 0:
+        who = c.upper() if extra == 1 else f"{c.upper()} ({extra} copies)"
+    else:
+        who = f"{copy[n_green - 1] if n_green - 1 < len(copy) else 'another'} {c.upper()}"
+        if extra > 1:
+            who += f" (and {extra - 1} more)"
+    if ruled_out:
+        return f"{who} (not {', '.join(ordinal[i] for i in ruled_out)})"
+    return who
+
+
+def teacher_notes(history: History, candidates: list[str] | None = None, guess: str | None = None) -> str:
+    """Short, TRUE bookkeeping of the clues so far. Deliberately no list of candidate words:
+    the model cannot search the dictionary in its head, and asking it to list words taught it
+    to invent them (SFT v1). `candidates` and `guess` are accepted for backward compatibility."""
     if not history:
         return ("No feedback yet. Open with a common word that tests frequent letters "
                 "in different positions.")
     s = summarize_constraints(history)
-    ordinal = ["1st", "2nd", "3rd", "4th", "5th"]
     lines = [f"Known positions: {' '.join(c.upper() for c in s['greens'])}"]
     if s["misplaced"]:
-        mis = "; ".join(
-            f"{c.upper()} (not {', '.join(ordinal[i] for i in sorted(pos))})"
-            for c, pos in sorted(s["misplaced"].items())
-        )
+        mis = "; ".join(_misplaced_phrase(c, extra, s["greens"].count(c), ruled_out)
+                        for c, (extra, ruled_out) in s["misplaced"].items())
         lines.append(f"In the word, position unknown: {mis}")
     if s["absent"]:
         lines.append(f"Not in the word: {' '.join(c.upper() for c in s['absent'])}")
-    examples = [guess] + [w for w in candidates if w != guess][: max_examples - 1]
-    if len(candidates) == 1:
-        lines.append(f"Only one word fits: {guess.upper()}.")
-    else:
-        lines.append(f"Words that still fit include: {', '.join(w.upper() for w in examples)}.")
-        lines.append(f"{guess.upper()} fits and best splits the remaining options.")
+    if s["no_extra"]:
+        times = {1: "once", 2: "twice", 3: "three times"}
+        lines.append("Exact letter counts: " + ", ".join(
+            f"{c.upper()} {times.get(s['exact'][c], str(s['exact'][c]) + ' times')}" for c in s["no_extra"]))
     return "\n".join(lines)
 
 

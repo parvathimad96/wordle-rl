@@ -15,6 +15,7 @@ def find_sft_adapter(search_root: str = "/kaggle/input") -> str:
     """Locate sft_lora/ inside an attached notebook output (Kaggle mounts inputs under /kaggle/input)."""
     hits = sorted(glob.glob(os.path.join(search_root, "**", "adapter_model.safetensors"), recursive=True))
     hits = [h for h in hits if "sft_lora" in h] or hits
+    hits = [h for h in hits if "ablation" not in h] or hits  # notebook 04 also saves a 1-epoch ablation
     if not hits:
         raise FileNotFoundError(f"No adapter_model.safetensors under {search_root}. Attach the overnight "
                                 f"SFT notebook's output via Add Input -> Your Work -> Notebooks.")
