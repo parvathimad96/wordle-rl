@@ -23,7 +23,8 @@ ap.add_argument("--rank", type=int, default=32)
 ap.add_argument("--batch", type=int, default=4)
 ap.add_argument("--grad-accum", type=int, default=4)
 ap.add_argument("--max-len", type=int, default=1024)
-ap.add_argument("--eval-games", type=int, default=100)
+ap.add_argument("--eval-games", type=int, default=100, help="0 = skip the benchmark")
+ap.add_argument("--data", default="data/sft.jsonl", help="training file, relative to the repo root")
 ap.add_argument("--out", default="/kaggle/working/results")
 ap.add_argument("--max-steps", type=int, default=-1, help="for a quick smoke test")
 ap.add_argument("--label", default="after SFT", help="row name in the results table, e.g. 'after SFT v2'")
@@ -68,7 +69,7 @@ except Exception:
     pass
 
 stage("building the training set")
-rows = load_jsonl(os.path.join(ROOT, "data", "sft.jsonl"), limit=None if a.n_train < 0 else a.n_train)
+rows = load_jsonl(os.path.join(ROOT, a.data), limit=None if a.n_train < 0 else a.n_train)
 feats = build_sft_features(tokenizer, rows, max_len=a.max_len)
 lens = [len(f["input_ids"]) for f in feats]
 p, ans = render_full(tokenizer, rows[0]["messages"])
@@ -134,6 +135,9 @@ json.dump({"model": a.model, "n_train": len(feats), "epochs": a.epochs, "lr": a.
            "final_loss": hist[-1]["loss"] if hist else None, "adapter_dir": adapter_dir},
           open(os.path.join(a.out, "sft_config.json"), "w"), indent=1)
 
+if a.eval_games <= 0:
+    stage(f"all done in {(time.time() - t0) / 60:.0f} min (benchmark skipped)")
+    sys.exit(0)
 stage(f"benchmark after SFT: {a.eval_games} games")
 FastModel.for_inference(model)
 gen = make_generate_fn(model, tokenizer, batch_size=24, max_new_tokens=1024)

@@ -12,6 +12,9 @@ GRPO (from the SFT v2 adapter) + SFT v2 on the 500-game benchmark, in parallel:
     modal run modal_app.py::grpo_smoke          # ~10 min check
     modal run --detach modal_app.py::grpo
 
+SFT v3 (vocabulary drill) vs SFT v3 without it, each scored on 500 games:
+    modal run --detach modal_app.py::sft_v3
+
 Logs: modal.com -> Apps -> wordle-rl. Results are saved to the Modal volume "wordle-rl-results":
     modal volume ls wordle-rl-results
     modal volume get wordle-rl-results sft_v2 ./modal_results/sft_v2
@@ -72,13 +75,13 @@ def _print_summary(out_dir: str) -> None:
 @app.function(image=sft_image, gpu=GPU, timeout=4 * 3600,
               volumes={"/results": results, "/cache": hf_cache})
 def run_sft(run_name: str, epochs: float, label: str, n_train: int = -1, eval_games: int = 100,
-            max_steps: int = -1, commit: str = "main") -> str:
+            max_steps: int = -1, commit: str = "main", data: str = "data/sft.jsonl") -> str:
     import subprocess
     import sys
     repo = _clone(commit)
     out = f"/results/{run_name}/results"
     cmd = [sys.executable, f"{repo}/scripts/run_sft.py", "--model", MODEL, "--n-train", str(n_train),
-           "--epochs", str(epochs), "--eval-games", str(eval_games), "--label", label, "--out", out, "--max-steps", str(max_steps)]
+           "--epochs", str(epochs), "--eval-games", str(eval_games), "--label", label, "--out", out, "--max-steps", str(max_steps), "--data", data]
     print("### running:", " ".join(cmd), flush=True)
     rc = subprocess.run(cmd).returncode
     results.commit()
@@ -260,20 +263,23 @@ def report_remote() -> str:
             lines.append(f"### steps {chunk[0].get('step')}-{chunk[-1].get('step')}: " + "  ".join(f"{v:.2f}" for v in vals))
     except Exception as e:
         lines.append(f"### GRPO log not read: {e!r}")
-    # head-to-head on the same 500 secrets
+    # head-to-head on the same 500 secrets: every 500-game run vs SFT v2
     by_name = {d["summary"]["name"]: d for d in runs.values() if d["summary"]["games"] == 500}
-    names = sorted(by_name)
-    if len(names) >= 2:
-        a, b = (by_name[n] for n in names[:2])
-        ga = {g["secret"]: g for g in a["games"]}
-        gb = {g["secret"]: g for g in b["games"]}
-        common = [s for s in ga if s in gb]
-        aw = sum(ga[s]["won"] and not gb[s]["won"] for s in common)
-        bw = sum(gb[s]["won"] and not ga[s]["won"] for s in common)
-        lines.append(f"### HEAD-TO-HEAD on {len(common)} saved games: only '{names[0]}' won {aw}; only '{names[1]}' won {bw}")
-        for s in common[:3]:
-            for n, g in ((names[0], ga[s]), (names[1], gb[s])):
-                lines.append(f"  {s.upper()} | {n} | won={g['won']} | " + " ".join(
+    base_name = next((n for n in by_name if n.endswith("after SFT v2")), None)
+    if base_name:
+        gb = {g["secret"]: g for g in by_name[base_name]["games"]}
+        for n, d in sorted(by_name.items()):
+            if n == base_name:
+                continue
+            ga = {g["secret"]: g for g in d["games"]}
+            common = [s for s in ga if s in gb]
+            only_a = sum(ga[s]["won"] and not gb[s]["won"] for s in common)
+            only_b = sum(gb[s]["won"] and not ga[s]["won"] for s in common)
+            lines.append(f"### HEAD-TO-HEAD vs SFT v2 on {len(common)} games | {n}: only this won {only_a}, "
+                         f"only SFT v2 won {only_b}")
+            for s in common[:3]:
+                g = ga[s]
+                lines.append(f"  {s.upper()} | won={g['won']} | " + " ".join(
                     f"{x.upper()}:{f}" for x, f in zip(g["guesses"], g["feedback"])))
     out = "\n".join(lines)
     print(out, flush=True)
@@ -284,3 +290,39 @@ def report_remote() -> str:
 def report():
     """Print a comparison of every result saved on the volume (runs on CPU, costs ~nothing)."""
     print(report_remote.remote())
+
+
+# ---------------------------------------------------------------------------------------------
+# SFT v3: vocabulary drill + realistic rejected words. Two trainings in parallel (with / without the
+# drill), then both scored on the 500-game benchmark with vLLM (same scorer as "SFT v2" on 500).
+# The orchestrator runs in Modal too, so closing the laptop doesn't stop the chain.
+# ---------------------------------------------------------------------------------------------
+@app.function(image=modal.Image.debian_slim(python_version="3.11"), timeout=6 * 3600)
+def pipeline_sft_v3(epochs: float = 2.0, games: int = 500) -> str:
+    jobs = {
+        "sft_v3": ("data/sft_v3.jsonl", "after SFT v3 (vocab drill)"),
+        "sft_v3_nodrill": ("data/sft_v3_nodrill.jsonl", "after SFT v3 (no drill)"),
+    }
+    train = {name: run_sft.spawn(name, epochs, label, eval_games=0, data=data)
+             for name, (data, label) in jobs.items()}
+    evals = {}
+    for name, call in train.items():
+        try:
+            call.get()
+            print(f"### {name}: training finished, starting the {games}-game benchmark", flush=True)
+            evals[name] = eval_adapter.spawn(adapter=f"/results/{name}/sft_lora", name=jobs[name][1],
+                                             file_tag="sft500", games=games, run_name=f"{name}_500")
+        except Exception as e:
+            print(f"### {name}: training FAILED {e!r}"[:300], flush=True)
+    for name, call in evals.items():
+        try:
+            call.get()
+        except Exception as e:
+            print(f"### {name}: benchmark FAILED {e!r}"[:300], flush=True)
+    return report_remote.remote()
+
+
+@app.local_entrypoint()
+def sft_v3():
+    """SFT v3 with and without the vocabulary drill, then both on the 500-game benchmark."""
+    print(pipeline_sft_v3.remote())

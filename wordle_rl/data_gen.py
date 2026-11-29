@@ -51,11 +51,32 @@ def _fake_word(word: str, allowed: set[str], rng: random.Random) -> str:
             return w
 
 
-def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_frac: float = 0.1) -> list[dict]:
+def _realistic_fake(hist: History, target: str, answers: list[str], allowed, rng: random.Random) -> str:
+    """A non-word that FITS the clues, one letter away from a real candidate - the kind of word
+    SFT v2 actually invented (CAPBY for C A _ _ Y, GALLE for _ A _ _ E). Falls back to a random
+    near-miss of the target when no such string is found."""
+    from .game import is_consistent
+    cands = filter_candidates(answers, hist) if hist else []
+    letters = "abcdefghijklmnopqrstuvwxyz"
+    for _ in range(60):
+        if not cands:
+            break
+        base = list(rng.choice(cands))
+        i = rng.randrange(5)
+        base[i] = rng.choice(letters)
+        w = "".join(base)
+        if w not in allowed and is_consistent(w, hist):
+            return w
+    return _fake_word(target, allowed, rng)
+
+
+def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_frac: float = 0.1,
+              realistic_fakes: bool = False) -> list[dict]:
     """retry_frac: share of examples shown right after 1-2 rejected non-words ("Not accepted: ...
-    try again"), so the model has seen that message before and answers it with a real word."""
+    try again"), so the model has seen that message before and answers it with a real word.
+    realistic_fakes: the rejected words fit the clues (v3) instead of being random near-misses (v2)."""
     rng = random.Random(seed)
-    allowed = load_words()[2]
+    answers, _, allowed = load_words()
     players = [EntropySolver(), NoisySolver(0.5, seed), RandomConsistentSolver(seed)]
     rows, openers = [], 0
     for i, secret in enumerate(secrets):
@@ -68,12 +89,56 @@ def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_fr
             target = best_entropy_guess(cands, hist)  # teacher label, whatever the player did
             rejected = []
             if rng.random() < retry_frac:
-                rejected = [_fake_word(target, allowed, rng) for _ in range(rng.choice([1, 1, 2]))]
+                make = ((lambda: _realistic_fake(hist, target, answers, allowed, rng)) if realistic_fakes
+                        else (lambda: _fake_word(target, allowed, rng)))
+                rejected = []
+                for _ in range(rng.choice([1, 1, 2])):
+                    w = make()
+                    if w not in rejected:
+                        rejected.append(w)
             msgs = build_messages(hist, rejected_now=rejected) + [
                 {"role": "assistant", "content": format_answer(teacher_notes(hist, cands, target), target)}
             ]
             rows.append({"messages": msgs, "secret": secret, "turn": len(hist) + 1,
                          "retry": len(rejected)})
+    rng.shuffle(rows)
+    return rows
+
+
+def build_drill(words: list[str], seed: int = 2, per_word: int = 2, max_candidates: int = 15,
+                retry_frac: float = 0.15) -> list[dict]:
+    """Vocabulary drill in game format: late-game positions with a NARROW pattern, where the answer
+    is a real word that fits. Every drill word is the target `per_word` times (balanced across the
+    vocabulary), unlike game data where targets are the solver's favourite words.
+    Histories are 1-3 random answer-word guesses against the target, kept only when 1..max_candidates
+    answer words still fit (the situation where SFT v2 invents words)."""
+    rng = random.Random(seed)
+    answers, _, allowed = load_words()
+    rows = []
+    for target in words:
+        made = 0
+        for _ in range(80):
+            if made >= per_word:
+                break
+            hist: History = []
+            for g in rng.sample(answers, rng.choice([1, 2, 2, 3, 3])):
+                if g == target:
+                    continue
+                hist.append((g, feedback(g, target)))
+            if not hist:
+                continue
+            cands = filter_candidates(answers, hist)
+            if not (1 <= len(cands) <= max_candidates) or target not in cands:
+                continue
+            rejected = []
+            if rng.random() < retry_frac:
+                rejected = [_realistic_fake(hist, target, answers, allowed, rng)]
+            msgs = build_messages(hist, rejected_now=rejected) + [
+                {"role": "assistant", "content": format_answer(teacher_notes(hist, cands, target), target)}
+            ]
+            rows.append({"messages": msgs, "secret": target, "turn": len(hist) + 1,
+                         "retry": len(rejected), "drill": True, "n_candidates": len(cands)})
+            made += 1
     rng.shuffle(rows)
     return rows
 
