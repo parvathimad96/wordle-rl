@@ -78,7 +78,10 @@ def run_sft(run_name: str, epochs: float, label: str, n_train: int = -1, eval_ga
     print("### running:", " ".join(cmd), flush=True)
     rc = subprocess.run(cmd).returncode
     results.commit()
-    hf_cache.commit()
+    try:  # both parallel jobs write the same model files to the cache; never let that fail the run
+        hf_cache.commit()
+    except Exception as e:
+        print("hf cache commit skipped:", repr(e)[:200], flush=True)
     _print_summary(out)
     print(f"### {run_name} finished with exit code {rc}", flush=True)
     if rc != 0:
