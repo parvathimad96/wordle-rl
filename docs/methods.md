@@ -147,6 +147,30 @@ Why it didn't move (diagnosis):
   benchmark time (greedy) it gets stuck on one invented word and repeats it on every retry.
 - No retry states in GRPO data, so the "Not accepted, try again" situation was never trained.
 
+### SFT v3 result: vocabulary drill (Modal L40S, 500 test games, vLLM greedy)
+
+| | SFT v2 | SFT v3 no drill | **SFT v3 + drill** | SFT v2 + GRPO |
+|---|---|---|---|---|
+| Win rate | 28.4% | 24.0% | **32.2%** | 28.0% |
+| Avg guesses (wins) | 3.88 | 3.77 | 4.02 | 3.93 |
+| Rejected replies | 58% | 58% | 51% | 51% |
+| ...not a real word | 55% | 55% | 47% | 49% |
+| Turns lost | 31% | 30% | 25% | 26% |
+| Guesses that fit feedback | 69% | 67% | 69% | 65% |
+| Head-to-head vs SFT v2 (games only this won / only SFT v2 won) | - | 26 / 48 | 59 / 40 | 26 / 28 |
+
+SFT v3 = SFT v2 data with realistic rejected words (fit the clues, one letter off a real word) in the
+retry examples, plus (for "+ drill") 3,618 vocabulary-drill examples: narrow late-game positions whose
+answer is a real fitting word, every train word twice. Both 2 epochs, same settings as v2.
+
+Reading:
+- The drill is the only change so far that beat SFT v2: +3.8 points, 59 vs 40 in head-to-head
+  (99 games differ; a sign test puts this at roughly p = 0.06, so promising, not yet certain).
+- Drill vs no drill, otherwise identical: +8.2 points, and made-up words 55% -> 47%.
+- Surprise: "no drill" scored below v2 (24.0% vs 28.4%; 26 vs 48 head-to-head) although it differs from
+  v2 only in which fake words appear in 10% of examples. Either realistic fakes hurt, or run-to-run
+  variance between SFT trainings is several points. Not measured yet: a repeat with another seed would tell.
+
 ## 4. GRPO
 
 One step:
