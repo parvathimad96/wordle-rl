@@ -25,6 +25,7 @@ ap.add_argument("--grad-accum", type=int, default=4)
 ap.add_argument("--max-len", type=int, default=1024)
 ap.add_argument("--eval-games", type=int, default=100, help="0 = skip the benchmark")
 ap.add_argument("--data", default="data/sft.jsonl", help="training file, relative to the repo root")
+ap.add_argument("--seed", type=int, default=3407, help="LoRA init + data order (3407 = all earlier runs)")
 ap.add_argument("--out", default="/kaggle/working/results")
 ap.add_argument("--max-steps", type=int, default=-1, help="for a quick smoke test")
 ap.add_argument("--label", default="after SFT", help="row name in the results table, e.g. 'after SFT v2'")
@@ -56,13 +57,13 @@ try:
         model, r=a.rank, lora_alpha=a.rank, lora_dropout=0, bias="none",
         finetune_vision_layers=False, finetune_language_layers=True,
         finetune_attention_modules=True, finetune_mlp_modules=True,
-        use_gradient_checkpointing="unsloth", random_state=3407)
+        use_gradient_checkpointing="unsloth", random_state=a.seed)
 except Exception as e:  # older/other signatures
     print("  falling back to explicit target_modules:", repr(e)[:120], flush=True)
     model = FastModel.get_peft_model(
         model, r=a.rank, lora_alpha=a.rank, lora_dropout=0, bias="none",
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
-        use_gradient_checkpointing="unsloth", random_state=3407)
+        use_gradient_checkpointing="unsloth", random_state=a.seed)
 try:
     model.print_trainable_parameters()
 except Exception:
@@ -102,7 +103,7 @@ args = TrainingArguments(
     num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, warmup_steps=10,
     lr_scheduler_type="linear", optim="adamw_8bit", weight_decay=0.0,
     fp16=not bf16, bf16=bf16, logging_steps=10, save_strategy="no",
-    report_to="none", seed=3407, remove_unused_columns=False,
+    report_to="none", seed=a.seed, remove_unused_columns=False,
 )
 trainer = Trainer(model=model, args=args, train_dataset=Dataset.from_list(feats),
                   data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100,

@@ -71,13 +71,13 @@ def _realistic_fake(hist: History, target: str, answers: list[str], allowed, rng
 
 
 def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_frac: float = 0.1,
-              realistic_fakes: bool = False) -> list[dict]:
+              realistic_fakes: bool = False, players: list | None = None) -> list[dict]:
     """retry_frac: share of examples shown right after 1-2 rejected non-words ("Not accepted: ...
     try again"), so the model has seen that message before and answers it with a real word.
     realistic_fakes: the rejected words fit the clues (v3) instead of being random near-misses (v2)."""
     rng = random.Random(seed)
     answers, _, allowed = load_words()
-    players = [EntropySolver(), NoisySolver(0.5, seed), RandomConsistentSolver(seed)]
+    players = players or [EntropySolver(), NoisySolver(0.5, seed), RandomConsistentSolver(seed)]
     rows, openers = [], 0
     for i, secret in enumerate(secrets):
         player = players[i % len(players)]
@@ -106,7 +106,7 @@ def build_sft(secrets: list[str], seed: int = 0, max_openers: int = 60, retry_fr
 
 
 def build_drill(words: list[str], seed: int = 2, per_word: int = 2, max_candidates: int = 15,
-                retry_frac: float = 0.15) -> list[dict]:
+                retry_frac: float = 0.15, max_tries: int = 80) -> list[dict]:
     """Vocabulary drill in game format: late-game positions with a NARROW pattern, where the answer
     is a real word that fits. Every drill word is the target `per_word` times (balanced across the
     vocabulary), unlike game data where targets are the solver's favourite words.
@@ -117,7 +117,7 @@ def build_drill(words: list[str], seed: int = 2, per_word: int = 2, max_candidat
     rows = []
     for target in words:
         made = 0
-        for _ in range(80):
+        for _ in range(max_tries):
             if made >= per_word:
                 break
             hist: History = []

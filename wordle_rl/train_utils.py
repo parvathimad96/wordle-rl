@@ -61,8 +61,9 @@ def build_sft_features(tokenizer, rows: list[dict], max_len: int = 1024) -> list
 
 
 def load_jsonl(path: str, limit: int | None = None) -> list[dict]:
+    import gzip
     rows = []
-    with open(path) as f:
+    with (gzip.open(path, "rt") if path.endswith(".gz") else open(path)) as f:
         for line in f:
             rows.append(json.loads(line))
             if limit and len(rows) >= limit:

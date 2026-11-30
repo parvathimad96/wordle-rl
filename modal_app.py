@@ -75,13 +75,13 @@ def _print_summary(out_dir: str) -> None:
 @app.function(image=sft_image, gpu=GPU, timeout=4 * 3600,
               volumes={"/results": results, "/cache": hf_cache})
 def run_sft(run_name: str, epochs: float, label: str, n_train: int = -1, eval_games: int = 100,
-            max_steps: int = -1, commit: str = "main", data: str = "data/sft.jsonl") -> str:
+            max_steps: int = -1, commit: str = "main", data: str = "data/sft.jsonl", seed: int = 3407) -> str:
     import subprocess
     import sys
     repo = _clone(commit)
     out = f"/results/{run_name}/results"
     cmd = [sys.executable, f"{repo}/scripts/run_sft.py", "--model", MODEL, "--n-train", str(n_train),
-           "--epochs", str(epochs), "--eval-games", str(eval_games), "--label", label, "--out", out, "--max-steps", str(max_steps), "--data", data]
+           "--epochs", str(epochs), "--eval-games", str(eval_games), "--label", label, "--out", out, "--max-steps", str(max_steps), "--data", data, "--seed", str(seed)]
     print("### running:", " ".join(cmd), flush=True)
     rc = subprocess.run(cmd).returncode
     results.commit()
@@ -326,3 +326,38 @@ def pipeline_sft_v3(epochs: float = 2.0, games: int = 500) -> str:
 def sft_v3():
     """SFT v3 with and without the vocabulary drill, then both on the 500-game benchmark."""
     print(pipeline_sft_v3.remote())
+
+
+# ---------------------------------------------------------------------------------------------
+# Final run: SFT v4 (SFT v3 recipe at ~5x the unique data, 1 pass) + a repeat of SFT v3 + drill with a
+# different seed (how much do identical trainings vary?). Both then play the same 500 games.
+# ---------------------------------------------------------------------------------------------
+@app.function(image=modal.Image.debian_slim(python_version="3.11"), timeout=8 * 3600)
+def pipeline_final(games: int = 500) -> str:
+    jobs = {
+        "sft_v4_scaled": dict(epochs=1.0, label="after SFT v4 (5x data)", data="data/sft_v4.jsonl.gz", seed=3407),
+        "sft_v3_seed2": dict(epochs=2.0, label="after SFT v3 + drill (seed 2)", data="data/sft_v3.jsonl", seed=2),
+    }
+    train = {name: run_sft.spawn(name, j["epochs"], j["label"], eval_games=0, data=j["data"], seed=j["seed"])
+             for name, j in jobs.items()}
+    evals = {}
+    for name, call in train.items():
+        try:
+            call.get()
+            print(f"### {name}: training finished, starting the {games}-game benchmark", flush=True)
+            evals[name] = eval_adapter.spawn(adapter=f"/results/{name}/sft_lora", name=jobs[name]["label"],
+                                             file_tag="sft500", games=games, run_name=f"{name}_500")
+        except Exception as e:
+            print(f"### {name}: training FAILED {e!r}"[:300], flush=True)
+    for name, call in evals.items():
+        try:
+            call.get()
+        except Exception as e:
+            print(f"### {name}: benchmark FAILED {e!r}"[:300], flush=True)
+    return report_remote.remote()
+
+
+@app.local_entrypoint()
+def final():
+    """SFT v4 (5x data) + SFT v3 seed repeat, then both on the 500-game benchmark."""
+    print(pipeline_final.remote())
