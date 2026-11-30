@@ -171,6 +171,30 @@ Reading:
   v2 only in which fake words appear in 10% of examples. Either realistic fakes hurt, or run-to-run
   variance between SFT trainings is several points. Not measured yet: a repeat with another seed would tell.
 
+### Final runs: SFT v4 (4x data) and a seed repeat (Modal L40S, 500 test games)
+
+| | SFT v2 | SFT v3 + drill | SFT v3 + drill, seed 2 | **SFT v4 (4x data)** |
+|---|---|---|---|---|
+| Win rate | 28.4% | 32.2% | 31.8% | **39.0%** |
+| Avg guesses (wins) | 3.88 | 4.02 | 4.03 | 4.24 |
+| Rejected replies | 58% | 51% | 53% | 43% |
+| ...not a real word | 55% | 47% | 51% | 39% |
+| Turns lost | 31% | 25% | 27% | 20% |
+| Guesses that fit feedback | 69% | 69% | 70% | 70% |
+| Head-to-head vs SFT v2 (only this / only v2) | - | 59 / 40 | 57 / 40 | 105 / 52 |
+
+SFT v4 = the SFT v3 recipe at 36,391 examples (18,301 deduplicated game positions from 5 mixes of
+scripted players + 18,090 drill examples, every train word the answer 10 times; train words only),
+1 pass, 2,274 steps. (Logged as "5x data"; the unique-example ratio to SFT v3's 8,693 is about 4.2x.)
+
+Reading:
+- The drill's gain reproduces with a new seed (32.2% vs 31.8%), so a same-recipe rerun is stable.
+- More of the same data is the biggest single gain after SFT v2: 39.0%, 105 vs 52 head-to-head
+  (157 games differ; far beyond chance). Made-up words fell to 39% of replies, turns lost to 20%.
+- Fits-feedback stayed ~70% throughout: the gains come from vocabulary (fewer invented words,
+  fewer lost turns), not from better use of clues.
+- Overall: untrained 13% -> 39.0%, about 3x, total Modal spend about $10 of free credit.
+
 ## 4. GRPO
 
 One step:
@@ -223,3 +247,4 @@ at the end (win and speed). More faithful to the real task, and more expensive (
 | 2026-11-29 | Keep benchmark rules and prompt unchanged (no "repeat guess = rejected" rule) | Keeps the untrained 13% comparable without re-running it (~4 GPU h) |
 | 2026-11-29 | Ran SFT v2 on Modal (L40S) instead of Kaggle | Kaggle T4 x2 queue stuck >1.5 h; Modal $30/month credit covers it |
 | 2026-11-29 | GRPO on Modal L40S from SFT v2 (2 epochs): 400 steps, 8 attempts per position (plan was 300 x 4 on a T4) | Faster GPU makes it affordable; 8 attempts give a clearer signal of which guesses beat the others |
+| 2026-11-30 | Final model = SFT v4 (4x data, 1 pass): 39.0% on 500 test words | Biggest gain; drill effect reproduced with a second seed |

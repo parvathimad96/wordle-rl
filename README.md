@@ -72,6 +72,18 @@ python scripts/build_datasets.py
 - Answer words (2,309): [3Blue1Brown's Wordle data](https://github.com/3b1b/videos/tree/master/_2022/wordle/data) (`possible_words.txt`)
 - Allowed guesses (14,855): [tabatkins/wordle-list](https://github.com/tabatkins/wordle-list)
 
+## Results (500 held-out words, strict rules)
+
+| Model | Win rate |
+|---|---|
+| Qwen3-4B-Instruct-2507, untrained | 13% (100 games) |
+| + SFT v2 (clue-bookkeeping notes) | 28.4% |
+| + GRPO | 28.0% |
+| + SFT v3 vocabulary drill | 32.2% (31.8% on a second seed) |
+| **+ SFT v4, 4x data** | **39.0%** |
+
+Full write-up of method, results and lessons: `docs/methods.md`.
+
 ## Running on Modal (when Kaggle's GPU queue is full)
 
 `modal_app.py` runs the same scripts on Modal's serverless GPUs ($30/month free credits on the Starter plan):
